@@ -7,7 +7,7 @@ Paths (absolute, `%USERPROFILE%` = `C:\Users\dell`):
 - Source repo: `Downloads\Klipr\03-Source-And-Development\klipr-release`
 - Build project: `Downloads\Klipr-Build\app`
 - Bundled Python (compile with THIS): `Downloads\Klipr-Build\app\vendor\python\python.exe`
-- Output: `Downloads\Klipr-Build\dist\Klipr-Setup-1.0.0.exe`
+- Output: `Downloads\Klipr-Build\dist\Klipr-Setup-<version>.exe` + `.blockmap` + `latest.yml`
 
 ## electron-builder config (in `app/package.json` → `build`)
 NSIS target, x64; engine shipped via `extraResources` → `app.asar.unpacked/engine`; `afterPack`
@@ -32,6 +32,12 @@ flips @electron/fuses (RunAsNode off, asar-only). electron-builder 26.18.0 is ca
    the source `electron/` folder; diff before overwriting.
 5. **Package**: from `app\`, `npx electron-builder --win --x64` (optionally
    `--config.directories.output=../dist`). Output lands in `Downloads\Klipr-Build\dist`.
+
+6. **Publish** (auto-update feed, after verifying): from `Downloads\Klipr-Build`,
+   `powershell -ExecutionPolicy Bypass -File publish-r2.ps1 -Version X.Y.Z` → R2 `klipr-updates`
+   at `https://updates.hamziprompts.com/` (exe + blockmap first, `latest.yml` last). Bump `version`
+   in `app\package.json` (and the source repo) before building. Needs the separate wrangler login in
+   `%USERPROFILE%\.klipr-wrangler`.
 
 ## Verify a build
 - Packaged engine: `dist\win-unpacked\resources\app.asar.unpacked\engine` has `streams.pyc`,

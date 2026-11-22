@@ -4,9 +4,12 @@ domains: [software]
 sources: []
 created: 2026-11-22
 updated: 2026-11-22
-status: planned
+status: done
 ---
 # Klipr — auto-update setup plan
+
+> **DONE 2026-11-22 — Plan B (R2) is live** at `https://updates.hamziprompts.com/`; first release 1.0.1.
+> Per release: bump version → build → `Klipr-Build\publish-r2.ps1 -Version X.Y.Z`. See [[klipr-log]].
 
 > **Trigger keyword: `klipr-updates`**
 > Jab owner chat me likhein **`klipr-updates`**, is page ko padh ke setup shuru karna hai

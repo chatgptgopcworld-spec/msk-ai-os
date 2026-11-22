@@ -8,7 +8,7 @@ This vault folder is the **record** for the project (wiki + architecture/build n
 **source is its own git repo outside the vault**:
 
 - **Source:** `%USERPROFILE%\Downloads\Klipr\03-Source-And-Development\klipr-release` (Electron + React/Vite UI + Python FastAPI engine).
-- **Build project:** `%USERPROFILE%\Downloads\Klipr-Build\app` → installer `…\Klipr-Build\dist\Klipr-Setup-1.0.0.exe`.
+- **Build project:** `%USERPROFILE%\Downloads\Klipr-Build\app` → installer `…\Klipr-Build\dist\Klipr-Setup-<version>.exe`.
 - **Sign-in/license:** Cloudflare Worker `klipr-license-worker` → `https://klipr-license.klipr-license-worker.workers.dev` (`FREE_MODE=1`).
 
 Start at `wiki/klipr-hot.md`, then `wiki/klipr-index.md`, then `notes/`.

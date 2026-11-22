@@ -30,16 +30,19 @@ libx264/boxblur), **yt-dlp**, and **Whisper** (faster-whisper "base", local). Pa
 
 ## Where everything lives (outside the vault)
 - Source (own repo): `Downloads\Klipr\03-Source-And-Development\klipr-release`.
-- Build project: `Downloads\Klipr-Build\app` → installer `Downloads\Klipr-Build\dist\Klipr-Setup-1.0.0.exe` (~297 MB).
+- Build project: `Downloads\Klipr-Build\app` → installer `Downloads\Klipr-Build\dist\Klipr-Setup-<version>.exe` (~297 MB). Current release **1.0.1**.
 - Sign-in/license: Cloudflare Worker `klipr-license-worker` → `https://klipr-license.klipr-license-worker.workers.dev` (`FREE_MODE=1`; Google OAuth). Code: `Downloads\klipr-license-worker`.
 
+- **Auto-update: ON** via Cloudflare R2 → feed `https://updates.hamziprompts.com/` (bucket `klipr-updates`, hamziprompts.com account). Separate wrangler login in `%USERPROFILE%\.klipr-wrangler`. Release = bump version → build → `Klipr-Build\publish-r2.ps1 -Version X.Y.Z`. See [[klipr-auto-update-plan]].
+
 ## Open threads / pending (owner's responsibility)
-- **Auto-update coded but OFF** — `publish: null`, no feed; updates won't reach installed users (fails silently, no error). Plan ready in [[klipr-auto-update-plan]]; **owner types `klipr-updates`** to turn it on (default GitHub Releases, free).
+- Users still on **1.0.0** can't self-update (no feed in that build) — they need to install 1.0.1 once.
 - **Code-signing certificate** not configured → installer is unsigned (SmartScreen warning on first run).
 - **PyArmor** obfuscation of the engine not applied yet.
 - Landing page in progress (built separately with Claude; info in `notes/klipr-landing-page-info.md`).
 
 ## Recently changed
+- 2026-11-22 — **Auto-update turned on** (R2, updates.hamziprompts.com) and **1.0.1 published** as the first auto-update release. See [[klipr-log]].
 - 2026-11-22 — Project created. Built the **Streams** tab, hardened **Google sign-in**, fixed the
   add-row layout, the **Settings icon** (→ faders) and the sign-in **logo**; rebuilt the installer.
   See [[klipr-log]].

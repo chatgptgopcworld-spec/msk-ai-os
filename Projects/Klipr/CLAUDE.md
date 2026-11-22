@@ -15,9 +15,9 @@ paths use `%USERPROFILE%` (`C:\Users\dell`); never hard-code the username.
 ## Where the code lives (OUTSIDE the vault)
 | What | Path | Notes |
 |---|---|---|
-| App source (own git repo, branch `main`) | `%USERPROFILE%\Downloads\Klipr\03-Source-And-Development\klipr-release` | Electron shell + React/Vite UI (`ui/`) + Python FastAPI engine (`engine/`). |
+| App source (own git repo, branch `master`) | `%USERPROFILE%\Downloads\Klipr\03-Source-And-Development\klipr-release` | Electron shell + React/Vite UI (`ui/`) + Python FastAPI engine (`engine/`). |
 | Build project (electron-builder) | `%USERPROFILE%\Downloads\Klipr-Build\app` | Packs the installer; engine ships as sourceless `.pyc` under `engine/`. |
-| Installer output | `%USERPROFILE%\Downloads\Klipr-Build\dist\Klipr-Setup-1.0.0.exe` | ~297 MB NSIS; rebuilt per release. |
+| Installer output | `%USERPROFILE%\Downloads\Klipr-Build\dist\Klipr-Setup-<version>.exe` | ~297 MB NSIS; rebuilt per release. |
 | License / sign-in server (Cloudflare Worker) | `%USERPROFILE%\Downloads\klipr-license-worker` | Live at `https://klipr-license.klipr-license-worker.workers.dev`; `FREE_MODE=1`. |
 | Distribution archive | `%USERPROFILE%\Downloads\Klipr` | `01-Documentation` … `07-Installed-App-Snapshot`, manifest + verify script. |
 
@@ -51,7 +51,7 @@ From the build project, after syncing changed source in:
 2. `app/ui/dist` ← production UI only (`index.html`, `export-controls.js`, `hook-styles.js`,
    `assets/`); not the demo side-files (`_live.html`, `_oauth_*`, `_sample.mp4`).
 3. `app/electron/*` ← any changed shell files (e.g. `sidecar.js`).
-4. `npx electron-builder --win --x64` from `app/` → `../dist/Klipr-Setup-1.0.0.exe`.
+4. `npx electron-builder --win --x64` from `app/` → `../dist/Klipr-Setup-<version>.exe`.
 After any change here, append to `wiki/klipr-log.md` and commit (see [[msk-skill-git-sync]]).
 
 ## Git
