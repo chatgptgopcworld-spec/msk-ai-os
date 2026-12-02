@@ -38,3 +38,10 @@ type: log
 - Demo-data changes removed: the seed is now identical to fareedestate-demo.pages.dev (181 deposits, Rs 24,19,75,000; counts match). A one-time script in index.html clears the old local demo database once per browser.
 - All 17 report prints compared on both sites: same content.
 - Live: https://fareedestate-demo-fixed.netlify.app/ (build fix3-20261203). Final zip: `deliverables/site-builds/Fareed-demo-FINAL-2026-12-03.zip` (Netlify-ready, forward-slash paths).
+
+## [2026-12-03] fix | Final build fix8: demo data identical to the owner's pages.dev copy
+- Cause of "missing data": the app seeds demo records relative to the day a browser first opens it, so every browser (even two on pages.dev) shows different dates. The owner's Chrome copy was seeded on 2 Dec 2026.
+- Fix: seed date pinned to 2026-12-02; new local DB name `fareed-real-estate-demo2` (deleting the old DB was blocked by open tabs); app.js/app.css/chunks get per-build file names because the old service worker serves cached files ignoring `?v=`.
+- Checked: all 514 demo records match the owner's pages.dev data exactly (same hash), live in the owner's Chrome without clearing cache; 17 report prints OK; print waits for the font.
+- Live https://fareedestate-demo-fixed.netlify.app/ ; zip `deliverables/site-builds/Fareed-demo-FINAL-2026-12-03.zip`.
+- Note: the owner's pages.dev copy still holds two QA test records from round 2 (a test client and deposit DEP-2026-0001), only in their browser.

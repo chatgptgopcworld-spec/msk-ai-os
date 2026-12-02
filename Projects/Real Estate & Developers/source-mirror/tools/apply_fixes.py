@@ -13,7 +13,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ORIG = ROOT / "original"
 FIXED = ROOT / "fixed"
-BUILD = "fix3-20261203"
+BUILD = "fix8-20261203"
 
 NL = "\n"
 
@@ -163,6 +163,8 @@ JS = [
      ':__xd(w.text)?r(T,l,__xd(w.text),6):o(T,l,w.text)).join("")}</row>`),l++;'),
 
     # Demo-data changes removed in fix3: the demo keeps exactly the same seed data as fareedestate-demo.pages.dev.
+    ("Demo seed dated 2 Dec 2026, so every browser gets the same records as the owner's pages.dev copy",
+     'async function Fl(){sd=7;let e=He(),', 'async function Fl(){sd=7;let e="2026-12-02",'),
 ]
 
 HELPERS = r'''
@@ -206,13 +208,47 @@ def main():
 
     html = (FIXED / "index.html").read_text(encoding="utf-8")
     html = patch(html, "Cache-bust CSS/JS", "?v=4c14ff33eb45", f"?v={BUILD}", 2)
-    # One-time reset of the local demo database so browsers that opened an earlier fixed build
-    # get the same seed data as fareedestate-demo.pages.dev (runs once per browser).
-    html = patch(html, "One-time demo data refresh",
+    # Browsers that opened an earlier fixed build log in again once (their old session belonged to the old database).
+    html = patch(html, "One-time sign-out for the new demo database",
                  '    <script type="module" src="app.js',
-                 "    <script>try{if(localStorage.getItem('fre.seedFix')!=='3'){indexedDB.deleteDatabase('fareed-real-estate');localStorage.removeItem('fre.session');localStorage.setItem('fre.seedFix','3')}}catch(e){}</script>\n"
+                 "    <script>try{if(localStorage.getItem('fre.seedFix')!=='7'){localStorage.removeItem('fre.session');localStorage.setItem('fre.seedFix','7')}}catch(e){}</script>\n"
                  '    <script type="module" src="app.js')
     (FIXED / "index.html").write_text(html, encoding="utf-8")
+
+    # New local database name: every browser starts a fresh database and seeds the same demo data
+    # as fareedestate-demo.pages.dev, even if it still holds data from an earlier fixed build.
+    # (Deleting the old database is unreliable: it is blocked while another tab has it open.)
+    ch = FIXED / "chunks" / "chunk-7BJCSJ2Y.js"
+    ctext = patch(ch.read_text(encoding="utf-8"), "Fresh local database name",
+                  'var st="fareed-real-estate";', 'var st="fareed-real-estate-demo2";')
+    ch.write_text(ctext, encoding="utf-8")
+
+    # Give every chunk a per-build file name, so a browser's old service-worker cache can never
+    # mix old and new chunks (the cache is keyed by URL).
+    tag = BUILD.split("-")[0]
+    olds = sorted(p.name for p in (FIXED / "chunks").glob("*.js"))
+    texts = [FIXED / "app.js", FIXED / "sw.js"] + [FIXED / "chunks" / n for n in olds]
+    for f in texts:
+        t = f.read_text(encoding="utf-8")
+        for n in olds:
+            t = t.replace(n, n[:-3] + "-" + tag + ".js")
+        f.write_text(t, encoding="utf-8")
+    for n in olds:
+        (FIXED / "chunks" / n).rename(FIXED / "chunks" / (n[:-3] + "-" + tag + ".js"))
+    print(f"[ok] {len(olds)} chunks renamed with -{tag}")
+
+    # Same for app.js / app.css: the old service worker matches cached files ignoring "?v=",
+    # so only a new file name guarantees the new code loads on the first visit.
+    idx = FIXED / "index.html"
+    h = idx.read_text(encoding="utf-8")
+    h = patch(h, "index.html loads per-build app.js", 'src="app.js?v=', f'src="app-{tag}.js?v=')
+    h = patch(h, "index.html loads per-build app.css", 'href="app.css?v=', f'href="app-{tag}.css?v=')
+    idx.write_text(h, encoding="utf-8")
+    s = (FIXED / "sw.js").read_text(encoding="utf-8")
+    s = patch(s, "sw precaches per-build app files", '"./app.css","./app.js"', f'"./app-{tag}.css","./app-{tag}.js"')
+    (FIXED / "sw.js").write_text(s, encoding="utf-8")
+    (FIXED / "app.js").rename(FIXED / f"app-{tag}.js")
+    (FIXED / "app.css").rename(FIXED / f"app-{tag}.css")
 
     sw = (FIXED / "sw.js").read_text(encoding="utf-8")
     sw = patch(sw, "Service worker version", "const VERSION = '4c14ff33eb45';", f"const VERSION = '{BUILD}';")
