@@ -32,3 +32,9 @@ type: log
 ## [2026-12-03] deploy | Fixed build live on Netlify
 - Uploaded `source-mirror/fixed/` (build fix1-20261203) via Netlify Drop from the owner's Chrome as a new project, renamed and made public: https://fareedestate-demo-fixed.netlify.app/
 - Note: the Windows zip in `deliverables/site-builds/` has backslash paths that Netlify rejects; a forward-slash zip was made for the upload.
+
+## [2026-12-03] fix | Final build fix3: print text + same demo data as pages.dev
+- Print preview showed empty text (Poppins not loaded when print fired). Print now waits for the font (max 4 s) and the font falls back to Arial (`font-display: swap`).
+- Demo-data changes removed: the seed is now identical to fareedestate-demo.pages.dev (181 deposits, Rs 24,19,75,000; counts match). A one-time script in index.html clears the old local demo database once per browser.
+- All 17 report prints compared on both sites: same content.
+- Live: https://fareedestate-demo-fixed.netlify.app/ (build fix3-20261203). Final zip: `deliverables/site-builds/Fareed-demo-FINAL-2026-12-03.zip` (Netlify-ready, forward-slash paths).
