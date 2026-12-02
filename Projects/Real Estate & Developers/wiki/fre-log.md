@@ -24,3 +24,7 @@ type: log
 - Fixed: invisible account menu, print footer &amp;, cut-off chart prints, thermal receipt, CEO photo in print, statement ref/date, Excel dates and lakh format, recent-transactions and report sorting, count-chart axes, Project-wise remaining, delete of linked records blocked, cheque reference required, installments overdue-first, portfolio holder column, full WhatsApp shares with numbers and PDF, login landing and error reset, splash edges, login tagline, readable audit/recycle/history, demo data cleanup.
 - Tested locally (preview `fareed-fixed`, port 5190): all checked fixes work, no console errors. Not changed: native date picker format, dashboard Expenses KPI, Re 1 rounding and a few small items (see `source-mirror/FIXES.md`).
 - Corrections: favicon is the Fareed logo (orange arrow came from the test extension); CSV already has a BOM.
+
+## [2026-12-03] build | Site backups zipped
+- `deliverables/site-builds/`: Fareed-demo-ORIGINAL-live-2026-12-03.zip (the live demo as downloaded) and Fareed-demo-FIXED-fix1-20261203.zip. The live site's `_headers`/`_redirects` are not downloadable (Cloudflare serves them internally).
+- Deploy to the same demo is blocked: the Cloudflare account logged in on this PC (Thecreatorsclubhq) has no Pages projects, so fareedestate-demo is in another account.
