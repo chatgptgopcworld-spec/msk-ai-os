@@ -2,7 +2,7 @@
 type: schema
 role: skill-map
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 # MSK AI OS: skill map
 
@@ -36,7 +36,7 @@ A project's own `CLAUDE.md` may add or replace steps inside that project.
 ## Projects
 | Skill | Use when | File |
 |---|---|---|
-| new-project | a new, separate piece of work needs its own home | [[msk-skill-new-project]] |
+| new-project | `/newproject`: a new, separate piece of work needs its own home (also when starting fresh in a new Claude account) | [[msk-skill-new-project]] |
 | import-project | an existing vault/folder should join MSK AI OS | [[msk-skill-import-project]] |
 
 ## Chronicler
@@ -49,6 +49,7 @@ A project's own `CLAUDE.md` may add or replace steps inside that project.
 |---|---|---|
 | git-sync | pull before work, commit after changes, push when done (all repos, all computers) | [[msk-skill-git-sync]] |
 | new-computer | setting up MSK AI OS on another computer | [[msk-skill-new-computer]] |
+| session-handoff | `/handoff` before switching Claude account, quota ending, or importing an old chat into a project; `/pickup` to continue a project from its last handoff | [[msk-skill-session-handoff]] |
 
 ## Research
 | Skill | Use when | File |

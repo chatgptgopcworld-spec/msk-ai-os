@@ -28,3 +28,6 @@ tools/msk-first-push-result.txt
 # Claude Code per-computer settings and runtime files
 .claude/settings.local.json
 .claude/scheduled_tasks.lock
+
+# Raw Claude chat transcripts saved by /handoff on request (may contain pasted secrets): never on GitHub
+Projects/*/sessions/transcripts/

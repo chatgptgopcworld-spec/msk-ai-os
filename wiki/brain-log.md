@@ -118,3 +118,10 @@
 - The owner's own Windows desktop clipping app (Electron + React/Vite + Python FastAPI); turns long videos AND live streams into captioned vertical shorts, on-device. Source is its own git repo OUTSIDE the vault at `Downloads\Klipr\03-Source-And-Development\klipr-release`; build project at `Downloads\Klipr-Build\app`; sign-in via the `klipr-license-worker` Cloudflare Worker.
 - This session's work (see [[klipr-log]]): built the **Streams** tab, hardened **Google sign-in**, fixed the add-row layout / **Settings icon** / sign-in **logo**, and rebuilt the installer `Klipr-Setup-1.0.0.exe`.
 - Registered in vault map (sections 6 and 10), Projects/CLAUDE.md and brain-index.
+
+## [2026-12-02] schema | New skill: session-handoff (/handoff, /pickup)
+- Why: the user switches between several Claude accounts when quota ends; chat history is per account, so work must live in the vault.
+- Added [[msk-skill-session-handoff]], `.claude/commands/handoff.md` and `.claude/commands/pickup.md` (pointers only), `Projects/<Name>/sessions/` notes, vault map rule 11 and layout line, skill map row, `.gitignore` line for `Projects/*/sessions/transcripts/`. Hot cache refreshed.
+
+## [2026-12-02] schema | New command: /newproject
+- `.claude/commands/newproject.md` points to [[msk-skill-new-project]], which now asks only name and purpose, picks the prefix itself, also creates `sessions/`, and files the chat so far as a first handoff note ([[msk-skill-session-handoff]]). Vault map layout line and skill map row updated.
