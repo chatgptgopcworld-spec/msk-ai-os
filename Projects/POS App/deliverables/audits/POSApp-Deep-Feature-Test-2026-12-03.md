@@ -22,7 +22,7 @@
 | 5 | Low | Dashboard "Low stock" card | Product with stock 0/1 | Card count and "Stock is fine" panel agree | Card shows "0" with "1 products" below it while the panel says "✓ Stock is fine". |
 | 6 | Low | Receipt language | UI in English | Receipt follows UI language or a shop setting | Receipt is in Urdu (labels) with the date as 03/12 and no year. |
 | 7 | Low | Money format | Rs 100000 | Pakistani lakh grouping 1,00,000 | Shows 100,000 (western grouping) everywhere. |
-| 8 | Info | Receipt footer | — | — | Vendor ad "Software Design By POS Apppos.com WhatsApp: 92310…" on every customer receipt; check if the shop can turn it off. |
+| 8 | Info | Receipt footer | — | — | Vendor ad "Software Design By <vendor-site> WhatsApp: 92310…" on every customer receipt; check if the shop can turn it off. |
 
 ## Passed
 - HTML in product name is escaped everywhere seen (list, POS cart, receipt): `<b>` shows as text, `&` as `&amp;` in the print source and renders correctly.

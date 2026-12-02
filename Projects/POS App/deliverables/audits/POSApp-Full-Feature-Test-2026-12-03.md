@@ -45,7 +45,7 @@ All 51 menu pages return HTTP 200, no server errors, no console errors. Every PO
 | B5 | Low | Dashboard | Low-stock card shows "0 / 1 products" while the panel says "Stock is fine". |
 | B6 | Low | Receipt | Receipt language is Urdu while the UI is English; date 03/12 without year. |
 | B7 | Low | Money format | Western grouping (100,000) instead of lakh (1,00,000). |
-| B8 | Info | Receipt footer | "Software Design By POS Apppos.com + WhatsApp number" on every customer receipt; settings only offer "Hide my logo from the POS App website", not this footer. |
+| B8 | Info | Receipt footer | "Software Design By <vendor-site> + WhatsApp number" on every customer receipt; settings only offer "Hide my logo from the POS App website", not this footer. |
 | B9 | Medium | POS discount | Order discount 999,999 on a 125,000 bill is accepted: total becomes Rs 0 and Checkout stays enabled. No max-discount check or warning. |
 | B10 | Low | POS Udhar dialog | "Udhar: amount paid now?" has no close button and Escape does not close it; it reopens when the discount is edited. |
 | B11 | Low | POS qty | Typing −5 leaves the qty box blank while the line still counts 1; the field should snap back to 1 or show an error. (Qty above stock is blocked correctly with a toast.) |
