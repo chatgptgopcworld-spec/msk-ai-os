@@ -1,4 +1,4 @@
-# Fareed demo: fixed build `fix1-20261203`
+# Fareed demo: fixed build `fix3-20261203`
 
 - **What this is:** a corrected copy of https://fareedestate-demo.pages.dev/, built from the live files.
   - `original/` is the untouched download.

@@ -1,5 +1,5 @@
 /* Service worker: caches the whole app so it opens and works with no internet. */
-const VERSION = 'fix1-20261203';
+const VERSION = 'fix3-20261203';
 const CACHE = `fareed-app-${VERSION}`;
 const PRECACHE = ["./","./index.html","./app.css","./app.js","./assets/apple-touch-icon.png","./assets/ceo.jpg","./assets/favicon.png","./assets/icon-192.png","./assets/icon-512.png","./assets/icon-maskable-192.png","./assets/icon-maskable-512.png","./assets/logo-blue.png","./assets/logo-round.png","./assets/logo-white.png","./assets/mark-blue.png","./assets/mark-white.png","./chunks/auth-P7FBWSL4.js","./chunks/chunk-7BJCSJ2Y.js","./chunks/chunk-EMBIDUMY.js","./chunks/chunk-XCH4GH4D.js","./chunks/es-CZBGBODW.js","./chunks/jszip.min-ZQYLIWR4.js","./chunks/repo-766I42NB.js","./fonts/Poppins-Bold.ttf","./fonts/Poppins-Medium.ttf","./fonts/Poppins-Regular.ttf","./manifest.webmanifest","./static/Poppins-Bold-4M5SIIEF.ttf","./static/Poppins-Medium-5T3SSB34.ttf","./static/Poppins-Regular-245TSDOC.ttf","./static/logo-white-AWEJJTSW.png"];
 

@@ -13,7 +13,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ORIG = ROOT / "original"
 FIXED = ROOT / "fixed"
-BUILD = "fix1-20261203"
+BUILD = "fix3-20261203"
 
 NL = "\n"
 
@@ -31,6 +31,15 @@ JS = [
     ("Print footer shows &amp;amp; (CSS string was HTML-escaped)",
      'a=Je(oe().print.footerText);return`',
      r'a=String(oe().print.footerText??"").replace(/["\\]/g,"").replace(/\s+/g," ");return`'),
+    ("Print waits for the Poppins font (blank text in Chrome print preview)",
+     'Promise.all(c.map(u=>u.complete?Promise.resolve():new Promise(m=>(u.onload=()=>m(),u.onerror=()=>m())))).then(',
+     'Promise.all([...c.map(u=>u.complete?Promise.resolve():new Promise(m=>(u.onload=()=>m(),u.onerror=()=>m()))),Promise.race([Promise.all([r.document.fonts.load("9.5pt Poppins"),r.document.fonts.load("bold 9.5pt Poppins")]).then(()=>r.document.fonts.ready).catch(()=>{}),new Promise(m=>setTimeout(m,4000))])]).then(()=>new Promise(m=>setTimeout(m,150))).then('),
+    ("Print font falls back to Arial instead of invisible text",
+     "@font-face { font-family: Poppins; src:",
+     "@font-face { font-family: Poppins; font-display: swap; src:"),
+    ("Print bold font falls back too",
+     "@font-face { font-family: Poppins; font-weight: 700; src:",
+     "@font-face { font-family: Poppins; font-weight: 700; font-display: swap; src:"),
     ("Thermal 80mm receipt layout",
      '.chart svg { max-width: 100%; height: auto; }',
      '.chart svg { max-width: 100%; height: auto; }${e==="80mm"?" .ph{flex-direction:column;text-align:center;gap:4px} .pl{height:44px} .pm{text-align:center;white-space:normal} .kv b{min-width:84px} .sig{gap:14px;margin-top:34px} @page{@bottom-left{content:none} @bottom-right{content:none}}":""}'),
@@ -153,30 +162,7 @@ JS = [
      ':o(T,l,w.text)).join("")}</row>`),l++;',
      ':__xd(w.text)?r(T,l,__xd(w.text),6):o(T,l,w.text)).join("")}</row>`),l++;'),
 
-    # --- Demo data -------------------------------------------------------------
-    ("Demo: unique names per seed",
-     'async function Fl(){sd=7;',
-     'async function Fl(){sd=7;globalThis.__us=new Set;'),
-    ("Demo: unique agent names",
-     'name:`${Qe(ox.slice(0,15))} ${Qe(rx)}`,type',
-     'name:__un(()=>`${Qe(ox.slice(0,15))} ${Qe(rx)}`),type'),
-    ("Demo: unique client names",
-     'name:`${Qe(ox)} ${Qe(rx)}`,fatherName',
-     'name:__un(()=>`${Qe(ox)} ${Qe(rx)}`),fatherName'),
-    ("Demo: realistic property status mix",
-     'p=c%3===0?"Sold":c%3===1?"Booked":"Available"',
-     'p=c%5===0||c%5===3?"Sold":c%5===1?"Booked":"Available"'),
-    ("Demo: deposits paid against the client's own property",
-     'let m=Qe(i),d=Qe(l);t.push(Mn("deposits"',
-     'let m=Qe(i),d=l.find(x=>x.data.client===m.id)??Qe(l.filter(x=>x.data.status!=="Available"));t.push(Mn("deposits"'),
-    ("Demo: portfolio accounts have a holder",
-     'accountNo:`DEMO-PA-${1001+c}`,openingDate:m,',
-     'accountNo:`DEMO-PA-${1001+c}`,client:Qe(i).id,openingDate:m,'),
-    ("Demo: expense voucher numbers like the other modules",
-     'voucherNo:`DEMO-EXP-${s}-${c.slice(0,3)}`',
-     'voucherNo:`DEMO-EXP-${String((11-s)*4+["Rent","Salaries","Utilities","Marketing"].indexOf(c)+1).padStart(4,"0")}`'),
-    ("Demo: received/approved by an existing user",
-     '"Daim Ali"', '"Demo Manager"', 5),
+    # Demo-data changes removed in fix3: the demo keeps exactly the same seed data as fareedestate-demo.pages.dev.
 ]
 
 HELPERS = r'''
@@ -220,6 +206,12 @@ def main():
 
     html = (FIXED / "index.html").read_text(encoding="utf-8")
     html = patch(html, "Cache-bust CSS/JS", "?v=4c14ff33eb45", f"?v={BUILD}", 2)
+    # One-time reset of the local demo database so browsers that opened an earlier fixed build
+    # get the same seed data as fareedestate-demo.pages.dev (runs once per browser).
+    html = patch(html, "One-time demo data refresh",
+                 '    <script type="module" src="app.js',
+                 "    <script>try{if(localStorage.getItem('fre.seedFix')!=='3'){indexedDB.deleteDatabase('fareed-real-estate');localStorage.removeItem('fre.session');localStorage.setItem('fre.seedFix','3')}}catch(e){}</script>\n"
+                 '    <script type="module" src="app.js')
     (FIXED / "index.html").write_text(html, encoding="utf-8")
 
     sw = (FIXED / "sw.js").read_text(encoding="utf-8")
