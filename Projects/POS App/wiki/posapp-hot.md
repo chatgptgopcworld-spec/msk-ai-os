@@ -5,3 +5,4 @@
 - Translations: 9 languages OK, RTL works; account names and journal text stay English.
 - Not tested: records that post to the books, other roles, true 375 px mobile, WhatsApp, offline/printer hardware.
 - Left in shop: product PRD-000001 (stock 1), stock adj +1, cancelled sale INV-000001, expense Rs 500, day 03 Dec opened 1,000 / closed 400. Books cash -600.
+- PrintBridge analysed (static): unsigned, local-only, no auth token; no malicious behaviour seen.
