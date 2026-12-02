@@ -18,7 +18,10 @@ shown on its login page; cloud sync is off in the demo).
   size, print, PDF, Excel, CSV and WhatsApp share; add/edit/delete/restore; Settings (14 sections); users and
   permissions; 29 more bugs.
 
-## Top issues to fix before real use
+## Fixed build (3 Dec 2026)
+A corrected copy of the demo is ready in `source-mirror/fixed/` (build fix1-20261203), made by `source-mirror/tools/apply_fixes.py`; change list and what is still open in `source-mirror/FIXES.md`. Not yet uploaded to Cloudflare Pages.
+
+## Top issues found (now fixed in the build)
 1. Deleting a client leaves their deposits active and counted in totals, with no warning.
 2. Project-wise report: "Remaining from buyers" + deposits exceeds the project value (Bahria Town).
 3. Full-width charts are cut off when printed; every print footer shows "&amp;amp;".

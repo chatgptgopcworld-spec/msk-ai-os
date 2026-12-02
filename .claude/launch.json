@@ -30,6 +30,20 @@
       "port": 5181
     },
     {
+      "name": "fareed-fixed",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5190",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "Projects/Real Estate & Developers/source-mirror/fixed"
+      ],
+      "port": 5190
+    },
+    {
       "name": "soniprompts-preview",
       "runtimeExecutable": "node",
       "runtimeArgs": [

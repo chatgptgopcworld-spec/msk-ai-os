@@ -18,3 +18,9 @@ type: log
   3D/animation can be turned off in My profile).
 - Test client and deposit left in the demo Recycle bin; Print paper size and device settings restored.
   → [[Fareed-Deep-Feature-Test-2026-12-03]]
+
+## [2026-12-03] build | Fixed demo build fix1-20261203
+- Mirrored the live demo into `source-mirror/original/`; `source-mirror/tools/apply_fixes.py` patches it into `source-mirror/fixed/` (44 named JS fixes + CSS; stops if any patch doesn't match).
+- Fixed: invisible account menu, print footer &amp;, cut-off chart prints, thermal receipt, CEO photo in print, statement ref/date, Excel dates and lakh format, recent-transactions and report sorting, count-chart axes, Project-wise remaining, delete of linked records blocked, cheque reference required, installments overdue-first, portfolio holder column, full WhatsApp shares with numbers and PDF, login landing and error reset, splash edges, login tagline, readable audit/recycle/history, demo data cleanup.
+- Tested locally (preview `fareed-fixed`, port 5190): all checked fixes work, no console errors. Not changed: native date picker format, dashboard Expenses KPI, Re 1 rounding and a few small items (see `source-mirror/FIXES.md`).
+- Corrections: favicon is the Fareed logo (orange arrow came from the test extension); CSV already has a BOM.
