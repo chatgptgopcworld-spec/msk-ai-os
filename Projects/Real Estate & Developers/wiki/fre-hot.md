@@ -9,6 +9,7 @@ word_budget: 500
 Client work for **Fareed Real Estate & Developers** (Lahore; CEO Muhammad Mazhar Fareed Subhani). The client
 asked for a complete analysis and bug test of their business web app, with pros, cons and recommendations.
 Demo: https://fareedestate-demo.pages.dev/ (offline-first PWA on Cloudflare Pages; Manager and CEO demo logins
+Fixed build (fix1-20261203) live on Netlify: https://fareedestate-demo-fixed.netlify.app/ (deployed 3 Dec 2026 via Netlify Drop).
 shown on its login page; cloud sync is off in the demo).
 
 ## Done so far (3 Dec 2026)

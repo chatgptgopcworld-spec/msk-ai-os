@@ -28,3 +28,7 @@ type: log
 ## [2026-12-03] build | Site backups zipped
 - `deliverables/site-builds/`: Fareed-demo-ORIGINAL-live-2026-12-03.zip (the live demo as downloaded) and Fareed-demo-FIXED-fix1-20261203.zip. The live site's `_headers`/`_redirects` are not downloadable (Cloudflare serves them internally).
 - Deploy to the same demo is blocked: the Cloudflare account logged in on this PC (Thecreatorsclubhq) has no Pages projects, so fareedestate-demo is in another account.
+
+## [2026-12-03] deploy | Fixed build live on Netlify
+- Uploaded `source-mirror/fixed/` (build fix1-20261203) via Netlify Drop from the owner's Chrome as a new project, renamed and made public: https://fareedestate-demo-fixed.netlify.app/
+- Note: the Windows zip in `deliverables/site-builds/` has backslash paths that Netlify rejects; a forward-slash zip was made for the upload.
