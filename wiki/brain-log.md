@@ -123,3 +123,7 @@
 - Created `Projects/Real Estate & Developers/` (CLAUDE.md, wiki fre-hot/fre-index/fre-log, raw/, deliverables/audits/).
 - Client work for Fareed Real Estate & Developers (Lahore): round 1 audit and round 2 deep feature test of their web app demo (fareedestate-demo.pages.dev); 20 + 29 bugs, pros and cons.
 - Registered in vault map (section 6 table and rule 10), Projects/CLAUDE.md and brain-index. Hot cache refreshed.
+
+## [2026-12-03] schema | New skill: webapp-audit
+- `AIOS/skills/msk-skill-webapp-audit.md`: the full method from the Real Estate & Developers project (audit rounds, print/export capture, patching built files, service-worker and demo-seed traps, Netlify deploy, verify, close out). Listed in the skill map under Projects.
+- Global Claude Code skill `~/.claude/skills/webapp-audit/SKILL.md` points to it, so `/webapp-audit` works in any project.

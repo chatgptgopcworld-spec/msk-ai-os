@@ -2,7 +2,7 @@
 type: schema
 role: skill-map
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-03
 ---
 # MSK AI OS: skill map
 
@@ -38,6 +38,7 @@ A project's own `CLAUDE.md` may add or replace steps inside that project.
 |---|---|---|
 | new-project | a new, separate piece of work needs its own home | [[msk-skill-new-project]] |
 | import-project | an existing vault/folder should join MSK AI OS | [[msk-skill-import-project]] |
+| webapp-audit | analyse, bug-test, fix and redeploy a client's web app or site (reports, patched build, live link) | [[msk-skill-webapp-audit]] |
 
 ## Chronicler
 | Skill | Use when | File |
