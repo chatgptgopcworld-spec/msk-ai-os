@@ -2,7 +2,7 @@
 type: schema
 role: vault-map
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 # MSK AI OS: vault map
 
@@ -60,6 +60,7 @@ AIOS/
   skills/           One markdown file per procedure (msk-skill-*.md).
 CLAUDE.md           Pointer for Claude.     AGENTS.md  Pointer for other AI tools.
 .claude/launch.json Preview servers for website code (paths relative to the vault root).
+.claude/commands/   Slash commands (/handoff, /pickup); each only points to its skill file.
 raw/
   inbox/            Drop new sources here (PDF, .md, .txt, web clips, images, transcripts).
   sources/YYYY/     Ingested originals, moved here and renamed YYYY-MM-DD-short-slug.ext
@@ -151,6 +152,11 @@ files refer to "rules 7-9".)
    `Projects/Pakistan Legal Aid/cases/` (personal data; only its README is tracked). Any new
    project with its own repo gets a line in `.gitignore`; any folder holding personal data stays
    ignored. How to commit and push: [[msk-skill-git-sync]].
+11. **Session handoffs** (since 2026-12-02): work done in a Claude chat or account is saved into the
+   project as `Projects/<Name>/sessions/<date>-<time>-<prefix>-handoff-<slug>.md` so any other
+   account or computer can continue it. `/handoff` saves, `/pickup` continues; procedure in
+   [[msk-skill-session-handoff]]. Notes never hold secrets; raw transcripts are not committed
+   (`Projects/*/sessions/transcripts/` is git-ignored).
 
 | Project | What it is | Start at |
 |---|---|---|

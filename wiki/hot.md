@@ -1,6 +1,6 @@
 ---
 type: hot-cache
-updated: 2026-11-22
+updated: 2026-12-02
 word_budget: 500
 ---
 # Hot cache
@@ -14,6 +14,7 @@ MSK AI OS is the user's second brain, an Obsidian vault maintained by Claude on 
 - Who the user is: [[msk-me]] (read first). Rules/layout: [[msk-vault-map]]. Procedures: [[msk-skill-map]] → one skill file per job. `CLAUDE.md`/`AGENTS.md` are pointers only.
 - Context about the user: hot.md → [[brain-index]] → linked pages. Read `wiki/` only, never `raw/`.
 - Sources: drop in `raw/inbox/`, then move to `raw/sources/YYYY/` (never edited). Claims cite a source; contradictions recorded, not overwritten.
+- Switching Claude account: `/handoff` before, `/pickup` after.
 - Never mix projects; imported projects keep their own file names and git repos. Timeline [[brain-log]] · big picture [[brain-overview]].
 
 ## Current state of the main wiki
@@ -39,8 +40,7 @@ Set up 22 Oct 2026. No sources ingested yet; inbox empty.
 - AI OS adoption: fill the [BRACKETS] in [[msk-me]]; decide on a Calendar/daily-brief layer and a personal-notes area.
 
 ## Recently changed
+- 2 Dec 2026: new skill [[msk-skill-session-handoff]] (`/handoff`, `/pickup`).
 - 22 Nov 2026: new project **Klipr** (owner's desktop clipping app; built the Streams tab, hardened Google sign-in, rebuilt the installer).
 - 21 Nov 2026: new project **StudioMirror By Studio404** (office edition of InvoMirror; rebranded, unlocked build toolkit).
-- 17 Nov 2026: new project **AI Automation - Studio-404** (ICS Research Portal, versioned).
-- 17 Nov 2026: new project **HR ICS (PWD) STUDIO 404**.
-- 17 Nov 2026: new project **Moonshot Media** (brand kits).
+- 17 Nov 2026: new projects **AI Automation - Studio-404**, **HR ICS (PWD) STUDIO 404** and **Moonshot Media**.
