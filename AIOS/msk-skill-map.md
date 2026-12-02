@@ -36,7 +36,7 @@ A project's own `CLAUDE.md` may add or replace steps inside that project.
 ## Projects
 | Skill | Use when | File |
 |---|---|---|
-| new-project | a new, separate piece of work needs its own home | [[msk-skill-new-project]] |
+| new-project | `/newproject`: a new, separate piece of work needs its own home (also when starting fresh in a new Claude account) | [[msk-skill-new-project]] |
 | import-project | an existing vault/folder should join MSK AI OS | [[msk-skill-import-project]] |
 
 ## Chronicler

@@ -60,7 +60,7 @@ AIOS/
   skills/           One markdown file per procedure (msk-skill-*.md).
 CLAUDE.md           Pointer for Claude.     AGENTS.md  Pointer for other AI tools.
 .claude/launch.json Preview servers for website code (paths relative to the vault root).
-.claude/commands/   Slash commands (/handoff, /pickup); each only points to its skill file.
+.claude/commands/   Slash commands (/handoff, /pickup, /newproject); each only points to its skill file.
 raw/
   inbox/            Drop new sources here (PDF, .md, .txt, web clips, images, transcripts).
   sources/YYYY/     Ingested originals, moved here and renamed YYYY-MM-DD-short-slug.ext
