@@ -61,6 +61,22 @@ All 51 menu pages return HTTP 200, no server errors, no console errors. Every PO
 | B21 | Low | Narrow screens | At 657 px the sidebar stays open and takes ~40 % of the width; the content is squeezed. POS itself adapts well. |
 | B22 | Low | Accessibility | Inputs without labels on report filters (Stock report 4, Sales report 3, Staff 3, Profit 2, Stock audits 2, Write-off 3); sidebar labels start with emoji. |
 
+### Round 4: records that post to the books (owner said yes)
+Flow: cash in hand 0 → expense Rs 500 cash → day open with Rs 1,000 counted → day close with Rs 400 counted
+→ unbalanced Roznamcha entry.
+
+| # | Sev | Where | Finding |
+|---|---|---|---|
+| B23 | **High** | Day open → books | The Rs 1,000 counted at day open is never posted. After the close the drawer holds Rs 400, but the books (dashboard "Cash in hand") show **Rs −600**. Books and drawer are Rs 1,000 apart from day one. |
+| B24 | Medium | Expenses | A cash expense is accepted when cash in hand is Rs 0; cash goes to Rs −500 with no warning. Also accepted before the day was opened. |
+| B25 | Medium | Roznamcha | Voucher numbers have a gap (JV-000001, 000003, 000004): cancelling sale INV-000001 deleted its voucher JV-000002 instead of posting a reversal. Weak audit trail. |
+| B26 | Low | Add Expense | "Cancel" goes to General Roznamcha (`/journal`), not back to Expenses. |
+| B27 | Low | Manual journal | Unbalanced entry (Dr 100 / Cr 50) is rejected (good), but no message appears, only a red "Difference: 50"; the button shows "Processing…" briefly. |
+
+Passed: expense posts a correct double entry (JV-000003, Rs 500/500) and escapes HTML in the narration;
+day-close maths is right (opening 1,000 − 500 = expected 500, counted 400, short −100 booked to 5900 as JV-000004);
+a second close of the same day is blocked ("This day is already closed").
+
 ## 3. Translation results (9 languages × 10 pages)
 
 | Language | Direction | Leftover English (main content) | Sidebar |
@@ -85,9 +101,8 @@ strings in B14 (account names, journal text), not the interface.
 - Language switch is instant and per user; Settings has no "reset all data" button exposed.
 
 ## 5. Not tested (and why)
-- **Records that post to the books:** expenses, day open/close, Roznamcha entries, investment, cheques,
-  purchases, salaries. Only empty-form validation was done, so the trial shop's books stay clean. Each can be
-  tested with one record if the owner agrees that it stays in the history.
+- **Records that post to the books, still untested:** investment, cheques, purchases, salaries (only
+  empty-form validation). Expenses, day open/close and Roznamcha were tested in round 4.
 - **Other roles** (cashier, view-only): needs a second login.
 - **True mobile 375 px:** the Chrome window would not go below 657 px, and popups/iframes are blocked.
 - **WhatsApp share / send buttons:** outward actions.
@@ -98,4 +113,6 @@ strings in B14 (account names, journal text), not the interface.
 - Product `PRD-000001` "ZZ TEST <b>Spray</b> & Co", stock 1 (deleting it books a Rs 100,000 loss).
 - Stock adjustment +1 in stock history and Roznamcha.
 - Sale `INV-000001`, cancelled.
+- Expense Rs 500 "ZZ TEST expense" (JV-000003); day 03 Dec opened (Rs 1,000) and closed (Rs 400, short 100, JV-000004).
+  Cash in hand in the books now reads Rs −600.
 - Language set back to English; sidebar labels set back to shown.
