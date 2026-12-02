@@ -93,9 +93,9 @@
     },
     "hiring-forms/webapp/netlify-site/staff.html": {
       "name": "deliverables/netlify-site/ICS-Netlify-Staff-Page.html",
-      "version": "1.1.1",
-      "sha256": "d590b9c8c73e77d3f8d4c8ad02cf66fe01e3a7eb480487ceea4331498074c909",
-      "updated": "2026-11-17",
+      "version": "1.1.2",
+      "sha256": "05d99ad70b8c5af1482210a12e885e2d737585e725d7a0fbc8954b9bc034104c",
+      "updated": "2026-12-02",
       "history": [
         {
           "version": "1.0.0",
@@ -105,6 +105,11 @@
         {
           "version": "1.1.0",
           "sha256": "b0a396ba93c70b7ff54e8d564ddf9a7cb2c62bf5f8e0da8902332e413da63224",
+          "updated": "2026-11-17"
+        },
+        {
+          "version": "1.1.1",
+          "sha256": "d590b9c8c73e77d3f8d4c8ad02cf66fe01e3a7eb480487ceea4331498074c909",
           "updated": "2026-11-17"
         }
       ]
