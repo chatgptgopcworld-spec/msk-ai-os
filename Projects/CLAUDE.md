@@ -13,6 +13,7 @@ log. Read the vault map `AIOS/msk-vault-map.md` first (section 6, "Projects"), t
 | `HR ICS (PWD) STUDIO 404/` | `HR ICS (PWD) STUDIO 404/CLAUDE.md`, then `wiki/hr-hot.md`, `VERSIONS.md` (ICS hiring system, versioned files; tracked by msk-ai-os; `private/` not in git) |
 | `AI Automation - Studio-404/` | `AI Automation - Studio-404/CLAUDE.md`, then `wiki/s404-hot.md`, `VERSIONS.md` (ICS Research Portal, versioned files; tracked by msk-ai-os; `private/` not in git) |
 | `StudioMirror By Studio404/` | `StudioMirror By Studio404/CLAUDE.md`, then `wiki/sm-hot.md`, `wiki/sm-index.md` (owner's office edition of InvoMirror; build toolkit; tracked by msk-ai-os; exe/`py311` not in git) |
+| `Real Estate & Developers/` | `Real Estate & Developers/CLAUDE.md`, then `wiki/fre-hot.md`, `wiki/fre-index.md` (client work: Fareed Real Estate web app audit; tracked by msk-ai-os) |
 | `Klipr/` | `Klipr/CLAUDE.md`, then `wiki/hot.md`, `wiki/index.md` (owner's Klipr desktop clipping app; standard project wiki; own git repo since 2026-11-23; app source is its own repo outside the vault) |
 | `Hamzi Prompts/` | `Hamzi Prompts/CLAUDE.md`, then `wiki/hot.md`, `wiki/index.md` (git repo) |
 | `Prompts Website/` | `Prompts Website/CLAUDE.md`, then `wiki/hot.md`, `wiki/index.md` (git repo; code repo in `projects/soniprompts/`) |

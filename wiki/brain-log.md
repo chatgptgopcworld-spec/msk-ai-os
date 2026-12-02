@@ -118,3 +118,8 @@
 - The owner's own Windows desktop clipping app (Electron + React/Vite + Python FastAPI); turns long videos AND live streams into captioned vertical shorts, on-device. Source is its own git repo OUTSIDE the vault at `Downloads\Klipr\03-Source-And-Development\klipr-release`; build project at `Downloads\Klipr-Build\app`; sign-in via the `klipr-license-worker` Cloudflare Worker.
 - This session's work (see [[klipr-log]]): built the **Streams** tab, hardened **Google sign-in**, fixed the add-row layout / **Settings icon** / sign-in **logo**, and rebuilt the installer `Klipr-Setup-1.0.0.exe`.
 - Registered in vault map (sections 6 and 10), Projects/CLAUDE.md and brain-index.
+
+## [2026-12-03] schema | New project: Real Estate & Developers
+- Created `Projects/Real Estate & Developers/` (CLAUDE.md, wiki fre-hot/fre-index/fre-log, raw/, deliverables/audits/).
+- Client work for Fareed Real Estate & Developers (Lahore): round 1 audit and round 2 deep feature test of their web app demo (fareedestate-demo.pages.dev); 20 + 29 bugs, pros and cons.
+- Registered in vault map (section 6 table and rule 10), Projects/CLAUDE.md and brain-index. Hot cache refreshed.
