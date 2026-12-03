@@ -1,0 +1,340 @@
+# Spanish (Español)
+Dashboard|Panel
+SELLING|VENTAS
+Sales|Ventas
+Recent Sales|Ventas recientes
+Estimates|Presupuestos
+Sale orders|Pedidos de venta
+Delivery notes|Albaranes
+Customers / Suppliers|Clientes / Proveedores
+Customers & Suppliers|Clientes y proveedores
+Credit recovery|Cobro de créditos
+Payment reminders|Recordatorios de pago
+Areas|Zonas
+Party Report|Informe de terceros
+STOCK & PURCHASES|INVENTARIO Y COMPRAS
+Products|Productos
+Categories|Categorías
+Brands|Marcas
+Units|Unidades
+WhatsApp catalog|Catálogo de WhatsApp
+Stock|Inventario
+Reorder from supplier|Reponer del proveedor
+Audit report|Informe de auditoría
+Returns register|Registro de devoluciones
+Stock Transfers|Traspasos de inventario
+Transfers|Traspasos
+Stock Adjustment|Ajuste de inventario
+Adjustment|Ajuste
+Stock audit|Recuento de inventario
+Stock Write-off|Baja de inventario
+Purchases|Compras
+Purchase orders|Órdenes de compra
+Purchase Returns|Devoluciones de compra
+MONEY|DINERO
+Accounts|Cuentas
+Bank Accounts|Cuentas bancarias
+Expenses|Gastos
+Day open / close|Apertura / cierre del día
+General Roznamcha|Libro diario general
+Daily Book|Libro del día
+Investment|Inversión
+Cheques|Cheques
+Reports|Informes
+All reports|Todos los informes
+Today's report|Informe de hoy
+Sales Report|Informe de ventas
+Profit & Loss|Pérdidas y ganancias
+Stock Report|Informe de inventario
+Staff Performance|Rendimiento del personal
+Staff performance|Rendimiento del personal
+TEAM & SETTINGS|EQUIPO Y AJUSTES
+Employees|Empleados
+Attendance|Asistencia
+Payroll|Nómina
+Advances & part payments|Anticipos y pagos parciales
+Settings|Ajustes
+Payment methods|Métodos de pago
+Branches|Sucursales
+Printer setup|Configuración de impresora
+Home|Inicio
+Profile|Perfil
+Back|Volver
+Add|Añadir
+Add Account|Añadir cuenta
+Add Branch|Añadir sucursal
+Add Brand|Añadir marca
+Add Category|Añadir categoría
+Add Employee|Añadir empleado
+Add Expense|Añadir gasto
+Add Product|Añadir producto
+Add Unit|Añadir unidad
+New Sale|Nueva venta
+Receive purchase|Recibir compra
+Quick Payment|Pago rápido
+Quick pay|Pago rápido
+Download PDF|Descargar PDF
+Search|Buscar
+Save|Guardar
+Cancel|Cancelar
+Edit|Editar
+Delete|Eliminar
+View|Ver
+Print|Imprimir
+Share|Compartir
+Actions|Acciones
+Action|Acción
+Name|Nombre
+Type|Tipo
+Phone|Teléfono
+Address|Dirección
+Balance|Saldo
+Status|Estado
+Date|Fecha
+From|Desde
+To|Hasta
+Total|Total
+Amount|Importe
+Paid|Pagado
+Due|Pendiente
+Payment|Pago
+Payment method|Método de pago
+Method|Método
+Customer|Cliente
+Customers|Clientes
+Supplier|Proveedor
+Product|Producto
+Category|Categoría
+Brand|Marca
+Unit|Unidad
+Code|Código
+Price|Precio
+Cost price|Precio de costo
+Purchase Price|Precio de compra
+Purchase price|Precio de compra
+Sale Price|Precio de venta
+Sale price|Precio de venta
+Wholesale Price|Precio mayorista
+Wholesale price|Precio mayorista
+Qty|Cant.
+Quantity|Cantidad
+Items|Artículos
+items|artículos
+Invoice No.|N.º de factura
+Invoices|Facturas
+Narration|Concepto
+Note|Nota
+Debit|Debe
+Credit|Haber
+Profit|Ganancia
+Margin|Margen
+Revenue|Ingresos
+Expense|Gasto
+Expense Account|Cuenta de gasto
+Today|Hoy
+Yesterday|Ayer
+This week|Esta semana
+This month|Este mes
+Last month|Mes pasado
+Last 7 days|Últimos 7 días
+All time|Todo el tiempo
+All|Todos
+Cash|Efectivo
+Card|Tarjeta
+Bank|Banco
+Bank transfer|Transferencia bancaria
+Cheque|Cheque
+Udhar|Crédito
+Udhar (credit)|Crédito
+Udhar (Credit)|Crédito
+Udhaar (credit)|Crédito
+Walk-in customer|Cliente de mostrador
+CUSTOMERS|CLIENTES
+SUPPLIERS|PROVEEDORES
+UDHAR ACCOUNTS|CUENTAS A CRÉDITO
+CUSTOMER CREDIT (UDHAR)|CRÉDITO DE CLIENTES
+SUPPLIER CREDIT (PAYABLE)|DEUDA CON PROVEEDORES
+PAYABLE ACCOUNTS|CUENTAS POR PAGAR
+TODAY'S SALES|VENTAS DE HOY
+THIS MONTH|ESTE MES
+CASH IN HAND|EFECTIVO EN CAJA
+UDHAR TO COLLECT|CRÉDITO POR COBRAR
+LOW STOCK|POCO INVENTARIO
+INACTIVE PRODUCTS|PRODUCTOS INACTIVOS
+Latest sales|Últimas ventas
+Udhar to collect|Crédito por cobrar
+Low stock|Poco inventario
+See all|Ver todo
+Analytics|Análisis
+Sales per day|Ventas por día
+Cash Flow|Flujo de caja
+Busy hours & payments|Horas pico y pagos
+Selling the most|Más vendidos
+Not selling|Sin ventas
+Average bill|Ticket promedio
+Out of stock|Agotado
+In stock|En inventario
+Stock value|Valor del inventario
+Alert at|Alerta en
+Opening balance|Saldo inicial
+Opening Balance|Saldo inicial
+Opening Cash|Efectivo inicial
+Expected in drawer|Esperado en caja
+Counted Cash|Efectivo contado
+Close Day|Cerrar el día
+Close the day|Cerrar el día
+Drawer reconciliation|Arqueo de caja
+TODAY'S ACTIVITY|ACTIVIDAD DE HOY
+Subtotal|Subtotal
+Discount|Descuento
+Order discount|Descuento del pedido
+Bill discount|Descuento de factura
+Tax|Impuesto
+TOTAL|TOTAL
+Change|Cambio
+Received|Recibido
+Cart|Carrito
+Hold|Aparcar
+Return|Devolución
+Exchange|Cambio de producto
+Receive payment|Recibir pago
+CHECKOUT|COBRAR
+Checkout|Cobrar
+Retail|Minorista
+Wholesale|Mayorista
+Quick item|Artículo rápido
+Search / Barcode|Buscar / Código de barras
+Online|En línea
+Full Screen|Pantalla completa
+Logout|Cerrar sesión
+POS Terminal|Terminal TPV
+Shop|Tienda
+Receipt|Recibo
+Permissions|Permisos
+Features|Funciones
+Languages|Idiomas
+Theme POS|Tema del TPV
+Label printing|Impresión de etiquetas
+Urdu typing & voice|Escritura en urdu y voz
+Mobile services|Servicios móviles
+Shop Name|Nombre de la tienda
+SHOP DETAILS|DATOS DE LA TIENDA
+BILLS AND MONEY|FACTURAS Y DINERO
+Currency|Moneda
+Invoice prefix|Prefijo de factura
+Default tax rate|Impuesto por defecto
+Timezone|Zona horaria
+Authorized signature|Firma autorizada
+Sign|Firma
+POS day open & close|Apertura y cierre del día en TPV
+Storage space|Almacenamiento
+Download all my data|Descargar todos mis datos
+Add cover photo|Añadir foto de portada
+Editing settings for|Editando ajustes de
+Live preview|Vista previa
+What to print|Qué imprimir
+Font size|Tamaño de letra
+Both layouts|Ambos diseños
+Receipt format|Formato del recibo
+Thermal paper size|Tamaño de papel térmico
+Wholesale paper size|Tamaño de papel mayorista
+Thermal slip|Ticket térmico
+Back to default|Restablecer
+Money goes to|El dinero va a
+Cash in hand|Efectivo en caja
+Bank account|Cuenta bancaria
+Always on|Siempre activo
+Show|Mostrar
+BUILT-IN|INTEGRADO
+Receipt shop name|Nombre de tienda en el recibo
+Receipt logo|Logo del recibo
+Main Branch|Sucursal principal
+Active|Activo
+Check again|Comprobar de nuevo
+Before you start|Antes de empezar
+Setup in 8 easy steps|Configuración en 8 pasos
+Every day|Cada día
+Problems and fixes|Problemas y soluciones
+Employee|Empleado
+Designation|Cargo
+Monthly Salary|Salario mensual
+Present|Presente
+Absent|Ausente
+Leave|Permiso
+Salaries|Salarios
+Net Pay|Pago neto
+Area|Zona
+Route day|Día de ruta
+Difference|Diferencia
+Reason|Motivo
+Write Off|Dar de baja
+Estimated Loss|Pérdida estimada
+Scan barcode|Escanear código
+Supplier invoice no.|N.º factura proveedor
+Purchase date|Fecha de compra
+Paid now|Pagado ahora
+Review|Resumen
+Confirm & receive purchase|Confirmar y recibir compra
+Day opened at|Día abierto a las
+Run|Ejecutar
+Apply|Aplicar
+Filter|Filtrar
+Download Excel|Descargar Excel
+Count sheet|Hoja de recuento
+Deleted products|Productos eliminados
+Bulk import|Importación masiva
+Select all|Seleccionar todo
+No barcode|Sin código
+Correct stock|Corregir inventario
+Stock after|Inventario después
+Voucher|Asiento
+Cheque No.|N.º de cheque
+Pending|Pendiente
+Cleared|Cobrado
+Bounced|Devuelto
+Money in business|Dinero en el negocio
+Withdrawal|Retiro
+Owner / partner|Dueño / socio
+Add partner|Añadir socio
+Add payments|Añadir pagos
+Total sales|Ventas totales
+Gross profit|Ganancia bruta
+Net profit|Ganancia neta
+Income Statement|Estado de resultados
+Daily breakdown|Detalle diario
+Chart of Accounts|Plan de cuentas
+Asset|Activo
+Liability|Pasivo
+Equity|Patrimonio
+Income|Ingreso
+Account|Cuenta
+Account Title|Titular
+Account Number|Número de cuenta
+In the bank now|En el banco ahora
+Opening stock|Inventario inicial
+Low-stock alert|Alerta de poco inventario
+Expiry date|Fecha de caducidad
+Image|Imagen
+Barcode|Código de barras
+Select|Seleccionar
+Select —|Seleccionar —
+Grocery|Abarrotes
+Drinks|Bebidas
+Household|Hogar
+Thank you for your business!|¡Gracias por su compra!
+Credit without customer|Crédito sin cliente
+Custom dates|Fechas personalizadas
+Overdue|Vencido
+Upcoming|Próximos
+Sort by|Ordenar por
+Sale return|Devolución de venta
+Purchase return|Devolución de compra
+Open|Abierto
+Draft|Borrador
+Confirmed|Confirmado
+Cancelled|Cancelado
+Partly paid|Pago parcial
+Expected|Esperado
+Ordered|Pedido
+Partially received|Recibido en parte
+English|Inglés

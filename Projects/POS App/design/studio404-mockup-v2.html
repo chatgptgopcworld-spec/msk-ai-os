@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio 404 POS · Mockup v2</title>
+<style>
+:root{--brand:#4f46e5;--brand-d:#4338ca;--brand-l:#eef2ff;--ink:#111827;--mut:#6b7280;--line:#e5e7eb;--bg:#f3f4f6;
+font-family:"Nunito Sans","Segoe UI",system-ui,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-size:14px}
+.screen{display:none}.screen.on{display:block}
+.switch{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#111827;padding:5px;border-radius:99px;display:flex;gap:4px;z-index:9}
+.switch button{border:0;background:transparent;color:#d1d5db;padding:8px 16px;border-radius:99px;font:inherit;font-weight:700;cursor:pointer}.switch button.on{background:#fff;color:#111827}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px}
+.mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#6366f1,#4338ca);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800}
+/* shell */
+.shell{display:flex;min-height:100vh}
+.side{width:232px;background:#fff;border-right:1px solid var(--line);flex:none;position:sticky;top:0;height:100vh;overflow:auto}
+.side .logo{padding:14px 14px 10px;border-bottom:1px solid var(--line);justify-content:space-between}
+.side .logo span{display:flex;align-items:center;gap:9px}
+.nav{padding:8px}
+.nav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;color:#374151;text-decoration:none;font-weight:600;font-size:13.5px}
+.nav a:hover{background:#f9fafb}.nav a.on{background:var(--brand);color:#fff;box-shadow:0 4px 10px rgba(79,70,229,.3)}
+.nav a .ar{margin-left:auto;color:#9ca3af;font-size:11px}
+.sec{font-size:10.5px;font-weight:800;color:#9ca3af;letter-spacing:.08em;margin:12px 10px 4px}
+.main{flex:1;min-width:0}
+.top{height:56px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:0 20px}
+.chip{border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-weight:600;font-size:12.5px;background:#fff;color:#374151}
+.bell{width:34px;height:34px;border-radius:8px;background:#fef3c7;display:grid;place-items:center}
+.user{display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px}
+.av{width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800}
+.page{padding:16px 20px 90px}
+.quick{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:14px}
+.qb{border:0;border-radius:10px;padding:13px;color:#fff;font:inherit;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 4px 10px rgba(0,0,0,.08);cursor:pointer}
+.hero{border-radius:14px;padding:22px 24px;color:#fff;background:linear-gradient(110deg,#0f172a 0%,#1e1b4b 55%,#312e81 100%);display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;min-height:118px}
+.hero small{color:#c7d2fe;font-weight:600}.hero h1{margin:6px 0 0;font-size:28px}
+.today{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 16px;text-align:right;min-width:260px}
+.today span{font-size:11px;font-weight:800;letter-spacing:.06em;color:#c7d2fe}.today b{display:block;font-size:28px;margin:2px 0 6px}
+.today .tg{display:flex;gap:6px;justify-content:flex-end;font-size:11px;font-weight:700}.today .tg i{font-style:normal;background:rgba(255,255,255,.12);padding:3px 7px;border-radius:6px}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:14px}
+.kp{border-radius:12px;padding:14px;color:#fff;position:relative;overflow:hidden;min-height:118px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.kp .lb{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.05em}
+.kp .lb i{font-style:normal;width:26px;height:26px;border-radius:7px;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:14px}
+.kp b{display:block;font-size:22px;margin:12px 0 4px}.kp small{font-size:11.5px;opacity:.9}
+.kp .go{position:absolute;right:12px;bottom:10px;opacity:.8}
+.kp .ghost{position:absolute;right:-10px;top:-12px;font-size:58px;opacity:.15}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.ch{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.ch h3{margin:0;font-size:15px}
+.dark{background:#111827;color:#fff;border:0;border-radius:8px;padding:7px 12px;font-weight:700;font:inherit;font-size:12.5px}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.pills span{border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-weight:700;font-size:12.5px;background:#fff}
+.pills span.on{background:#111827;color:#fff;border-color:#111827}
+.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.mini div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.mini span{font-size:11.5px;color:var(--mut)}.mini b{display:block;font-size:17px}
+.mini em{font-style:normal;font-size:11px;background:#f3f4f6;border-radius:5px;padding:1px 5px;color:var(--mut)}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f3f4f6}
+.row .c{width:32px;height:32px;border-radius:50%;background:var(--brand-l);color:var(--brand);display:grid;place-items:center;font-weight:800}
+.row .t{flex:1}.row .t b{display:block;font-size:13px}.row .t small{color:var(--mut);font-size:11.5px}
+.ok{color:#059669;font-weight:700;text-align:center;padding:18px 0}
+/* POS */
+.pos{height:100vh;display:grid;grid-template-rows:54px 1fr;background:var(--bg)}
+.ptop{display:flex;align-items:center;gap:10px;padding:0 14px;background:#fff;border-bottom:1px solid var(--line)}
+.ptop .sp{flex:1}
+.on-b{background:#ecfdf5;color:#059669;border:1px solid #a7f3d0;border-radius:8px;padding:6px 10px;font-weight:800;font-size:12px}
+.pb{display:grid;grid-template-columns:1fr 1.25fr;gap:10px;padding:10px;min-height:0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.tabs3{display:flex;gap:6px;padding:10px 10px 0}
+.tabs3 span{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-weight:700;font-size:12px}.tabs3 span.on{background:#111827;color:#fff;border-color:#111827}
+.srch{margin:10px;background:#f3f4f6;border-radius:10px;padding:11px 14px;color:#9ca3af;font-weight:600}
+.pr{display:flex;gap:6px;padding:0 10px 10px;border-bottom:1px solid var(--line)}
+.pr span{border-radius:7px;padding:6px 10px;font-weight:800;font-size:12px;border:1px solid var(--line)}
+.grid{padding:10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px;overflow:auto;align-content:start}
+.pt{border:1px solid var(--line);border-radius:10px;padding:8px;font-size:12px;position:relative}
+.pt .im{height:52px;border-radius:8px;background:#f3f4f6;display:grid;place-items:center;font-size:22px;margin-bottom:6px}
+.pt b{display:block;font-size:12px;line-height:1.2;height:29px;overflow:hidden}
+.pt .p{color:var(--brand);font-weight:800;font-size:13px;margin-top:3px}
+.pt small{color:#9ca3af;font-size:10.5px}
+.pt .s{position:absolute;right:8px;bottom:22px;color:#059669;font-weight:800;font-size:11px}
+.pt.out{opacity:.5}.pt.out .s{color:#dc2626}
+.cbar{display:flex;align-items:center;gap:6px;padding:10px;border-bottom:1px solid var(--line)}
+.cbar h3{margin:0;font-size:15px;flex:1}.cbar h3 small{color:#9ca3af;font-weight:600;font-size:12px}
+.sb{border:0;border-radius:7px;padding:6px 10px;color:#fff;font:inherit;font-weight:800;font-size:11.5px}
+.lines{flex:1;overflow:auto;padding:0 10px}
+.ln{display:grid;grid-template-columns:1fr 86px 80px 90px 24px;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #f3f4f6;font-size:13px}
+.ln input{width:100%;border:1px solid var(--line);border-radius:7px;padding:5px;text-align:center;font:inherit}
+.ln .a{text-align:right;font-weight:800}
+.foot{padding:10px;border-top:1px solid var(--line)}
+.sub{display:flex;gap:12px;font-size:12.5px;color:var(--mut);align-items:center}.sub input{width:80px;border:1px solid var(--line);border-radius:6px;padding:4px 6px;text-align:right}
+.tot{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(90deg,#4338ca,#6366f1);color:#fff;border-radius:9px;padding:10px 14px;margin:8px 0;font-weight:800}
+.tot b{font-size:22px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.in{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:inherit;background:#fff}
+.lab{font-size:11.5px;font-weight:700;color:#374151;margin-bottom:3px}
+.cust{display:flex;gap:6px}.cust button{border:0;background:var(--brand);color:#fff;border-radius:8px;width:38px;font-size:18px;font-weight:800}
+.chg{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mut)}.chg b{color:#059669;font-size:15px}
+.co{width:100%;border:0;border-radius:10px;padding:13px;font:inherit;font-weight:800;font-size:16px;color:#fff;background:linear-gradient(90deg,#059669,#10b981);margin-top:8px;display:flex;justify-content:center;gap:10px;align-items:center}
+.co kbd{background:rgba(255,255,255,.25);border-radius:5px;padding:2px 6px;font-size:11px}
+</style>
+</head>
+<body>
+
+<section class="screen on" id="s-dash"><div class="shell">
+  <aside class="side">
+    <div class="logo"><span><span class="mark">404</span>Studio 404</span><span style="color:#9ca3af">☰</span></div>
+    <nav class="nav">
+      <a class="on">🏠 Dashboard</a>
+      <div class="sec">SELLING</div>
+      <a>🛒 POS</a><a>🧾 Sales<span class="ar">⌄</span></a><a>👥 Customers / Suppliers<span class="ar">⌄</span></a>
+      <div class="sec">STOCK &amp; PURCHASES</div>
+      <a>🏷️ Products<span class="ar">⌄</span></a><a>📦 Stock<span class="ar">⌄</span></a><a>📥 Purchases<span class="ar">⌄</span></a>
+      <div class="sec">MONEY</div>
+      <a>📒 Accounts<span class="ar">⌄</span></a><a>💸 Expenses</a><a>🔐 Day open / close</a><a>📗 General Roznamcha<span class="ar">⌄</span></a><a>🏦 Investment</a><a>💳 Cheques</a><a>📊 Reports<span class="ar">⌄</span></a>
+      <div class="sec">TEAM &amp; SETTINGS</div>
+      <a>👔 HR<span class="ar">⌄</span></a><a>⚙️ Settings<span class="ar">⌄</span></a><a>🖨️ Printer</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="top"><span class="chip">03 Dec 2026 · 04:00 PM</span><span class="chip">English ⌄</span><span class="bell">🔔</span><span class="user"><span class="av">M</span>Muhammad ShahZaib ⌄</span></header>
+    <div class="page">
+      <div class="quick">
+        <button class="qb" style="background:#4f46e5">🛒 POS</button>
+        <button class="qb" style="background:#0891b2">🧾 Recent Sales</button>
+        <button class="qb" style="background:#059669">📦 Products</button>
+        <button class="qb" style="background:#e11d48">💸 Expenses</button>
+        <button class="qb" style="background:#111827">🔐 Close the day</button>
+      </div>
+      <div class="hero">
+        <div><small>Thursday, 03 Dec 2026</small><h1>Good afternoon, Muhammad 👋</h1></div>
+        <div class="today"><span>TODAY'S SALES</span><b>Rs 48,650</b><div class="tg"><i>▲ 12% vs yesterday</i><i>24 Bills today</i><i style="color:#6ee7b7">Profit Rs 9,240</i></div></div>
+      </div>
+      <div class="kpis">
+        <div class="kp" style="background:linear-gradient(135deg,#6366f1,#4338ca)"><span class="ghost">📅</span><div class="lb"><i>📅</i>THIS MONTH</div><b>Rs 6,82,400</b><small>Profit Rs 1,21,300</small><span class="go">→</span></div>
+        <div class="kp" style="background:linear-gradient(135deg,#10b981,#047857)"><span class="ghost">💵</span><div class="lb"><i>💵</i>CASH IN HAND</div><b>Rs 31,450</b><small>Books = drawer ✓</small><span class="go">→</span></div>
+        <div class="kp" style="background:linear-gradient(135deg,#f43f5e,#be123c)"><span class="ghost">📒</span><div class="lb"><i>📒</i>UDHAR TO COLLECT</div><b>Rs 74,900</b><small>12 customers</small><span class="go">→</span></div>
+        <div class="kp" style="background:linear-gradient(135deg,#f59e0b,#c2410c)"><span class="ghost">📦</span><div class="lb"><i>📦</i>LOW STOCK</div><b>4</b><small>2 out of stock</small><span class="go">→</span></div>
+        <div class="kp" style="background:linear-gradient(135deg,#64748b,#334155)"><span class="ghost">🚫</span><div class="lb"><i>🚫</i>INACTIVE PRODUCTS</div><b>3</b><small>Not shown in POS</small><span class="go">→</span></div>
+      </div>
+      <div class="card">
+        <div class="ch"><h3>📊 Analytics</h3><button class="dark">📅 30 days ▾</button></div>
+        <div class="pills"><span class="on">📈 Sales per day</span><span>💰 Profit &amp; Loss</span><span>💵 Cash Flow</span><span>📒 Udhaar (credit)</span><span>⏰ Busy hours &amp; payments</span><span style="margin-left:auto">More ▾</span></div>
+        <div class="ch" style="margin-bottom:8px"><b>Sales per day</b><a style="color:var(--brand);font-weight:700;font-size:12.5px">Full report →</a></div>
+        <div class="mini"><div><span>Sales</span><b>Rs 6,82,400</b><em>▲ 8% vs previous 30 days</em></div><div><span>Invoices</span><b>612</b><em>▲ 5%</em></div><div><span>Average bill</span><b>Rs 1,115</b><em>▲ 3%</em></div><div><span>Profit</span><b>Rs 1,21,300</b><em>Margin 17.8%</em></div></div>
+        <svg viewBox="0 0 900 180" width="100%" height="180" preserveAspectRatio="none">
+          <g stroke="#f1f5f9"><line x1="0" x2="900" y1="30" y2="30"/><line x1="0" x2="900" y1="75" y2="75"/><line x1="0" x2="900" y1="120" y2="120"/><line x1="0" x2="900" y1="165" y2="165"/></g>
+          <polyline fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5" points="0,140 90,132 180,125 270,128 360,112 450,110 540,98 630,96 720,86 810,82 900,76"/>
+          <polyline fill="none" stroke="#4f46e5" stroke-width="3" points="0,130 45,118 90,124 135,100 180,108 225,88 270,96 315,76 360,84 405,64 450,72 495,58 540,66 585,50 630,60 675,44 720,52 765,36 810,46 855,30 900,38"/>
+          <g fill="#fff" stroke="#4f46e5" stroke-width="2"><circle cx="135" cy="100" r="3.5"/><circle cx="315" cy="76" r="3.5"/><circle cx="495" cy="58" r="3.5"/><circle cx="675" cy="44" r="3.5"/><circle cx="855" cy="30" r="3.5"/></g>
+        </svg>
+      </div>
+      <div class="tri">
+        <div class="card"><div class="ch"><h3>🧾 Latest sales</h3><a style="color:var(--brand);font-weight:700;font-size:12.5px">See all →</a></div>
+          <div class="row"><span class="c">W</span><span class="t"><b>Walk-in customer</b><small>INV-000624 · 2 min ago</small></span><b>Rs 2,350</b></div>
+          <div class="row"><span class="c">A</span><span class="t"><b>Ahmed Traders</b><small>INV-000623 · 14 min ago</small></span><b>Rs 18,400</b></div>
+          <div class="row"><span class="c">W</span><span class="t"><b>Walk-in customer</b><small>INV-000622 · 31 min ago</small></span><b>Rs 960</b></div></div>
+        <div class="card"><div class="ch"><h3>📒 Udhar to collect</h3><a style="color:var(--brand);font-weight:700;font-size:12.5px">See all →</a></div>
+          <div class="row"><span class="c" style="background:#ffe4e6;color:#be123c">A</span><span class="t"><b>Ahmed Traders</b><small>0300 1234567 · 34 days</small></span><b style="color:#be123c">Rs 42,400</b></div>
+          <div class="row"><span class="c" style="background:#ffe4e6;color:#be123c">B</span><span class="t"><b>Bilal Kiryana</b><small>0321 7654321 · 12 days</small></span><b style="color:#be123c">Rs 18,500</b></div></div>
+        <div class="card"><div class="ch"><h3>📦 Low stock</h3><a style="color:var(--brand);font-weight:700;font-size:12.5px">See all →</a></div>
+          <div class="row"><span class="t"><b>Cooking oil 5L</b><small>Alert at 10</small></span><b style="color:#c2410c">2 left</b></div>
+          <div class="row"><span class="t"><b>Tissue box</b><small>Alert at 5</small></span><b style="color:#dc2626">Out</b></div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="screen" id="s-pos"><div class="pos">
+  <div class="ptop"><span class="chip">← Back</span><span class="chip">🧾 Recent Sales</span><span class="logo" style="font-size:16px">🛒 POS Terminal</span><span class="sp"></span>
+    <span class="on-b">● Online</span><span class="chip">🏬 Main Branch</span><span class="chip">03 Dec 2026 · 04:05 PM</span><span class="chip">English ⌄</span><span class="chip">⛶ Full Screen</span><span class="chip">Logout</span></div>
+  <div class="pb">
+    <div class="panel">
+      <div class="tabs3"><span class="on">🔍 Search</span><span>🏷 Category</span><span>™ Brand</span></div>
+      <div class="srch">🔍 Search / Barcode…</div>
+      <div class="pr"><span style="background:#4f46e5;color:#fff;border-color:#4f46e5">🏷️ Retail</span><span>📦 Wholesale Price</span><span style="background:#111827;color:#fff;border-color:#111827">+ Quick item</span></div>
+      <div class="grid">
+        <div class="pt"><div class="im">🍚</div><b>Basmati rice 5kg</b><div class="p">Rs 1,850</div><small>CP Rs 1,650</small><span class="s">18</span></div>
+        <div class="pt"><div class="im">🫒</div><b>Cooking oil 1L</b><div class="p">Rs 580</div><small>CP Rs 520</small><span class="s">30</span></div>
+        <div class="pt"><div class="im">🧂</div><b>Sugar 1kg</b><div class="p">Rs 160</div><small>CP Rs 145</small><span class="s">49</span></div>
+        <div class="pt"><div class="im">🍵</div><b>Tea 950g</b><div class="p">Rs 1,650</div><small>CP Rs 1,480</small><span class="s">12</span></div>
+        <div class="pt"><div class="im">💧</div><b>Mineral water 1.5L</b><div class="p">Rs 100</div><small>CP Rs 70</small><span class="s">48</span></div>
+        <div class="pt"><div class="im">🥤</div><b>Cola 1.5L</b><div class="p">Rs 210</div><small>CP Rs 170</small><span class="s">21</span></div>
+        <div class="pt"><div class="im">🧃</div><b>Mango juice 1L</b><div class="p">Rs 320</div><small>CP Rs 260</small><span class="s" style="color:#c2410c">3</span></div>
+        <div class="pt"><div class="im">🧴</div><b>Dish soap 500ml</b><div class="p">Rs 260</div><small>CP Rs 210</small><span class="s">15</span></div>
+        <div class="pt"><div class="im">🧺</div><b>Washing powder 1kg</b><div class="p">Rs 450</div><small>CP Rs 380</small><span class="s">10</span></div>
+        <div class="pt out"><div class="im">🧻</div><b>Tissue box</b><div class="p">Rs 160</div><small>Out of stock</small><span class="s">0</span></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="cbar"><h3>🛒 Cart <small>3 items</small></h3>
+        <button class="sb" style="background:#f97316">↩ Return</button><button class="sb" style="background:#7c3aed">🔄 Exchange</button><button class="sb" style="background:#f59e0b">🅿 Hold</button><button class="sb" style="background:#9ca3af">🅿 Held (0)</button><button class="sb" style="background:#059669">📥 Receive payment</button></div>
+      <div class="lines">
+        <div class="ln" style="color:var(--mut);font-size:11.5px;font-weight:700"><span>ITEM</span><span>QTY</span><span>PRICE</span><span style="text-align:right">AMOUNT</span><span></span></div>
+        <div class="ln"><span><b>Basmati rice 5kg</b></span><input value="2"><input value="1850"><span class="a">Rs 3,700</span><span>✕</span></div>
+        <div class="ln"><span><b>Sugar 1kg</b></span><input value="1"><input value="160"><span class="a">Rs 160</span><span>✕</span></div>
+        <div class="ln"><span><b>Cola 1.5L</b></span><input value="3"><input value="200"><span class="a">Rs 600</span><span>✕</span></div>
+      </div>
+      <div class="foot">
+        <div class="sub"><span>Subtotal Rs 4,460</span><span>Tax Rs 0</span><span>Order discount <input value="60"></span></div>
+        <div class="tot"><span>TOTAL</span><b>Rs 4,400</b></div>
+        <div class="f2"><div><div class="lab">Customer</div><div class="cust"><input class="in" placeholder="Walk-in customer: Search…"><button>+</button></div></div>
+          <div><div class="lab">Payment method</div><select class="in"><option>💵 Cash</option><option>📒 Udhar (credit)</option><option>💳 Card</option><option>🏦 Bank transfer</option><option>📃 Cheque</option><option>📱 JazzCash</option><option>📱 Easypaisa</option></select></div></div>
+        <div class="f2"><div><div class="lab">📅 Sale date</div><input class="in" value="Thu, 03 Dec 2026"></div>
+          <div><div class="lab">Received</div><input class="in" value="5,000" style="text-align:right;font-weight:800"><div class="chg"><span>Change</span><b>Rs 600</b></div></div></div>
+        <button class="co">✓ CHECKOUT Rs 4,400 <kbd>F9 / F12</kbd></button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<div class="switch"><button data-s="dash" class="on">Dashboard</button><button data-s="pos">POS</button></div>
+<script>
+document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id==='s-'+b.dataset.s));document.querySelectorAll('.switch button').forEach(x=>x.classList.toggle('on',x===b));scrollTo(0,0)});
+</script>
+</body>
+</html>

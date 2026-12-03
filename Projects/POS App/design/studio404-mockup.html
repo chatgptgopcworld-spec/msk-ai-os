@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio 404 POS · Design mockup</title>
+<style>
+:root{--pri:#4338ca;--pri2:#6366f1;--pri-l:#eef2ff;--acc:#06b6d4;--ok:#059669;--bad:#e11d48;--warn:#d97706;--ink:#0f172a;--mut:#64748b;--line:#e2e8f0;--bg:#f8fafc;--card:#fff;
+--sh:0 1px 2px rgba(15,23,42,.04),0 4px 16px rgba(15,23,42,.06);font-family:"Segoe UI Variable","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-size:14px}
+svg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.switch{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);padding:5px;border-radius:99px;display:flex;gap:4px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.switch button{border:0;background:transparent;color:#cbd5e1;padding:8px 16px;border-radius:99px;font:inherit;font-weight:600;cursor:pointer}
+.switch button.on{background:#fff;color:var(--ink)}
+.screen{display:none}.screen.on{display:block}
+/* login */
+.login{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr}
+.login .art{background:radial-gradient(circle at 20% 20%,#6366f1 0,transparent 45%),radial-gradient(circle at 80% 70%,#06b6d4 0,transparent 40%),#1e1b4b;color:#fff;padding:56px;display:flex;flex-direction:column;justify-content:space-between}
+.login .art h1{font-size:38px;line-height:1.15;margin:0 0 14px;max-width:440px}
+.login .art p{color:#c7d2fe;max-width:420px;font-size:15px}
+.feat{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.feat span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);padding:7px 12px;border-radius:99px;font-size:13px}
+.login form{align-self:center;justify-self:center;width:100%;max-width:380px;padding:24px}
+.login label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+.in{width:100%;padding:12px 14px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff}
+.in:focus{outline:3px solid #c7d2fe;border-color:var(--pri)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 14px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}.btn.full{width:100%;padding:13px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+.mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--pri2),var(--acc));display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px;letter-spacing:-.5px;box-shadow:0 6px 16px rgba(67,56,202,.35)}
+/* app shell */
+.shell{display:flex;min-height:100vh}
+.side{width:248px;background:#fff;border-right:1px solid var(--line);padding:16px 12px;position:sticky;top:0;height:100vh;overflow:auto;flex:none}
+.side .logo{padding:4px 8px 18px}
+.sec{font-size:11px;font-weight:700;color:#94a3b8;letter-spacing:.08em;margin:16px 10px 6px}
+.nav a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;color:#334155;text-decoration:none;font-weight:500}
+.nav a:hover{background:#f1f5f9}.nav a.on{background:var(--pri-l);color:var(--pri);font-weight:700}
+.nav a .cnt{margin-left:auto;font-size:11px;background:#fee2e2;color:var(--bad);padding:1px 7px;border-radius:99px}
+.main{flex:1;min-width:0}
+.top{height:62px;display:flex;align-items:center;gap:12px;padding:0 24px;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
+.search{flex:1;max-width:420px;display:flex;align-items:center;gap:8px;background:#f1f5f9;border-radius:10px;padding:8px 12px;color:var(--mut)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;font-weight:600;font-size:13px;color:#334155}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;display:grid;place-items:center;font-weight:700}
+.page{padding:22px 24px 90px;max-width:1320px}
+.hdr{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:18px}
+.hdr h1{margin:0;font-size:24px}.hdr p{margin:4px 0 0;color:var(--mut)}
+.quick{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}
+.q{display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:var(--sh);font-weight:700;cursor:pointer}
+.q .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center}
+.q small{display:block;font-weight:500;color:var(--mut);font-size:12px}
+.q:first-child{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;border:0}.q:first-child small{color:#c7d2fe}.q:first-child .ic{background:rgba(255,255,255,.18)}
+.kpis{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:12px;margin-bottom:18px}
+.k{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--sh);position:relative;overflow:hidden}
+.k .lab{display:flex;align-items:center;gap:8px;color:var(--mut);font-weight:600;font-size:12.5px}
+.k .lab .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center}
+.k b{display:block;font-size:24px;margin:10px 0 4px;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+.k .d{font-size:12px;font-weight:600}
+.k.hero{background:linear-gradient(135deg,#1e1b4b,#312e81);color:#fff;border:0}
+.k.hero .lab{color:#c7d2fe}.k.hero b{font-size:32px}
+.spark{position:absolute;right:14px;top:14px;opacity:.9}
+.up{color:var(--ok)}.dn{color:var(--bad)}
+.grid2{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh);padding:18px}
+.card h3{margin:0;font-size:15px}
+.ch{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:8px;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;background:#f1f5f9;padding:4px;border-radius:10px}
+.tabs span{padding:6px 11px;border-radius:7px;font-weight:600;font-size:12.5px;color:var(--mut);cursor:pointer}
+.tabs span.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.mini div{background:#f8fafc;border-radius:10px;padding:10px 12px}.mini span{font-size:12px;color:var(--mut)}.mini b{display:block;font-size:17px;margin-top:2px}
+.list .r{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f1f5f9}
+.list .r:last-child{border:0}
+.ava{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:13px}
+.list .r .t{flex:1;min-width:0}.list .r .t b{display:block;font-size:13.5px}.list .r .t small{color:var(--mut)}
+.amt{font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px}
+.pill.ok{background:#d1fae5;color:#047857}.pill.bad{background:#ffe4e6;color:#be123c}.pill.warn{background:#fef3c7;color:#b45309}
+.bar{height:6px;background:#f1f5f9;border-radius:99px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;border-radius:99px}
+/* POS */
+.pos{height:100vh;display:grid;grid-template-rows:58px 1fr;background:#eef2f7}
+.ptop{display:flex;align-items:center;gap:10px;padding:0 16px;background:#fff;border-bottom:1px solid var(--line)}
+.ptop .sp{flex:1}
+.online{display:inline-flex;align-items:center;gap:6px;color:var(--ok);font-weight:700;font-size:12.5px;background:#ecfdf5;padding:6px 10px;border-radius:9px}
+.online i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px #a7f3d0}
+.pbody{display:grid;grid-template-columns:1fr 430px;gap:14px;padding:14px;min-height:0}
+.ppanel{background:#fff;border-radius:16px;border:1px solid var(--line);display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.ps{padding:14px;border-bottom:1px solid var(--line)}
+.bigsearch{display:flex;align-items:center;gap:10px;border:2px solid var(--pri);border-radius:12px;padding:11px 14px;font-size:15px;color:var(--mut);box-shadow:0 0 0 4px #e0e7ff}
+.bigsearch kbd{margin-left:auto;font:600 11px inherit;background:#f1f5f9;color:var(--mut);padding:3px 7px;border-radius:6px;border:1px solid var(--line)}
+.cats{display:flex;gap:8px;margin-top:12px;overflow:auto}
+.cats span{padding:7px 13px;border-radius:99px;background:#f1f5f9;font-weight:600;font-size:13px;white-space:nowrap;color:#334155}
+.cats span.on{background:var(--ink);color:#fff}
+.seg{display:inline-flex;background:#f1f5f9;border-radius:9px;padding:3px}.seg span{padding:5px 10px;border-radius:7px;font-weight:600;font-size:12.5px;color:var(--mut)}.seg span.on{background:#fff;color:var(--pri);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.pg{padding:14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;overflow:auto}
+.tile{border:1px solid var(--line);border-radius:14px;padding:10px;background:#fff;cursor:pointer;position:relative;transition:.15s}
+.tile:hover{border-color:var(--pri2);box-shadow:0 6px 18px rgba(67,56,202,.12);transform:translateY(-1px)}
+.tile .img{height:74px;border-radius:10px;display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff;margin-bottom:8px}
+.tile b{display:block;font-size:13px;line-height:1.25;height:33px;overflow:hidden}
+.tile .pr{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.tile .pr strong{color:var(--pri);font-size:14px}
+.tile .st{font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;background:#ecfdf5;color:#047857}
+.tile .st.low{background:#fef3c7;color:#b45309}
+.tile.out{opacity:.55}.tile.out .st{background:#ffe4e6;color:#be123c}
+.tile .qty{position:absolute;top:8px;right:8px;background:var(--pri);color:#fff;font-weight:800;font-size:12px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+.cartbar{display:flex;align-items:center;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.cartbar h3{margin:0;font-size:16px;flex:1}
+.ib{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:#334155;cursor:pointer}
+.lines{flex:1;overflow:auto;padding:4px 14px}
+.ln{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line)}
+.ln b{font-size:13.5px}.ln small{display:block;color:var(--mut);font-size:12px}
+.step{display:flex;align-items:center;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.step span{width:28px;height:30px;display:grid;place-items:center;color:var(--mut);font-weight:700}
+.step em{font-style:normal;min-width:30px;text-align:center;font-weight:700}
+.sum{padding:12px 14px;border-top:1px solid var(--line);background:#fafbff}
+.sum .rw{display:flex;justify-content:space-between;padding:3px 0;color:#334155}
+.sum .disc{display:flex;align-items:center;gap:6px}.sum .disc input{width:90px;text-align:right;padding:5px 8px;border:1px solid var(--line);border-radius:7px;font:inherit}
+.total{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;border-radius:12px;padding:12px 14px;margin:10px 0}
+.total b{font-size:26px;letter-spacing:-.5px}
+.pm{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.pm span{border:1px solid var(--line);border-radius:10px;padding:8px 4px;text-align:center;font-weight:600;font-size:12px;background:#fff;display:flex;flex-direction:column;align-items:center;gap:4px;color:#334155}
+.pm span.on{border-color:var(--pri);background:var(--pri-l);color:var(--pri)}
+.cust{display:flex;gap:6px;margin-bottom:10px}.cust .in{padding:9px 12px}
+.tend{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}
+.tend .in{font-size:18px;font-weight:700;text-align:right;padding:9px 12px}
+.fast{display:flex;gap:6px;margin-top:8px}.fast span{flex:1;text-align:center;border:1px solid var(--line);border-radius:8px;padding:6px 0;font-weight:700;font-size:12.5px;background:#fff}
+.chg{background:#ecfdf5;border-radius:10px;padding:8px 12px;color:#047857}.chg small{display:block;font-size:11.5px;font-weight:600}.chg b{font-size:20px}
+.checkout{display:grid;grid-template-columns:1fr 1.6fr;gap:8px;margin-top:12px}
+.checkout .btn{padding:14px;font-size:15px;border-radius:12px}
+.checkout .go{background:linear-gradient(135deg,var(--ok),#10b981);border:0;color:#fff;box-shadow:0 8px 20px rgba(5,150,105,.3)}
+kbd{font:600 10.5px inherit;background:rgba(255,255,255,.2);padding:2px 6px;border-radius:5px}
+.note{font-size:12.5px;color:var(--mut);padding:0 24px 16px}
+@media(max-width:1100px){.quick{grid-template-columns:repeat(3,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}.grid2,.pbody{grid-template-columns:1fr}.side{display:none}.login{grid-template-columns:1fr}.login .art{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L22 7H6"/></symbol>
+<symbol id="rcpt" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M22 20c0-3-2-5-5-5.7"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l4 4v2h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+<symbol id="wallet" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h13v4"/><path d="M3 7v11a2 2 0 0 0 2 2h15V9H5a2 2 0 0 1-2-2z"/><circle cx="16" cy="14.5" r="1.2"/></symbol>
+<symbol id="cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9v.01M18 15v.01"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h11"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1A1.7 1.7 0 0 0 7 19.4l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 13.7H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 7l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10.3 3V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+<symbol id="scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 8v8M11 8v8M15 8v8M18 8v8"/></symbol>
+<symbol id="ret" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></symbol>
+<symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></symbol>
+<symbol id="card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+<symbol id="team" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+</svg>
+
+<!-- LOGIN -->
+<section class="screen" id="s-login"><div class="login">
+  <div class="art">
+    <div class="logo"><div class="mark">404</div>Studio 404 POS</div>
+    <div><h1>Har sale, har rupee, ek jagah.</h1><p>POS, stock, khata, purchases aur roznamcha: chhoti aur bari dukaan ke liye. Offline bhi chalta hai.</p>
+    <div class="feat"><span>Barcode POS</span><span>Udhar khata</span><span>Day close</span><span>Urdu / English</span><span>Thermal print</span></div></div>
+    <small style="color:#a5b4fc">© 2026 Studio 404</small>
+  </div>
+  <form onsubmit="return false">
+    <div class="logo" style="margin-bottom:8px"><div class="mark">404</div>Studio 404 POS</div>
+    <h2 style="margin:18px 0 4px">Welcome back</h2><p style="margin:0;color:var(--mut)">Sign in to your shop</p>
+    <label>Email or phone</label><input class="in" placeholder="you@shop.pk">
+    <label>Password</label><input class="in" type="password" placeholder="••••••••">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin:14px 0 18px;font-size:13px"><span><input type="checkbox"> Remember me</span><a href="#" style="color:var(--pri);font-weight:600">Forgot password?</a></div>
+    <button class="btn pri full">Sign in</button>
+    <p style="text-align:center;color:var(--mut);font-size:13px;margin-top:18px">New shop? <a href="#" style="color:var(--pri);font-weight:600">Create account</a></p>
+  </form>
+</div></section>
+
+<!-- DASHBOARD -->
+<section class="screen on" id="s-dash"><div class="shell">
+  <aside class="side">
+    <div class="logo"><div class="mark">404</div>Studio 404 POS</div>
+    <nav class="nav">
+      <a class="on"><svg class="i"><use href="#home"/></svg>Dashboard</a>
+      <div class="sec">SELLING</div>
+      <a><svg class="i"><use href="#cart"/></svg>POS terminal</a>
+      <a><svg class="i"><use href="#rcpt"/></svg>Sales</a>
+      <a><svg class="i"><use href="#users"/></svg>Customers &amp; suppliers<span class="cnt">3</span></a>
+      <div class="sec">STOCK &amp; PURCHASES</div>
+      <a><svg class="i"><use href="#box"/></svg>Products</a>
+      <a><svg class="i"><use href="#layers"/></svg>Stock<span class="cnt">4</span></a>
+      <a><svg class="i"><use href="#truck"/></svg>Purchases</a>
+      <div class="sec">MONEY</div>
+      <a><svg class="i"><use href="#wallet"/></svg>Accounts &amp; bank</a>
+      <a><svg class="i"><use href="#cash"/></svg>Expenses</a>
+      <a><svg class="i"><use href="#lock"/></svg>Day open / close</a>
+      <a><svg class="i"><use href="#book"/></svg>Roznamcha</a>
+      <a><svg class="i"><use href="#chart"/></svg>Reports</a>
+      <div class="sec">TEAM &amp; SETTINGS</div>
+      <a><svg class="i"><use href="#team"/></svg>HR &amp; payroll</a>
+      <a><svg class="i"><use href="#gear"/></svg>Settings</a>
+      <a><svg class="i"><use href="#print"/></svg>Printer</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="search"><svg class="i"><use href="#search"/></svg>Search products, invoices, customers…<kbd style="margin-left:auto;background:#e2e8f0;color:#64748b">Ctrl K</kbd></div>
+      <span style="flex:1"></span>
+      <span class="chip">Main branch ▾</span><span class="chip">EN | اردو</span>
+      <span class="chip" style="padding:7px"><svg class="i"><use href="#bell"/></svg></span>
+      <div class="avatar">MS</div>
+    </header>
+    <div class="page">
+      <div class="hdr"><div><h1>Good morning, Muhammad</h1><p>Thursday, 3 December 2026 · Day opened 9:12 AM with Rs 5,000</p></div><span class="chip" style="background:#ecfdf5;color:#047857;border-color:#a7f3d0">● Day open</span></div>
+      <div class="quick">
+        <div class="q"><div class="ic"><svg class="i"><use href="#cart"/></svg></div><div>New sale<small>F2 · open POS</small></div></div>
+        <div class="q"><div class="ic" style="background:#e0f2fe;color:#0284c7"><svg class="i"><use href="#rcpt"/></svg></div><div>Recent sales<small>24 today</small></div></div>
+        <div class="q"><div class="ic" style="background:#dcfce7;color:#16a34a"><svg class="i"><use href="#box"/></svg></div><div>Products<small>312 items</small></div></div>
+        <div class="q"><div class="ic" style="background:#ffe4e6;color:#e11d48"><svg class="i"><use href="#cash"/></svg></div><div>Add expense<small>Rs 1,200 today</small></div></div>
+        <div class="q"><div class="ic" style="background:#f1f5f9;color:#0f172a"><svg class="i"><use href="#lock"/></svg></div><div>Close the day<small>Count drawer</small></div></div>
+      </div>
+      <div class="kpis">
+        <div class="k hero"><div class="lab">TODAY'S SALES</div><b>Rs 48,650</b><div class="d" style="color:#a7f3d0">▲ 12% vs yesterday · 24 bills · Profit Rs 9,240</div>
+          <svg class="spark" width="130" height="44"><polyline fill="none" stroke="#67e8f9" stroke-width="2.5" points="0,38 18,30 36,33 54,20 72,24 90,12 110,16 130,4"/></svg></div>
+        <div class="k"><div class="lab"><span class="ic" style="background:#eef2ff;color:var(--pri)"><svg class="i"><use href="#chart"/></svg></span>This month</div><b>Rs 6,82,400</b><div class="d up">▲ 8.4% · Profit Rs 1,21,300</div></div>
+        <div class="k"><div class="lab"><span class="ic" style="background:#ecfdf5;color:var(--ok)"><svg class="i"><use href="#cash"/></svg></span>Cash in hand</div><b>Rs 31,450</b><div class="d" style="color:var(--mut)">Books = drawer ✓</div></div>
+        <div class="k"><div class="lab"><span class="ic" style="background:#fff1f2;color:var(--bad)"><svg class="i"><use href="#book"/></svg></span>Udhar to collect</div><b>Rs 74,900</b><div class="d dn">3 overdue &gt; 30 days</div></div>
+        <div class="k"><div class="lab"><span class="ic" style="background:#fffbeb;color:var(--warn)"><svg class="i"><use href="#layers"/></svg></span>Low stock</div><b>4 <small style="font-size:14px;color:var(--mut)">/ 312</small></b><div class="d" style="color:var(--warn)">2 out of stock</div></div>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <div class="ch"><h3>Analytics</h3><div class="tabs"><span class="on">Sales</span><span>Profit &amp; loss</span><span>Cash flow</span><span>Udhar</span><span>Busy hours</span></div><div class="tabs"><span>7d</span><span class="on">30d</span><span>90d</span></div></div>
+          <div class="mini"><div><span>Sales</span><b>Rs 6.82L</b></div><div><span>Invoices</span><b>612</b></div><div><span>Average bill</span><b>Rs 1,115</b></div><div><span>Margin</span><b>17.8%</b></div></div>
+          <svg viewBox="0 0 640 200" width="100%" height="210" preserveAspectRatio="none">
+            <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6366f1" stop-opacity=".28"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></linearGradient></defs>
+            <g stroke="#eef2f7"><line x1="0" x2="640" y1="40" y2="40"/><line x1="0" x2="640" y1="90" y2="90"/><line x1="0" x2="640" y1="140" y2="140"/><line x1="0" x2="640" y1="190" y2="190"/></g>
+            <path d="M0,150 L30,130 60,140 90,110 120,118 150,95 180,105 210,80 240,92 270,70 300,84 330,60 360,72 390,55 420,66 450,48 480,58 510,40 540,52 570,34 600,44 640,26 L640,200 0,200Z" fill="url(#g)"/>
+            <polyline fill="none" stroke="#4338ca" stroke-width="3" points="0,150 30,130 60,140 90,110 120,118 150,95 180,105 210,80 240,92 270,70 300,84 330,60 360,72 390,55 420,66 450,48 480,58 510,40 540,52 570,34 600,44 640,26"/>
+            <polyline fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5" points="0,160 60,150 120,140 180,135 240,120 300,118 360,105 420,100 480,92 540,85 600,80 640,72"/>
+          </svg>
+          <div style="display:flex;gap:16px;font-size:12px;color:var(--mut)"><span>━ This period</span><span>┄ Previous 30 days</span></div>
+        </div>
+        <div class="card">
+          <div class="ch"><h3>Latest sales</h3><a style="color:var(--pri);font-weight:600;font-size:13px">See all →</a></div>
+          <div class="list">
+            <div class="r"><div class="ava" style="background:#eef2ff;color:var(--pri)">W</div><div class="t"><b>Walk-in</b><small>INV-000624 · 2 min ago · Cash</small></div><div class="amt">Rs 2,350</div></div>
+            <div class="r"><div class="ava" style="background:#fef3c7;color:#b45309">AT</div><div class="t"><b>Ahmed Traders</b><small>INV-000623 · 14 min · Udhar</small></div><div class="amt">Rs 18,400<br><span class="pill warn">Due 12,400</span></div></div>
+            <div class="r"><div class="ava" style="background:#e0f2fe;color:#0284c7">W</div><div class="t"><b>Walk-in</b><small>INV-000622 · 31 min · JazzCash</small></div><div class="amt">Rs 960</div></div>
+            <div class="r"><div class="ava" style="background:#ffe4e6;color:#be123c">BK</div><div class="t"><b>Bilal Kiryana</b><small>INV-000621 · 1 hr · Cash</small></div><div class="amt">Rs 4,100<br><span class="pill bad">Returned</span></div></div>
+          </div>
+          <div class="ch" style="margin:16px 0 8px"><h3>Low stock</h3><a style="color:var(--pri);font-weight:600;font-size:13px">Reorder →</a></div>
+          <div class="list">
+            <div class="r"><div class="t"><b>Cooking oil 5L</b><small>2 left · alert at 10</small><div class="bar"><i style="width:20%;background:var(--bad)"></i></div></div></div>
+            <div class="r"><div class="t"><b>Basmati rice 10kg</b><small>6 left · alert at 10</small><div class="bar"><i style="width:60%;background:var(--warn)"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- POS -->
+<section class="screen" id="s-pos"><div class="pos">
+  <div class="ptop">
+    <button class="btn"><svg class="i"><use href="#arrow"/></svg>Dashboard</button>
+    <div class="logo" style="font-size:15px"><div class="mark" style="width:30px;height:30px;font-size:11px">404</div>POS terminal</div>
+    <span class="sp"></span>
+    <span class="online"><i></i>Online</span><span class="chip">Main branch</span><span class="chip">Counter 1 · Ali</span><span class="chip">EN | اردو</span><span class="chip">03 Dec 2026 · 4:05 PM</span>
+  </div>
+  <div class="pbody">
+    <div class="ppanel">
+      <div class="ps">
+        <div class="bigsearch"><svg class="i"><use href="#scan"/></svg>Scan barcode or type product name…<kbd>Enter</kbd></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px;flex-wrap:wrap">
+          <div class="cats" style="margin:0"><span class="on">All</span><span>Grocery</span><span>Drinks</span><span>Household</span><span>Personal care</span><span>Snacks</span></div>
+          <div style="display:flex;gap:8px"><div class="seg"><span class="on">Retail</span><span>Wholesale</span></div><button class="btn" style="padding:6px 10px"><svg class="i"><use href="#plus"/></svg>Quick item</button></div>
+        </div>
+      </div>
+      <div class="pg">
+        <div class="tile"><span class="qty">2</span><div class="img" style="background:linear-gradient(135deg,#f59e0b,#f97316)">BR</div><b>Basmati rice 5kg</b><div class="pr"><strong>Rs 1,850</strong><span class="st">18 pack</span></div></div>
+        <div class="tile"><div class="img" style="background:linear-gradient(135deg,#eab308,#ca8a04)">CO</div><b>Cooking oil 1L</b><div class="pr"><strong>Rs 580</strong><span class="st">30 pcs</span></div></div>
+        <div class="tile"><span class="qty">1</span><div class="img" style="background:linear-gradient(135deg,#94a3b8,#64748b)">SU</div><b>Sugar 1kg</b><div class="pr"><strong>Rs 160</strong><span class="st">49 kg</span></div></div>
+        <div class="tile"><div class="img" style="background:linear-gradient(135deg,#a16207,#713f12)">TE</div><b>Tea 950g</b><div class="pr"><strong>Rs 1,650</strong><span class="st">12</span></div></div>
+        <div class="tile"><div class="img" style="background:linear-gradient(135deg,#38bdf8,#0284c7)">MW</div><b>Mineral water 1.5L</b><div class="pr"><strong>Rs 100</strong><span class="st">48</span></div></div>
+        <div class="tile"><span class="qty">3</span><div class="img" style="background:linear-gradient(135deg,#ef4444,#b91c1c)">CL</div><b>Cola 1.5L</b><div class="pr"><strong>Rs 210</strong><span class="st">21</span></div></div>
+        <div class="tile"><div class="img" style="background:linear-gradient(135deg,#fb923c,#ea580c)">JU</div><b>Mango juice 1L</b><div class="pr"><strong>Rs 320</strong><span class="st low">3 left</span></div></div>
+        <div class="tile"><div class="img" style="background:linear-gradient(135deg,#22c55e,#15803d)">DS</div><b>Dish soap 500ml</b><div class="pr"><strong>Rs 260</strong><span class="st">15</span></div></div>
+        <div class="tile"><div class="img" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9)">WP</div><b>Washing powder 1kg</b><div class="pr"><strong>Rs 450</strong><span class="st">10</span></div></div>
+        <div class="tile out"><div class="img" style="background:linear-gradient(135deg,#cbd5e1,#94a3b8)">TB</div><b>Tissue box</b><div class="pr"><strong>Rs 160</strong><span class="st">Out of stock</span></div></div>
+        <div class="tile"><div class="img" style="background:linear-gradient(135deg,#ec4899,#be185d)">SH</div><b>Shampoo 400ml</b><div class="pr"><strong>Rs 690</strong><span class="st">22</span></div></div>
+        <div class="tile"><div class="img" style="background:linear-gradient(135deg,#14b8a6,#0f766e)">BS</div><b>Bath soap (pack of 3)</b><div class="pr"><strong>Rs 420</strong><span class="st">17</span></div></div>
+      </div>
+    </div>
+    <div class="ppanel">
+      <div class="cartbar"><h3>Cart <span style="color:var(--mut);font-weight:500;font-size:13px">· 3 items · 6 qty</span></h3>
+        <span class="ib" title="Return"><svg class="i"><use href="#ret"/></svg></span><span class="ib" title="Hold bill"><svg class="i"><use href="#pause"/></svg></span><span class="ib" title="Clear"><svg class="i"><use href="#trash"/></svg></span></div>
+      <div class="lines">
+        <div class="ln"><div><b>Basmati rice 5kg</b><small>Rs 1,850 each</small></div><div class="step"><span>−</span><em>2</em><span>+</span></div><div class="amt">Rs 3,700</div></div>
+        <div class="ln"><div><b>Sugar 1kg</b><small>Rs 160 each</small></div><div class="step"><span>−</span><em>1</em><span>+</span></div><div class="amt">Rs 160</div></div>
+        <div class="ln"><div><b>Cola 1.5L</b><small>Rs 210 each · line disc Rs 30</small></div><div class="step"><span>−</span><em>3</em><span>+</span></div><div class="amt">Rs 600</div></div>
+      </div>
+      <div class="sum">
+        <div class="rw"><span>Subtotal</span><span>Rs 4,460</span></div>
+        <div class="rw"><span class="disc">Order discount <input value="60"></span><span style="color:var(--bad)">− Rs 60</span></div>
+        <div class="total"><span style="font-weight:600;color:#cbd5e1">TOTAL</span><b>Rs 4,400</b></div>
+        <div class="pm"><span class="on"><svg class="i"><use href="#cash"/></svg>Cash</span><span><svg class="i"><use href="#book"/></svg>Udhar</span><span><svg class="i"><use href="#card"/></svg>Card / bank</span><span><svg class="i"><use href="#phone"/></svg>JazzCash</span></div>
+        <div class="cust"><input class="in" placeholder="Walk-in customer · search name or phone"><button class="btn pri" style="padding:0 12px"><svg class="i"><use href="#plus"/></svg></button></div>
+        <div class="tend"><div><span style="font-size:12px;color:var(--mut);font-weight:600">Cash received</span><input class="in" value="5,000"></div><div class="chg"><small>Change to give</small><b>Rs 600</b></div></div>
+        <div class="fast"><span>Exact</span><span>4,500</span><span>5,000</span><span>10,000</span></div>
+        <div class="checkout"><button class="btn">Checkout <kbd style="background:#f1f5f9;color:var(--mut)">F9</kbd></button><button class="btn go"><svg class="i"><use href="#print"/></svg>Pay &amp; print <kbd>F12</kbd></button></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<div class="switch"><button data-s="login">Login</button><button data-s="dash" class="on">Dashboard</button><button data-s="pos">POS</button></div>
+<script>
+document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id==='s-'+b.dataset.s));document.querySelectorAll('.switch button').forEach(x=>x.classList.toggle('on',x===b));scrollTo(0,0)});
+</script>
+</body>
+</html>

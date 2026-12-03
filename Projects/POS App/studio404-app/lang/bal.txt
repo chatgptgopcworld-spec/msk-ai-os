@@ -1,0 +1,43 @@
+# Balochi (بلوچی) - core words; needs a native speaker's check
+Dashboard|ڈیش بورڈ
+SELLING|بہا کنگ
+Sales|بہا کنگ
+Customers / Suppliers|گراهک / سپلائر
+Customers & Suppliers|گراهک و سپلائر
+Products|چیز
+Stock|اسٹاک
+Purchases|زُرگ
+MONEY|زر
+Accounts|حساب
+Expenses|خرچ
+Reports|رپورٹ
+Settings|سیٹنگ
+Home|لوگ
+Back|پدا
+Add|اضافہ کن
+New Sale|نوکیں بہا
+Search|شوہاز
+Save|سنبھال
+Cancel|بس کن
+Edit|بدل
+Delete|گار کن
+Print|چھاپ
+Name|نام
+Phone|فون
+Address|جاہ
+Date|تاریخ
+Total|سجّیں
+Amount|رقم
+Customer|گراهک
+Customers|گراهک
+Supplier|سپلائر
+Price|قیمت
+Qty|کچ
+Today|مرچی
+Cash|نغد
+Udhar|وام
+Udhar (credit)|وام
+Shop|دکان
+Receipt|رسید
+Languages|زبان
+English|انگریزی

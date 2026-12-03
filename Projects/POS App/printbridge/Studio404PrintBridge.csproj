@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Studio404PrintBridge</AssemblyName>
+    <RootNamespace>Studio404PrintBridge</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Company>Studio 404</Company>
+    <Product>Studio 404 PrintBridge</Product>
+    <Description>Local print helper for Studio 404 POS</Description>
+  </PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="app.ico" /></ItemGroup>
+</Project>

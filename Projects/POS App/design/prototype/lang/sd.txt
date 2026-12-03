@@ -1,0 +1,114 @@
+# Sindhi (سنڌي) - core words; needs a native speaker's check
+Dashboard|ڊيش بورڊ
+SELLING|وڪرو
+Sales|وڪرو
+Recent Sales|تازو وڪرو
+Customers / Suppliers|گراهڪ / سپلائر
+Customers & Suppliers|گراهڪ ۽ سپلائر
+Credit recovery|اڌار وصولي
+Areas|علائقا
+STOCK & PURCHASES|اسٽاڪ ۽ خريداري
+Products|شيون
+Categories|قسمون
+Brands|برانڊ
+Units|يونٽ
+Stock|اسٽاڪ
+Purchases|خريداري
+MONEY|پئسا
+Accounts|کاتا
+Bank Accounts|بئنڪ کاتا
+Expenses|خرچ
+Day open / close|ڏينهن کوليو / بند ڪريو
+Investment|سيڙپ
+Cheques|چيڪ
+Reports|رپورٽون
+Today's report|اڄ جي رپورٽ
+Profit & Loss|نفعو ۽ نقصان
+TEAM & SETTINGS|ٽيم ۽ سيٽنگون
+Employees|ملازم
+Attendance|حاضري
+Payroll|پگهارون
+Settings|سيٽنگون
+Payment methods|ادائگي جا طريقا
+Branches|شاخون
+Printer|پرنٽر
+Printer setup|پرنٽر سيٽ اپ
+Home|گهر
+Back|واپس
+Add|شامل ڪريو
+Add Product|شيءِ شامل ڪريو
+Add Expense|خرچ شامل ڪريو
+New Sale|نئون وڪرو
+Search|ڳولا
+Save|محفوظ ڪريو
+Cancel|رد ڪريو
+Edit|تبديل ڪريو
+Delete|ڊاهيو
+View|ڏسو
+Print|پرنٽ
+Actions|عمل
+Name|نالو
+Type|قسم
+Phone|فون
+Address|پتو
+Balance|بيلنس
+Status|حالت
+Date|تاريخ
+From|کان
+To|تائين
+Total|ڪل
+Amount|رقم
+Paid|ادا ٿيل
+Due|باقي
+Payment|ادائگي
+Payment method|ادائگي جو طريقو
+Customer|گراهڪ
+Customers|گراهڪ
+Supplier|سپلائر
+Product|شيءِ
+Category|قسم
+Price|قيمت
+Cost price|لاڳت قيمت
+Sale price|وڪري جي قيمت
+Qty|مقدار
+Quantity|مقدار
+Items|شيون
+Invoice No.|انوائس نمبر
+Note|نوٽ
+Profit|نفعو
+Today|اڄ
+Yesterday|ڪالهه
+This month|هن مهيني
+All|سڀ
+Cash|نقد
+Card|ڪارڊ
+Bank|بئنڪ
+Udhar|اڌار
+Udhar (credit)|اڌار
+Walk-in customer|عام گراهڪ
+CUSTOMERS|گراهڪ
+SUPPLIERS|سپلائر
+TODAY'S SALES|اڄ جو وڪرو
+CASH IN HAND|هٿ ۾ نقد
+LOW STOCK|گهٽ اسٽاڪ
+Low stock|گهٽ اسٽاڪ
+Discount|رعايت
+Tax|ٽيڪس
+TOTAL|ڪل
+Change|باقي پئسا
+Received|وصول ٿيل
+Cart|ٽوڪري
+Return|واپسي
+Checkout|حساب
+CHECKOUT|حساب
+Shop|دڪان
+Receipt|رسيد
+Languages|ٻوليون
+Shop Name|دڪان جو نالو
+Main Branch|مکيه شاخ
+Active|فعال
+Employee|ملازم
+Present|حاضر
+Absent|غير حاضر
+Thank you for your business!|اوهان جي خريداري جي مهرباني!
+English|انگريزي

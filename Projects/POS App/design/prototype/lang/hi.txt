@@ -1,0 +1,340 @@
+# Hindi (हिन्दी)
+Dashboard|डैशबोर्ड
+SELLING|बिक्री
+Sales|बिक्री
+Recent Sales|हाल की बिक्री
+Estimates|अनुमान
+Sale orders|बिक्री ऑर्डर
+Delivery notes|डिलीवरी नोट
+Customers / Suppliers|ग्राहक / सप्लायर
+Customers & Suppliers|ग्राहक और सप्लायर
+Credit recovery|उधार वसूली
+Payment reminders|भुगतान रिमाइंडर
+Areas|क्षेत्र
+Party Report|पार्टी रिपोर्ट
+STOCK & PURCHASES|स्टॉक और खरीद
+Products|उत्पाद
+Categories|श्रेणियाँ
+Brands|ब्रांड
+Units|इकाइयाँ
+WhatsApp catalog|व्हाट्सऐप कैटलॉग
+Stock|स्टॉक
+Reorder from supplier|सप्लायर से दोबारा मँगवाएँ
+Audit report|ऑडिट रिपोर्ट
+Returns register|वापसी रजिस्टर
+Stock Transfers|स्टॉक ट्रांसफर
+Transfers|ट्रांसफर
+Stock Adjustment|स्टॉक समायोजन
+Adjustment|समायोजन
+Stock audit|स्टॉक ऑडिट
+Stock Write-off|स्टॉक राइट-ऑफ
+Purchases|खरीद
+Purchase orders|खरीद ऑर्डर
+Purchase Returns|खरीद वापसी
+MONEY|पैसा
+Accounts|खाते
+Bank Accounts|बैंक खाते
+Expenses|खर्चे
+Day open / close|दिन खोलें / बंद करें
+General Roznamcha|सामान्य रोज़नामचा
+Daily Book|दैनिक बही
+Investment|निवेश
+Cheques|चेक
+Reports|रिपोर्ट
+All reports|सभी रिपोर्ट
+Today's report|आज की रिपोर्ट
+Sales Report|बिक्री रिपोर्ट
+Profit & Loss|लाभ और हानि
+Stock Report|स्टॉक रिपोर्ट
+Staff Performance|स्टाफ प्रदर्शन
+Staff performance|स्टाफ प्रदर्शन
+TEAM & SETTINGS|टीम और सेटिंग्स
+Employees|कर्मचारी
+Attendance|उपस्थिति
+Payroll|वेतन
+Advances & part payments|अग्रिम और आंशिक भुगतान
+Settings|सेटिंग्स
+Payment methods|भुगतान के तरीके
+Branches|शाखाएँ
+Printer setup|प्रिंटर सेटअप
+Home|होम
+Profile|प्रोफ़ाइल
+Back|वापस
+Add|जोड़ें
+Add Account|खाता जोड़ें
+Add Branch|शाखा जोड़ें
+Add Brand|ब्रांड जोड़ें
+Add Category|श्रेणी जोड़ें
+Add Employee|कर्मचारी जोड़ें
+Add Expense|खर्च जोड़ें
+Add Product|उत्पाद जोड़ें
+Add Unit|इकाई जोड़ें
+New Sale|नई बिक्री
+Receive purchase|खरीद प्राप्त करें
+Quick Payment|त्वरित भुगतान
+Quick pay|त्वरित भुगतान
+Download PDF|PDF डाउनलोड
+Search|खोजें
+Save|सहेजें
+Cancel|रद्द करें
+Edit|संपादित करें
+Delete|हटाएँ
+View|देखें
+Print|प्रिंट
+Share|शेयर
+Actions|कार्रवाई
+Action|कार्रवाई
+Name|नाम
+Type|प्रकार
+Phone|फ़ोन
+Address|पता
+Balance|बैलेंस
+Status|स्थिति
+Date|तारीख
+From|से
+To|तक
+Total|कुल
+Amount|राशि
+Paid|भुगतान किया
+Due|बकाया
+Payment|भुगतान
+Payment method|भुगतान का तरीका
+Method|तरीका
+Customer|ग्राहक
+Customers|ग्राहक
+Supplier|सप्लायर
+Product|उत्पाद
+Category|श्रेणी
+Brand|ब्रांड
+Unit|इकाई
+Code|कोड
+Price|कीमत
+Cost price|लागत मूल्य
+Purchase Price|खरीद मूल्य
+Purchase price|खरीद मूल्य
+Sale Price|बिक्री मूल्य
+Sale price|बिक्री मूल्य
+Wholesale Price|थोक मूल्य
+Wholesale price|थोक मूल्य
+Qty|मात्रा
+Quantity|मात्रा
+Items|आइटम
+items|आइटम
+Invoice No.|इनवॉइस नं.
+Invoices|इनवॉइस
+Narration|विवरण
+Note|नोट
+Debit|डेबिट
+Credit|क्रेडिट
+Profit|लाभ
+Margin|मार्जिन
+Revenue|आय
+Expense|खर्च
+Expense Account|खर्च खाता
+Today|आज
+Yesterday|कल
+This week|इस सप्ताह
+This month|इस महीने
+Last month|पिछला महीना
+Last 7 days|पिछले 7 दिन
+All time|शुरू से अब तक
+All|सभी
+Cash|नकद
+Card|कार्ड
+Bank|बैंक
+Bank transfer|बैंक ट्रांसफर
+Cheque|चेक
+Udhar|उधार
+Udhar (credit)|उधार
+Udhar (Credit)|उधार
+Udhaar (credit)|उधार
+Walk-in customer|सामान्य ग्राहक
+CUSTOMERS|ग्राहक
+SUPPLIERS|सप्लायर
+UDHAR ACCOUNTS|उधार खाते
+CUSTOMER CREDIT (UDHAR)|ग्राहकों का उधार
+SUPPLIER CREDIT (PAYABLE)|सप्लायरों को देय
+PAYABLE ACCOUNTS|देय खाते
+TODAY'S SALES|आज की बिक्री
+THIS MONTH|इस महीने
+CASH IN HAND|हाथ में नकद
+UDHAR TO COLLECT|वसूलने योग्य उधार
+LOW STOCK|कम स्टॉक
+INACTIVE PRODUCTS|निष्क्रिय उत्पाद
+Latest sales|ताज़ा बिक्री
+Udhar to collect|वसूलने योग्य उधार
+Low stock|कम स्टॉक
+See all|सब देखें
+Analytics|विश्लेषण
+Sales per day|प्रतिदिन बिक्री
+Cash Flow|नकदी प्रवाह
+Busy hours & payments|व्यस्त समय और भुगतान
+Selling the most|सबसे ज़्यादा बिकने वाले
+Not selling|नहीं बिक रहे
+Average bill|औसत बिल
+Out of stock|स्टॉक खत्म
+In stock|स्टॉक में
+Stock value|स्टॉक मूल्य
+Alert at|अलर्ट सीमा
+Opening balance|प्रारंभिक बैलेंस
+Opening Balance|प्रारंभिक बैलेंस
+Opening Cash|प्रारंभिक नकद
+Expected in drawer|दराज़ में अपेक्षित
+Counted Cash|गिनी गई नकदी
+Close Day|दिन बंद करें
+Close the day|दिन बंद करें
+Drawer reconciliation|दराज़ मिलान
+TODAY'S ACTIVITY|आज की गतिविधि
+Subtotal|उप-योग
+Discount|छूट
+Order discount|ऑर्डर छूट
+Bill discount|बिल छूट
+Tax|कर
+TOTAL|कुल
+Change|वापसी राशि
+Received|प्राप्त
+Cart|कार्ट
+Hold|रोकें
+Return|वापसी
+Exchange|अदला-बदली
+Receive payment|भुगतान प्राप्त करें
+CHECKOUT|चेकआउट
+Checkout|चेकआउट
+Retail|खुदरा
+Wholesale|थोक
+Quick item|त्वरित आइटम
+Search / Barcode|खोजें / बारकोड
+Online|ऑनलाइन
+Full Screen|फ़ुल स्क्रीन
+Logout|लॉगआउट
+POS Terminal|POS टर्मिनल
+Shop|दुकान
+Receipt|रसीद
+Permissions|अनुमतियाँ
+Features|सुविधाएँ
+Languages|भाषाएँ
+Theme POS|POS थीम
+Label printing|लेबल प्रिंटिंग
+Urdu typing & voice|उर्दू टाइपिंग और आवाज़
+Mobile services|मोबाइल सेवाएँ
+Shop Name|दुकान का नाम
+SHOP DETAILS|दुकान का विवरण
+BILLS AND MONEY|बिल और पैसा
+Currency|मुद्रा
+Invoice prefix|इनवॉइस उपसर्ग
+Default tax rate|डिफ़ॉल्ट कर दर
+Timezone|समय क्षेत्र
+Authorized signature|अधिकृत हस्ताक्षर
+Sign|हस्ताक्षर
+POS day open & close|POS दिन खोलना और बंद करना
+Storage space|स्टोरेज
+Download all my data|मेरा सारा डेटा डाउनलोड करें
+Add cover photo|कवर फ़ोटो जोड़ें
+Editing settings for|सेटिंग्स बदली जा रही हैं
+Live preview|लाइव पूर्वावलोकन
+What to print|क्या प्रिंट करें
+Font size|फ़ॉन्ट आकार
+Both layouts|दोनों लेआउट
+Receipt format|रसीद का प्रारूप
+Thermal paper size|थर्मल कागज़ आकार
+Wholesale paper size|थोक कागज़ आकार
+Thermal slip|थर्मल पर्ची
+Back to default|डिफ़ॉल्ट पर वापस
+Money goes to|पैसा कहाँ जाता है
+Cash in hand|हाथ में नकद
+Bank account|बैंक खाता
+Always on|हमेशा चालू
+Show|दिखाएँ
+BUILT-IN|पहले से
+Receipt shop name|रसीद पर दुकान का नाम
+Receipt logo|रसीद लोगो
+Main Branch|मुख्य शाखा
+Active|सक्रिय
+Check again|फिर से जाँचें
+Before you start|शुरू करने से पहले
+Setup in 8 easy steps|8 आसान चरणों में सेटअप
+Every day|हर दिन
+Problems and fixes|समस्याएँ और समाधान
+Employee|कर्मचारी
+Designation|पद
+Monthly Salary|मासिक वेतन
+Present|उपस्थित
+Absent|अनुपस्थित
+Leave|छुट्टी
+Salaries|वेतन
+Net Pay|शुद्ध वेतन
+Area|क्षेत्र
+Route day|रूट का दिन
+Difference|अंतर
+Reason|कारण
+Write Off|राइट ऑफ़
+Estimated Loss|अनुमानित नुकसान
+Scan barcode|बारकोड स्कैन करें
+Supplier invoice no.|सप्लायर इनवॉइस नं.
+Purchase date|खरीद की तारीख
+Paid now|अभी भुगतान
+Review|समीक्षा
+Confirm & receive purchase|पुष्टि करें और खरीद प्राप्त करें
+Day opened at|दिन खोला गया
+Run|चलाएँ
+Apply|लागू करें
+Filter|फ़िल्टर
+Download Excel|Excel डाउनलोड
+Count sheet|गिनती शीट
+Deleted products|हटाए गए उत्पाद
+Bulk import|बल्क इंपोर्ट
+Select all|सभी चुनें
+No barcode|बिना बारकोड
+Correct stock|स्टॉक सुधारें
+Stock after|बाद का स्टॉक
+Voucher|वाउचर
+Cheque No.|चेक नं.
+Pending|लंबित
+Cleared|क्लियर
+Bounced|बाउंस
+Money in business|व्यापार में पैसा
+Withdrawal|निकासी
+Owner / partner|मालिक / साझेदार
+Add partner|साझेदार जोड़ें
+Add payments|भुगतान जोड़ें
+Total sales|कुल बिक्री
+Gross profit|सकल लाभ
+Net profit|शुद्ध लाभ
+Income Statement|आय विवरण
+Daily breakdown|दैनिक विवरण
+Chart of Accounts|खातों का चार्ट
+Asset|परिसंपत्ति
+Liability|देनदारी
+Equity|पूँजी
+Income|आय
+Account|खाता
+Account Title|खाता शीर्षक
+Account Number|खाता संख्या
+In the bank now|अभी बैंक में
+Opening stock|प्रारंभिक स्टॉक
+Low-stock alert|कम स्टॉक अलर्ट
+Expiry date|समाप्ति तिथि
+Image|चित्र
+Barcode|बारकोड
+Select|चुनें
+Select —|चुनें —
+Grocery|किराना
+Drinks|पेय
+Household|घरेलू
+Thank you for your business!|आपकी खरीदारी के लिए धन्यवाद!
+Credit without customer|बिना ग्राहक उधार
+Custom dates|चुनी हुई तारीखें
+Overdue|अतिदेय
+Upcoming|आगामी
+Sort by|क्रमबद्ध करें
+Sale return|बिक्री वापसी
+Purchase return|खरीद वापसी
+Open|खुला
+Draft|मसौदा
+Confirmed|पुष्ट
+Cancelled|रद्द
+Partly paid|आंशिक भुगतान
+Expected|अपेक्षित
+Ordered|ऑर्डर किया
+Partially received|आंशिक प्राप्त
+English|अंग्रेज़ी

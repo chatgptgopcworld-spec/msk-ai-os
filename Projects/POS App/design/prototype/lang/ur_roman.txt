@@ -1,0 +1,343 @@
+# Roman Urdu
+Dashboard|Dashboard
+SELLING|BECHNA
+Sales|Sales
+Recent Sales|Haaliya sales
+Estimates|Andaze (Estimates)
+Sale orders|Sale orders
+Delivery notes|Delivery notes
+Customers / Suppliers|Gahak / Supplier
+Customers & Suppliers|Gahak aur Supplier
+Credit recovery|Udhar wasooli
+Payment reminders|Adaigi yaad-dahaani
+Areas|Ilaqay
+Party Report|Party report
+STOCK & PURCHASES|STOCK AUR KHAREEDARI
+Products|Products
+Categories|Categories
+Brands|Brands
+Units|Units
+WhatsApp catalog|WhatsApp catalog
+Stock|Stock
+Reorder from supplier|Supplier se dobara mangwayein
+Audit report|Audit report
+Returns register|Wapsi register
+Stock Transfers|Stock transfer
+Transfers|Transfer
+Stock Adjustment|Stock durusti
+Adjustment|Durusti
+Stock audit|Stock audit
+Stock Write-off|Stock write-off
+Purchases|Khareedari
+Purchase orders|Khareedari orders
+Purchase Returns|Khareedari wapsi
+MONEY|PAISA
+Accounts|Accounts
+Bank Accounts|Bank accounts
+Expenses|Kharche
+Day open / close|Din kholein / band karein
+General Roznamcha|General Roznamcha
+Daily Book|Rozana khaata
+Investment|Sarmaya kaari
+Cheques|Cheques
+Reports|Reports
+All reports|Tamaam reports
+Today's report|Aaj ki report
+Sales Report|Sales report
+Profit & Loss|Nafa nuqsaan
+Stock Report|Stock report
+Staff Performance|Staff karkardagi
+Staff performance|Staff karkardagi
+TEAM & SETTINGS|TEAM AUR SETTINGS
+Employees|Mulazimeen
+Attendance|Haazri
+Payroll|Tankhwahein
+Advances & part payments|Advance aur juzvi adaigi
+Settings|Settings
+Payment methods|Adaigi ke tareeqay
+Branches|Branches
+Printer setup|Printer setup
+Home|Home
+Profile|Profile
+Back|Wapas
+Add|Shaamil karein
+Add Account|Account shaamil karein
+Add Branch|Branch shaamil karein
+Add Brand|Brand shaamil karein
+Add Category|Category shaamil karein
+Add Employee|Mulazim shaamil karein
+Add Expense|Kharcha shaamil karein
+Add Product|Product shaamil karein
+Add Unit|Unit shaamil karein
+New Sale|Nayi sale
+Receive purchase|Khareedari wusool karein
+Quick Payment|Fori adaigi
+Quick pay|Fori adaigi
+Download PDF|PDF download
+Search|Talaash
+Save|Mehfooz karein
+Cancel|Mansookh
+Edit|Tabdeel
+Delete|Hazf karein
+View|Dekhein
+Print|Print
+Share|Share
+Actions|Actions
+Action|Action
+Name|Naam
+Type|Qisam
+Phone|Phone
+Address|Pata
+Balance|Baqaya
+Status|Haisiyat
+Date|Tareekh
+From|Se
+To|Tak
+Total|Kul
+Amount|Raqam
+Paid|Ada shuda
+Due|Baqi
+Payment|Adaigi
+Payment method|Adaigi ka tareeqa
+Method|Tareeqa
+Customer|Gahak
+Customers|Gahak
+Supplier|Supplier
+Product|Product
+Category|Category
+Brand|Brand
+Unit|Unit
+Code|Code
+Price|Qeemat
+Cost price|Laagat qeemat
+Purchase Price|Khareed qeemat
+Purchase price|Khareed qeemat
+Sale Price|Farokht qeemat
+Sale price|Farokht qeemat
+Wholesale Price|Wholesale qeemat
+Wholesale price|Wholesale qeemat
+Qty|Miqdaar
+Quantity|Miqdaar
+Items|Items
+items|items
+Invoice No.|Invoice no.
+Invoices|Invoices
+Narration|Tafseel
+Note|Note
+Debit|Debit
+Credit|Credit
+Profit|Munafa
+Margin|Margin
+Revenue|Aamdani
+Expense|Kharcha
+Expense Account|Kharcha account
+Today|Aaj
+Yesterday|Kal
+This week|Is hafte
+This month|Is mahine
+Last month|Pichla mahina
+Last 7 days|Pichle 7 din
+All time|Shuru se ab tak
+All|Tamaam
+Cash|Naqd
+Card|Card
+Bank|Bank
+Bank transfer|Bank transfer
+Cheque|Cheque
+Udhar|Udhar
+Udhar (credit)|Udhar
+Udhar (Credit)|Udhar
+Udhaar (credit)|Udhar
+Walk-in customer|Aam gahak
+CUSTOMERS|GAHAK
+SUPPLIERS|SUPPLIER
+UDHAR ACCOUNTS|UDHAR ACCOUNTS
+CUSTOMER CREDIT (UDHAR)|GAHAKON KA UDHAR
+SUPPLIER CREDIT (PAYABLE)|SUPPLIERS KO DENA HAI
+PAYABLE ACCOUNTS|DENE WALE ACCOUNTS
+TODAY'S SALES|AAJ KI SALES
+THIS MONTH|IS MAHINE
+CASH IN HAND|HAATH MEIN NAQD
+UDHAR TO COLLECT|WUSOOL KARNA UDHAR
+LOW STOCK|KAM STOCK
+INACTIVE PRODUCTS|BAND PRODUCTS
+Latest sales|Taaza sales
+Udhar to collect|Wusool karna udhar
+Low stock|Kam stock
+See all|Sab dekhein
+Analytics|Tajziya
+Sales per day|Rozana sales
+Cash Flow|Cash flow
+Busy hours & payments|Masroof auqaat aur adaigiyan
+Selling the most|Sab se zyada bikne wale
+Not selling|Nahi bik rahe
+Average bill|Ausat bill
+Out of stock|Stock khatam
+In stock|Stock mein
+Stock value|Stock ki maaliyat
+Alert at|Alert had
+Opening balance|Ibtidai baqaya
+Opening Balance|Ibtidai baqaya
+Opening Cash|Ibtidai naqd
+Expected in drawer|Darraz mein mutawaqqa
+Counted Cash|Gini gayi naqdi
+Close Day|Din band karein
+Close the day|Din band karein
+Drawer reconciliation|Darraz ka hisaab
+TODAY'S ACTIVITY|AAJ KI SARGARMI
+Subtotal|Zeli kul
+Discount|Riaayat
+Order discount|Order riaayat
+Bill discount|Bill riaayat
+Tax|Tax
+TOTAL|KUL
+Change|Baqaya wapas
+Received|Wusool shuda
+Cart|Tokri
+Hold|Rokein
+Return|Wapsi
+Exchange|Tabadla
+Receive payment|Adaigi wusool karein
+CHECKOUT|CHECKOUT
+Checkout|Checkout
+Retail|Retail
+Wholesale|Wholesale
+Quick item|Fori item
+Search / Barcode|Talaash / Barcode
+Online|Online
+Full Screen|Full screen
+Logout|Logout
+POS Terminal|POS terminal
+Shop|Dukaan
+Receipt|Raseed
+Permissions|Ijazatein
+Features|Features
+Languages|Zubanein
+Theme POS|POS theme
+Label printing|Label printing
+Urdu typing & voice|Urdu typing aur awaaz
+Mobile services|Mobile services
+Shop Name|Dukaan ka naam
+SHOP DETAILS|DUKAAN KI TAFSEEL
+BILLS AND MONEY|BILL AUR PAISA
+Currency|Currency
+Invoice prefix|Invoice shuruaat
+Default tax rate|Default tax rate
+Timezone|Time zone
+Authorized signature|Mujaz dastakhat
+Sign|Dastakhat
+POS day open & close|POS din kholna aur band karna
+Storage space|Storage
+Download all my data|Mera sara data download karein
+Add cover photo|Cover photo lagayein
+Editing settings for|Settings badli ja rahi hain
+Live preview|Live preview
+What to print|Kya print karein
+Font size|Font size
+Both layouts|Dono design
+Receipt format|Raseed ki shakal
+Thermal paper size|Thermal kaghaz size
+Wholesale paper size|Wholesale kaghaz size
+Thermal slip|Thermal parchi
+Back to default|Default par wapas
+Money goes to|Paisa kahan jata hai
+Cash in hand|Haath mein naqd
+Bank account|Bank account
+Always on|Hamesha on
+Show|Dikhayein
+BUILT-IN|PEHLE SE
+Receipt shop name|Raseed par dukaan ka naam
+Receipt logo|Raseed logo
+Main Branch|Main branch
+Active|Faal
+Check again|Dobara check karein
+Before you start|Shuru karne se pehle
+Setup in 8 easy steps|8 aasaan steps mein setup
+Every day|Rozana
+Problems and fixes|Masail aur hal
+Employee|Mulazim
+Designation|Ohda
+Monthly Salary|Mahana tankhwah
+Present|Haazir
+Absent|Ghair haazir
+Leave|Chhutti
+Salaries|Tankhwahein
+Net Pay|Khaalis tankhwah
+Area|Ilaqa
+Route day|Route ka din
+Difference|Farq
+Reason|Wajah
+Write Off|Write off
+Estimated Loss|Andazan nuqsaan
+Scan barcode|Barcode scan karein
+Supplier invoice no.|Supplier invoice no.
+Purchase date|Khareedari ki tareekh
+Paid now|Abhi ada
+Review|Jaiza
+Confirm & receive purchase|Tasdeeq karke khareedari wusool karein
+Day opened at|Din khola gaya
+Run|Chalayein
+Apply|Laagu karein
+Filter|Filter
+Download Excel|Excel download
+Excel|Excel
+Count sheet|Ginti sheet
+Deleted products|Hazf shuda products
+Bulk import|Bulk import
+Select all|Sab muntakhib karein
+No barcode|Baghair barcode
+Correct stock|Stock durust karein
+Stock after|Baad mein stock
+Voucher|Voucher
+Cheque No.|Cheque no.
+Pending|Baqi
+Cleared|Clear
+Bounced|Bounce
+Money in business|Karobar mein paisa
+Withdrawal|Paisa nikalna
+Owner / partner|Maalik / shareek
+Add partner|Shareek shaamil karein
+Add payments|Adaigiyan shaamil karein
+Total sales|Kul sales
+Gross profit|Majmooi munafa
+Net profit|Khaalis munafa
+Income Statement|Aamdani ka goshwara
+Daily breakdown|Rozana tafseel
+Chart of Accounts|Accounts ka chart
+Asset|Asasa
+Liability|Wajibaat
+Equity|Sarmaya
+Income|Aamdani
+Account|Account
+Account Title|Account title
+Account Number|Account number
+In the bank now|Ab bank mein
+Opening stock|Ibtidai stock
+Low-stock alert|Kam stock alert
+Expiry date|Expiry tareekh
+Image|Tasveer
+Barcode|Barcode
+Select|Muntakhib karein
+Select —|Muntakhib karein —
+Grocery|Kiryana
+Drinks|Mashroobat
+Household|Ghar ka saman
+Thank you for your business!|Aap ki khareedari ka shukriya!
+Credit without customer|Baghair gahak udhar
+Custom dates|Makhsoos tareekhein
+Overdue|Takheer shuda
+Upcoming|Aane wale
+Sort by|Tarteeb
+Sale return|Sale wapsi
+Purchase return|Khareedari wapsi
+Open|Khula
+Draft|Musawwada
+Confirmed|Tasdeeq shuda
+Cancelled|Mansookh
+Partly paid|Juzvi ada
+Expected|Mutawaqqa
+Ordered|Order shuda
+Partially received|Juzvi wusool
+English|English
+Roman Urdu|Roman Urdu
+Muhammad ShahZaib|Muhammad ShahZaib

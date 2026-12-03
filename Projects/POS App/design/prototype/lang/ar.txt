@@ -1,0 +1,340 @@
+# Arabic (العربية)
+Dashboard|لوحة التحكم
+SELLING|البيع
+Sales|المبيعات
+Recent Sales|المبيعات الأخيرة
+Estimates|عروض الأسعار
+Sale orders|طلبات البيع
+Delivery notes|إشعارات التسليم
+Customers / Suppliers|العملاء / الموردون
+Customers & Suppliers|العملاء والموردون
+Credit recovery|تحصيل الديون
+Payment reminders|تذكيرات الدفع
+Areas|المناطق
+Party Report|تقرير الأطراف
+STOCK & PURCHASES|المخزون والمشتريات
+Products|المنتجات
+Categories|الفئات
+Brands|العلامات التجارية
+Units|الوحدات
+WhatsApp catalog|كتالوج واتساب
+Stock|المخزون
+Reorder from supplier|إعادة الطلب من المورد
+Audit report|تقرير التدقيق
+Returns register|سجل المرتجعات
+Stock Transfers|تحويلات المخزون
+Transfers|التحويلات
+Stock Adjustment|تسوية المخزون
+Adjustment|تسوية
+Stock audit|جرد المخزون
+Stock Write-off|شطب المخزون
+Purchases|المشتريات
+Purchase orders|أوامر الشراء
+Purchase Returns|مرتجعات المشتريات
+MONEY|المال
+Accounts|الحسابات
+Bank Accounts|الحسابات البنكية
+Expenses|المصروفات
+Day open / close|فتح / إغلاق اليوم
+General Roznamcha|دفتر اليومية العام
+Daily Book|الدفتر اليومي
+Investment|الاستثمار
+Cheques|الشيكات
+Reports|التقارير
+All reports|كل التقارير
+Today's report|تقرير اليوم
+Sales Report|تقرير المبيعات
+Profit & Loss|الأرباح والخسائر
+Stock Report|تقرير المخزون
+Staff Performance|أداء الموظفين
+Staff performance|أداء الموظفين
+TEAM & SETTINGS|الفريق والإعدادات
+Employees|الموظفون
+Attendance|الحضور
+Payroll|الرواتب
+Advances & part payments|السلف والدفعات الجزئية
+Settings|الإعدادات
+Payment methods|طرق الدفع
+Branches|الفروع
+Printer setup|إعداد الطابعة
+Home|الرئيسية
+Profile|الملف الشخصي
+Back|رجوع
+Add|إضافة
+Add Account|إضافة حساب
+Add Branch|إضافة فرع
+Add Brand|إضافة علامة تجارية
+Add Category|إضافة فئة
+Add Employee|إضافة موظف
+Add Expense|إضافة مصروف
+Add Product|إضافة منتج
+Add Unit|إضافة وحدة
+New Sale|بيع جديد
+Receive purchase|استلام مشتريات
+Quick Payment|دفع سريع
+Quick pay|دفع سريع
+Download PDF|تنزيل PDF
+Search|بحث
+Save|حفظ
+Cancel|إلغاء
+Edit|تعديل
+Delete|حذف
+View|عرض
+Print|طباعة
+Share|مشاركة
+Actions|إجراءات
+Action|إجراء
+Name|الاسم
+Type|النوع
+Phone|الهاتف
+Address|العنوان
+Balance|الرصيد
+Status|الحالة
+Date|التاريخ
+From|من
+To|إلى
+Total|الإجمالي
+Amount|المبلغ
+Paid|مدفوع
+Due|مستحق
+Payment|الدفع
+Payment method|طريقة الدفع
+Method|الطريقة
+Customer|العميل
+Customers|العملاء
+Supplier|المورد
+Product|المنتج
+Category|الفئة
+Brand|العلامة التجارية
+Unit|الوحدة
+Code|الرمز
+Price|السعر
+Cost price|سعر التكلفة
+Purchase Price|سعر الشراء
+Purchase price|سعر الشراء
+Sale Price|سعر البيع
+Sale price|سعر البيع
+Wholesale Price|سعر الجملة
+Wholesale price|سعر الجملة
+Qty|الكمية
+Quantity|الكمية
+Items|الأصناف
+items|أصناف
+Invoice No.|رقم الفاتورة
+Invoices|الفواتير
+Narration|البيان
+Note|ملاحظة
+Debit|مدين
+Credit|دائن
+Profit|الربح
+Margin|الهامش
+Revenue|الإيرادات
+Expense|مصروف
+Expense Account|حساب المصروف
+Today|اليوم
+Yesterday|أمس
+This week|هذا الأسبوع
+This month|هذا الشهر
+Last month|الشهر الماضي
+Last 7 days|آخر 7 أيام
+All time|كل الوقت
+All|الكل
+Cash|نقدًا
+Card|بطاقة
+Bank|بنك
+Bank transfer|تحويل بنكي
+Cheque|شيك
+Udhar|آجل
+Udhar (credit)|آجل
+Udhar (Credit)|آجل
+Udhaar (credit)|آجل
+Walk-in customer|عميل نقدي
+CUSTOMERS|العملاء
+SUPPLIERS|الموردون
+UDHAR ACCOUNTS|حسابات الآجل
+CUSTOMER CREDIT (UDHAR)|ديون العملاء
+SUPPLIER CREDIT (PAYABLE)|مستحقات الموردين
+PAYABLE ACCOUNTS|حسابات دائنة
+TODAY'S SALES|مبيعات اليوم
+THIS MONTH|هذا الشهر
+CASH IN HAND|النقد في اليد
+UDHAR TO COLLECT|ديون للتحصيل
+LOW STOCK|مخزون منخفض
+INACTIVE PRODUCTS|منتجات غير نشطة
+Latest sales|أحدث المبيعات
+Udhar to collect|ديون للتحصيل
+Low stock|مخزون منخفض
+See all|عرض الكل
+Analytics|التحليلات
+Sales per day|المبيعات اليومية
+Cash Flow|التدفق النقدي
+Busy hours & payments|ساعات الذروة والمدفوعات
+Selling the most|الأكثر مبيعًا
+Not selling|لا تُباع
+Average bill|متوسط الفاتورة
+Out of stock|نفد المخزون
+In stock|متوفر
+Stock value|قيمة المخزون
+Alert at|التنبيه عند
+Opening balance|الرصيد الافتتاحي
+Opening Balance|الرصيد الافتتاحي
+Opening Cash|النقد الافتتاحي
+Expected in drawer|المتوقع في الدرج
+Counted Cash|النقد المعدود
+Close Day|إغلاق اليوم
+Close the day|إغلاق اليوم
+Drawer reconciliation|مطابقة الدرج
+TODAY'S ACTIVITY|نشاط اليوم
+Subtotal|المجموع الفرعي
+Discount|الخصم
+Order discount|خصم الطلب
+Bill discount|خصم الفاتورة
+Tax|الضريبة
+TOTAL|الإجمالي
+Change|الباقي
+Received|المستلم
+Cart|السلة
+Hold|تعليق
+Return|إرجاع
+Exchange|استبدال
+Receive payment|استلام دفعة
+CHECKOUT|الدفع
+Checkout|الدفع
+Retail|تجزئة
+Wholesale|جملة
+Quick item|صنف سريع
+Search / Barcode|بحث / باركود
+Online|متصل
+Full Screen|ملء الشاشة
+Logout|تسجيل الخروج
+POS Terminal|نقطة البيع
+Shop|المتجر
+Receipt|الإيصال
+Permissions|الصلاحيات
+Features|الميزات
+Languages|اللغات
+Theme POS|مظهر نقطة البيع
+Label printing|طباعة الملصقات
+Urdu typing & voice|الكتابة الأردية والصوت
+Mobile services|خدمات الجوال
+Shop Name|اسم المتجر
+SHOP DETAILS|تفاصيل المتجر
+BILLS AND MONEY|الفواتير والمال
+Currency|العملة
+Invoice prefix|بادئة الفاتورة
+Default tax rate|نسبة الضريبة الافتراضية
+Timezone|المنطقة الزمنية
+Authorized signature|التوقيع المعتمد
+Sign|توقيع
+POS day open & close|فتح وإغلاق يوم نقطة البيع
+Storage space|مساحة التخزين
+Download all my data|تنزيل كل بياناتي
+Add cover photo|إضافة صورة الغلاف
+Editing settings for|تعديل الإعدادات لـ
+Live preview|معاينة مباشرة
+What to print|ما يُطبع
+Font size|حجم الخط
+Both layouts|كلا التصميمين
+Receipt format|شكل الإيصال
+Thermal paper size|حجم الورق الحراري
+Wholesale paper size|حجم ورق الجملة
+Thermal slip|إيصال حراري
+Back to default|العودة للافتراضي
+Money goes to|المال يذهب إلى
+Cash in hand|النقد في اليد
+Bank account|حساب بنكي
+Always on|مفعل دائمًا
+Show|إظهار
+BUILT-IN|مدمج
+Receipt shop name|اسم المتجر على الإيصال
+Receipt logo|شعار الإيصال
+Main Branch|الفرع الرئيسي
+Active|نشط
+Check again|تحقق مرة أخرى
+Before you start|قبل أن تبدأ
+Setup in 8 easy steps|الإعداد في 8 خطوات سهلة
+Every day|كل يوم
+Problems and fixes|المشاكل والحلول
+Employee|الموظف
+Designation|المسمى الوظيفي
+Monthly Salary|الراتب الشهري
+Present|حاضر
+Absent|غائب
+Leave|إجازة
+Salaries|الرواتب
+Net Pay|صافي الراتب
+Area|المنطقة
+Route day|يوم الجولة
+Difference|الفرق
+Reason|السبب
+Write Off|شطب
+Estimated Loss|الخسارة المقدرة
+Scan barcode|مسح الباركود
+Supplier invoice no.|رقم فاتورة المورد
+Purchase date|تاريخ الشراء
+Paid now|المدفوع الآن
+Review|مراجعة
+Confirm & receive purchase|تأكيد واستلام المشتريات
+Day opened at|تم فتح اليوم في
+Run|تشغيل
+Apply|تطبيق
+Filter|تصفية
+Download Excel|تنزيل Excel
+Count sheet|ورقة الجرد
+Deleted products|المنتجات المحذوفة
+Bulk import|استيراد جماعي
+Select all|تحديد الكل
+No barcode|بدون باركود
+Correct stock|تصحيح المخزون
+Stock after|المخزون بعد
+Voucher|سند
+Cheque No.|رقم الشيك
+Pending|معلق
+Cleared|تم الصرف
+Bounced|مرتجع
+Money in business|المال في العمل
+Withdrawal|سحب
+Owner / partner|المالك / الشريك
+Add partner|إضافة شريك
+Add payments|إضافة دفعات
+Total sales|إجمالي المبيعات
+Gross profit|إجمالي الربح
+Net profit|صافي الربح
+Income Statement|قائمة الدخل
+Daily breakdown|التفصيل اليومي
+Chart of Accounts|دليل الحسابات
+Asset|أصل
+Liability|التزام
+Equity|حقوق الملكية
+Income|دخل
+Account|الحساب
+Account Title|اسم الحساب
+Account Number|رقم الحساب
+In the bank now|في البنك الآن
+Opening stock|المخزون الافتتاحي
+Low-stock alert|تنبيه انخفاض المخزون
+Expiry date|تاريخ الانتهاء
+Image|صورة
+Barcode|باركود
+Select|اختر
+Select —|اختر —
+Grocery|بقالة
+Drinks|مشروبات
+Household|منزلية
+Thank you for your business!|شكرًا لتعاملكم معنا!
+Credit without customer|آجل بدون عميل
+Custom dates|تواريخ مخصصة
+Overdue|متأخر
+Upcoming|قادم
+Sort by|ترتيب حسب
+Sale return|مرتجع مبيعات
+Purchase return|مرتجع مشتريات
+Open|مفتوح
+Draft|مسودة
+Confirmed|مؤكد
+Cancelled|ملغى
+Partly paid|مدفوع جزئيًا
+Expected|متوقع
+Ordered|مطلوب
+Partially received|مستلم جزئيًا
+English|الإنجليزية

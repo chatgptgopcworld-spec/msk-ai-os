@@ -1,0 +1,904 @@
+# Urdu (اردو)
+Dashboard|ڈیش بورڈ
+SELLING|فروخت
+POS|پی او ایس
+Sales|سیلز
+Recent Sales|حالیہ سیلز
+Estimates|تخمینے
+Sale orders|سیل آرڈرز
+Delivery notes|ڈیلیوری نوٹس
+Customers / Suppliers|گاہک / سپلائرز
+Customers & Suppliers|گاہک اور سپلائرز
+Credit recovery|ادھار وصولی
+Payment reminders|ادائیگی یاد دہانیاں
+Areas|علاقے
+Party Report|پارٹی رپورٹ
+STOCK & PURCHASES|اسٹاک اور خریداری
+Products|پروڈکٹس
+Categories|کیٹیگریز
+Brands|برانڈز
+Units|یونٹس
+WhatsApp catalog|واٹس ایپ کیٹلاگ
+Stock|اسٹاک
+Reorder from supplier|سپلائر سے دوبارہ منگوائیں
+Audit report|آڈٹ رپورٹ
+Returns register|واپسی رجسٹر
+Stock Transfers|اسٹاک ٹرانسفر
+Transfers|ٹرانسفر
+Stock Adjustment|اسٹاک ایڈجسٹمنٹ
+Adjustment|ایڈجسٹمنٹ
+Stock audit|اسٹاک آڈٹ
+Stock Write-off|اسٹاک رائٹ آف
+Write-off|رائٹ آف
+Purchases|خریداری
+Purchase orders|خریداری آرڈرز
+Purchase Returns|خریداری واپسی
+MONEY|رقم
+Accounts|اکاؤنٹس
+Bank Accounts|بینک اکاؤنٹس
+Expenses|اخراجات
+Day open / close|دن کھولیں / بند کریں
+General Roznamcha|جنرل روزنامچہ
+Daily Book|روزانہ کھاتہ
+Investment|سرمایہ کاری
+Cheques|چیک
+Reports|رپورٹس
+All reports|تمام رپورٹس
+Today's report|آج کی رپورٹ
+Sales Report|سیلز رپورٹ
+Profit & Loss|نفع و نقصان
+Stock Report|اسٹاک رپورٹ
+Staff Performance|اسٹاف کارکردگی
+TEAM & SETTINGS|ٹیم اور سیٹنگز
+HR|ایچ آر
+Employees|ملازمین
+Attendance|حاضری
+Payroll|تنخواہیں
+Advances & part payments|ایڈوانس اور جزوی ادائیگیاں
+Advances|ایڈوانس
+Settings|سیٹنگز
+Payment methods|ادائیگی کے طریقے
+Branches|برانچز
+Printer|پرنٹر
+Printer setup|پرنٹر سیٹ اپ
+Home|ہوم
+Profile|پروفائل
+Logout|لاگ آؤٹ
+Back|واپس
+Full Screen|فل اسکرین
+Online|آن لائن
+POS Terminal|پی او ایس ٹرمینل
+Add|شامل کریں
+Add Account|اکاؤنٹ شامل کریں
+Add Branch|برانچ شامل کریں
+Add Brand|برانڈ شامل کریں
+Add Category|کیٹیگری شامل کریں
+Add Employee|ملازم شامل کریں
+Add Expense|خرچہ شامل کریں
+Add Product|پروڈکٹ شامل کریں
+Add Unit|یونٹ شامل کریں
+Add expense category|خرچے کی کیٹیگری شامل کریں
+Add line|لائن شامل کریں
+Add product line|پروڈکٹ لائن شامل کریں
+Add type|قسم شامل کریں
+Advance|ایڈوانس
+Cash sales|نقد سیلز
+New Sale|نئی سیل
+New area|نیا علاقہ
+New delivery note|نیا ڈیلیوری نوٹ
+New estimate|نیا تخمینہ
+New purchase order|نیا خریداری آرڈر
+New sale order|نیا سیل آرڈر
+New stock count|نئی اسٹاک گنتی
+Purchase Return|خریداری واپسی
+Quick item|فوری آئٹم
+Receive purchase|خریداری وصول کریں
+Reminder|یاد دہانی
+Transfer|ٹرانسفر
+Udhar received in cash|نقد میں ادھار وصول
+selected|منتخب
+customers|گاہک
+employees|ملازمین
+employee|ملازم
+items|آئٹمز
+expenses|اخراجات
+Products|پروڈکٹس
+left|باقی
+out of stock|اسٹاک ختم
+Bills today|آج کے بل
+days|دن
+vs yesterday|کل کے مقابلے میں
+vs previous 30 days|پچھلے 30 دن کے مقابلے میں
+24-hour shop|24 گھنٹے کی دکان
+Normal shop|عام دکان
+A Windows computer (Windows 10 or 11)|ونڈوز کمپیوٹر (ونڈوز 10 یا 11)
+A thermal receipt printer (58mm or 80mm) connected with its USB cable|تھرمل رسید پرنٹر (58 یا 80 ملی میٹر) USB کیبل سے جڑا ہوا
+A to Z (by name)|الف سے ے (نام کے لحاظ سے)
+A4 / A5 bill|A4 / A5 بل
+ACCOUNT & LOGIN|اکاؤنٹ اور لاگ ان
+AMOUNT|رقم
+Absent|غیر حاضر
+Account|اکاؤنٹ
+Account Number|اکاؤنٹ نمبر
+Account Title|اکاؤنٹ ٹائٹل
+Accounts Payable|قابل ادائیگی (سپلائرز)
+Accounts Receivable|قابل وصولی (ادھار)
+Action|کارروائی
+Actions|کارروائیاں
+Active|فعال
+Add account|اکاؤنٹ شامل کریں
+Add cover photo|کور فوٹو لگائیں
+Add partner|شراکت دار شامل کریں
+Add payments|ادائیگیاں شامل کریں
+Add: Journal|شامل کریں: جرنل
+Address|پتہ
+After saving, open Copy catalog on the new branch and tick only the products you want.|محفوظ کرنے کے بعد نئی برانچ پر کیٹلاگ کاپی کھولیں اور صرف مطلوبہ پروڈکٹس پر ٹک کریں۔
+Aging|ادھار کی عمر
+Alert at|الرٹ حد
+All|تمام
+All data stays on this computer. Download a backup regularly.|سارا ڈیٹا اسی کمپیوٹر پر رہتا ہے۔ باقاعدگی سے بیک اپ ڈاؤن لوڈ کریں۔
+All figures are net of returns. Revenue counts completed sales only.|تمام اعداد واپسی کے بعد ہیں۔ آمدنی میں صرف مکمل سیلز شامل ہیں۔
+All items|تمام آئٹمز
+All purchases|تمام خریداری
+All time|شروع سے اب تک
+Allow owner to edit or delete party payments|مالک کو پارٹی ادائیگیاں تبدیل یا حذف کرنے دیں
+Allow selling below the purchase price|خرید قیمت سے کم پر بیچنے دیں
+Allow walk-in customer|عام گاہک (واک اِن) کی اجازت
+Allowances|الاؤنسز
+Also log out when the tab is closed|ٹیب بند ہونے پر بھی لاگ آؤٹ کریں
+Also write the shipping cost (paid to rider / courier)|شپنگ لاگت بھی لکھیں (رائیڈر / کوریئر کو ادا)
+Always on|ہمیشہ آن
+Amount|رقم
+Analytics|تجزیات
+Animal feed / Poultry|جانوروں کی خوراک / پولٹری
+Apply|لاگو کریں
+Arabic|عربی
+Area|علاقہ
+Area name|علاقے کا نام
+Arranged first, then newest|ترتیب شدہ پہلے، پھر نئے
+Asset|اثاثہ
+Assets, liabilities & equity|اثاثے، واجبات اور سرمایہ
+Authorized signature|مجاز دستخط
+Auto parts / Spare parts|آٹو پارٹس / اسپیئر پارٹس
+Auto-fill the Urdu name from the English name as you type|انگریزی نام لکھتے ہی اردو نام خود بھریں
+Average bill|اوسط بل
+BILL DETAILS|بل کی تفصیل
+BILLS AND MONEY|بل اور رقم
+BOTTOM OF THE BILL|بل کا نچلا حصہ
+BUILT-IN|پہلے سے موجود
+Back to default|ڈیفالٹ پر واپس
+Bakery / Sweets|بیکری / مٹھائی
+Balance|بیلنس
+Balance Sheet|بیلنس شیٹ
+Bank|بینک
+Bank Balances|بینک بیلنس
+Bank account|بینک اکاؤنٹ
+Bank transfer|بینک ٹرانسفر
+Barcode|بارکوڈ
+Barcode graphic|بارکوڈ تصویر
+Base Salary|بنیادی تنخواہ
+Batch labels|بیچ لیبلز
+Batch number|بیچ نمبر
+Before you start|شروع کرنے سے پہلے
+Beta|بیٹا
+Beta: this feature is still being tested. Turn it on to try it.|بیٹا: یہ فیچر ابھی ٹیسٹ ہو رہا ہے۔ آزمانے کے لیے آن کریں۔
+Bill discount|بل رعایت
+Bill note|بل نوٹ
+Bill-wise profit|بل وار منافع
+Bills|بل
+Bookings (appointments)|بکنگ (اپائنٹمنٹ)
+Books & Stationery|کتابیں اور اسٹیشنری
+Books = drawer ✓|کھاتہ = دراز ✓
+Both layouts|دونوں ڈیزائن
+Bounced|باؤنس
+Box|ڈبہ
+Branch|برانچ
+Branch-wise|برانچ وار
+Brand|برانڈ
+Brand-wise sales|برانڈ وار سیلز
+Bulk import|بلک امپورٹ
+Busy hours & payments|مصروف اوقات اور ادائیگیاں
+By payment method|ادائیگی کے طریقے سے
+CASH IN HAND|ہاتھ میں نقد
+CHECKOUT|چیک آؤٹ
+CUSTOMER CREDIT (UDHAR)|گاہکوں کا ادھار
+CUSTOMERS|گاہک
+Cancel|منسوخ
+Cancel sale|سیل منسوخ کریں
+Cancelled|منسوخ شدہ
+Capital|سرمایہ
+Card|کارڈ
+Cart|ٹوکری
+Cart & invoice unit|ٹوکری اور انوائس یونٹ
+Cash|نقد
+Cash Flow|کیش فلو
+Cash expenses|نقد اخراجات
+Cash in hand|ہاتھ میں نقد
+Cash on hand|ہاتھ میں نقد
+Cash purchase (no supplier) / Select supplier|نقد خریداری (بغیر سپلائر) / سپلائر منتخب کریں
+Cashier|کیشیئر
+Cashier name|کیشیئر کا نام
+Categories & staff|کیٹیگریز اور اسٹاف
+Category|کیٹیگری
+Category profit|کیٹیگری منافع
+Change|بقایا
+Changing it switches on the features of the new type. Nothing is switched off.|اسے بدلنے سے نئی قسم کے فیچرز آن ہو جاتے ہیں۔ کچھ بند نہیں ہوتا۔
+Chart of Accounts|اکاؤنٹس کا چارٹ
+Check In|آمد
+Check Out|روانگی
+Check again|دوبارہ چیک کریں
+Checkout|چیک آؤٹ
+Cheque|چیک
+Cheque No.|چیک نمبر
+Cheque date|چیک کی تاریخ
+Cheques given, not cleared|دیے گئے چیک، کلیئر نہیں ہوئے
+Cheques in hand|ہاتھ میں چیک
+Choose CSV file|CSV فائل منتخب کریں
+Classic|کلاسک
+Clear|صاف کریں
+Clear cart|ٹوکری خالی کریں
+Clear search / refocus|تلاش صاف کریں
+Cleared|کلیئر
+Click More info, then Run anyway.|More info پر کلک کریں، پھر Run anyway۔
+Click OK|OK پر کلک کریں
+Click the Download button above. The file goes to your Downloads folder.|اوپر ڈاؤن لوڈ بٹن دبائیں۔ فائل Downloads فولڈر میں جائے گی۔
+Close Day|دن بند کریں
+Close the day|دن بند کریں
+Closing cash & bank|اختتامی نقد اور بینک
+Clothes / Boutique|کپڑے / بوتیک
+Code|کوڈ
+Commission|کمیشن
+Commission %|کمیشن %
+Commission · This month|کمیشن · اس ماہ
+Committee (BC)|کمیٹی (بی سی)
+Compact screen (small laptops)|چھوٹی اسکرین (چھوٹے لیپ ٹاپ)
+Computer & IT|کمپیوٹر اور آئی ٹی
+Confirm & receive purchase|تصدیق کریں اور خریداری وصول کریں
+Confirm password|پاس ورڈ کی تصدیق
+Confirmed|تصدیق شدہ
+Connect / manage printer|پرنٹر جوڑیں / سنبھالیں
+Converted|تبدیل شدہ
+Copy|کاپی
+Correct stock|اسٹاک درست کریں
+Correction reason|درستگی کی وجہ
+Cosmetics / Beauty|کاسمیٹکس / بیوٹی
+Cost of Goods Sold|فروخت شدہ مال کی لاگت
+Cost of goods|مال کی لاگت
+Cost price|لاگت قیمت
+Count only the cash in the drawer. JazzCash / Easypaisa / bank are not counted here.|صرف دراز کی نقدی گنیں۔ جاز کیش / ایزی پیسہ / بینک یہاں نہیں گنے جاتے۔
+Count sheet|گنتی شیٹ
+Counted Cash|گنی گئی نقدی
+Counted then|اس وقت گنی گئی
+Credit|کریڈٹ
+Credit without customer|بغیر گاہک ادھار
+Crockery / Household|کراکری / گھریلو سامان
+Currency|کرنسی
+Current password|موجودہ پاس ورڈ
+Custom dates|مخصوص تاریخیں
+Custom|مخصوص
+Customer|گاہک
+Customer / supplier|گاہک / سپلائر
+Customer address|گاہک کا پتہ
+Customer name|گاہک کا نام
+Customer pays cash, you send|گاہک نقد دے، آپ بھیجیں
+Customer profit|گاہک منافع
+Customer sends, you give cash|گاہک بھیجے، آپ نقد دیں
+Customer/Supplier|گاہک/سپلائر
+Customers|گاہک
+Customers or suppliers with balance|بیلنس والے گاہک یا سپلائرز
+Customers paid|گاہکوں نے ادا کیا
+Cycle payment method|ادائیگی کا طریقہ بدلیں
+Daily breakdown|روزانہ تفصیل
+Dashboard cash in hand shows|ڈیش بورڈ پر ہاتھ میں نقد دکھائے
+Date|تاریخ
+Date and time|تاریخ اور وقت
+Day|دن
+Day Close|دن بندی
+Day close / Z report|دن بندی / زیڈ رپورٹ
+Day open and close history|دن کھولنے اور بند کرنے کی تاریخ
+Day opened at|دن کھولا گیا
+Days|دن
+Debit|ڈیبٹ
+Decrease qty on last cart line|آخری لائن کی مقدار کم کریں
+Deductions|کٹوتیاں
+Default|ڈیفالٹ
+Default POS payment method|پی او ایس کا ڈیفالٹ ادائیگی طریقہ
+Default shop account|دکان کا ڈیفالٹ اکاؤنٹ
+Default sizes|ڈیفالٹ سائز
+Default tax rate|ڈیفالٹ ٹیکس ریٹ
+Delete|حذف کریں
+Delete account|اکاؤنٹ حذف کریں
+Delete selected|منتخب حذف کریں
+Deleted products|حذف شدہ پروڈکٹس
+Delivery man|ڈیلیوری مین
+Designation|عہدہ
+Detail|تفصیل
+Details|تفصیلات
+Device|ڈیوائس
+Difference|فرق
+Direction|سمت
+Disc|رعایت
+Discount|رعایت
+Discount as %|رعایت فیصد میں
+Distribution (order booker, load sheet, delivery)|ڈسٹری بیوشن (آرڈر بکر، لوڈ شیٹ، ڈیلیوری)
+Distributor / Traders|ڈسٹری بیوٹر / ٹریڈرز
+Download|ڈاؤن لوڈ
+Download (backup)|ڈاؤن لوڈ (بیک اپ)
+Download Excel|ایکسل ڈاؤن لوڈ
+Download PDF|پی ڈی ایف ڈاؤن لوڈ
+Download PrintBridge for Windows|ونڈوز کے لیے پرنٹ برج ڈاؤن لوڈ کریں
+Download a backup first. This cannot be undone.|پہلے بیک اپ ڈاؤن لوڈ کریں۔ یہ واپس نہیں ہو سکتا۔
+Download all my data|میرا سارا ڈیٹا ڈاؤن لوڈ کریں
+Download template|ٹیمپلیٹ ڈاؤن لوڈ کریں
+Dozen|درجن
+Draft|مسودہ
+Drawer reconciliation|دراز کا حساب
+Drinks|مشروبات
+Due|باقی
+Each branch keeps its own products, stock and sales. Switch branches from the top bar.|ہر برانچ کی اپنی پروڈکٹس، اسٹاک اور سیلز ہیں۔ اوپر والی بار سے برانچ بدلیں۔
+Each item's total sold, and who bought it|ہر آئٹم کی کل فروخت، اور کس نے خریدا
+Easy load, bills and cash out|ایزی لوڈ، بل اور کیش آؤٹ
+Easypaisa|ایزی پیسہ
+Edit|ترمیم
+Editing settings for|سیٹنگز تبدیل ہو رہی ہیں
+Eid / sale coupons|عید / سیل کوپن
+Electronics / Appliances|الیکٹرانکس / آلات
+Email|ای میل
+Employee|ملازم
+Enable FBR Tax|ایف بی آر ٹیکس آن کریں
+English|انگریزی
+Entries|اندراجات
+Equity|سرمایہ
+Estimate #|تخمینہ نمبر
+Estimated Loss|اندازاً نقصان
+Every account's debit/credit|ہر اکاؤنٹ کا ڈیبٹ/کریڈٹ
+Every day|روزانہ
+Every stock in and out with its voucher|ہر اسٹاک آمد و رفت واؤچر کے ساتھ
+Everything paid out between two dates|دو تاریخوں کے درمیان کی تمام ادائیگیاں
+Excel|ایکسل
+Exchange|تبادلہ
+Expected|متوقع
+Expected duty hours / day|متوقع ڈیوٹی گھنٹے / دن
+Expected in drawer|دراز میں متوقع
+Expense|خرچہ
+Expense Account|خرچ اکاؤنٹ
+Expired|میعاد ختم
+Expiry|میعاد
+Expiry alert|میعاد الرٹ
+Expiry date|میعاد کی تاریخ
+Export|ایکسپورٹ
+Extra|زائد
+FBR|ایف بی آر
+FBR: Pakistan tax|ایف بی آر: پاکستان ٹیکس
+FIFO (First In, First Out)|FIFO (پہلے آیا، پہلے گیا)
+Fabric / Cloth (by meter)|کپڑا (میٹر کے حساب سے)
+Factory / Manufacturing|فیکٹری / مینوفیکچرنگ
+Features|فیچرز
+Filter|فلٹر
+Focus amount received|وصول رقم پر جائیں
+Focus customer search|گاہک تلاش پر جائیں
+Focus product search / barcode|پروڈکٹ تلاش / بارکوڈ پر جائیں
+Font size|فونٹ سائز
+Food / Fast food|کھانا / فاسٹ فوڈ
+Footer message|آخری پیغام
+Free · works with or without internet|مفت · انٹرنیٹ کے ساتھ یا بغیر
+From|سے
+From Branch|برانچ سے
+Full report|مکمل رپورٹ
+Furniture|فرنیچر
+General Ledger|جنرل لیجر
+General, receipt, labels and Urdu typing apply to this branch. FBR stays shop-wide.|عمومی، رسید، لیبلز اور اردو ٹائپنگ اسی برانچ پر لاگو ہیں۔ ایف بی آر پوری دکان کے لیے ہے۔
+Godown / counter stock tracking|گودام / کاؤنٹر اسٹاک ٹریکنگ
+Good afternoon|سہ پہر بخیر
+Google Chrome browser on the same computer|اسی کمپیوٹر پر گوگل کروم براؤزر
+Grocery|کریانہ
+Gross profit|مجموعی منافع
+Group shops by market area. Lists and recovery sheets can be filtered by area.|دکانوں کو بازار کے علاقے سے گروپ کریں۔ فہرستیں اور وصولی شیٹس علاقے سے فلٹر ہو سکتی ہیں۔
+Hardware / Paint / Sanitary|ہارڈویئر / پینٹ / سینیٹری
+Held|رکے ہوئے
+Hindi|ہندی
+History|تاریخچہ
+Hold|روکیں
+Hold current cart|موجودہ ٹوکری روکیں
+Household|گھریلو
+I changed or reinstalled the printer|میں نے پرنٹر بدلا یا دوبارہ انسٹال کیا
+I closed the PrintBridge window by mistake|میں نے غلطی سے پرنٹ برج ونڈو بند کر دی
+ID card / CNIC|شناختی کارڈ
+IMEI / serial numbers (mobile & electronics shops)|IMEI / سیریل نمبر (موبائل اور الیکٹرانکس دکانیں)
+INACTIVE PRODUCTS|غیر فعال پروڈکٹس
+ITEM|آئٹم
+ITEM COLUMNS|آئٹم کالم
+If Windows shows a blue warning|اگر ونڈوز نیلی وارننگ دکھائے
+Image|تصویر
+Import products|پروڈکٹس امپورٹ کریں
+In stock|اسٹاک میں
+In the bank now|اب بینک میں
+Inactive|غیر فعال
+Income|آمدنی
+Income Statement|آمدنی کا گوشوارہ
+Increase qty on last cart line|آخری لائن کی مقدار بڑھائیں
+Inventory|انوینٹری
+Inventory valuation|اسٹاک کی مالیت
+Invoice No.|انوائس نمبر
+Invoice prefix|انوائس سابقہ
+Invoices|انوائسز
+Issued|جاری کردہ
+It prints on the wrong printer|غلط پرنٹر پر پرنٹ ہوتا ہے
+It says No usable printer found|کہتا ہے کوئی قابل استعمال پرنٹر نہیں ملا
+Item|آئٹم
+Item code|آئٹم کوڈ
+Item name|آئٹم کا نام
+Item order on POS|پی او ایس پر آئٹمز کی ترتیب
+Item-wise|آئٹم وار
+Item-wise purchases|آئٹم وار خریداری
+Item-wise sales|آئٹم وار سیلز
+Items|آئٹمز
+Items table|آئٹمز ٹیبل
+Items with few or no sales|کم یا بغیر فروخت والے آئٹمز
+JazzCash|جاز کیش
+Jewellery|زیورات
+Joined On|شمولیت کی تاریخ
+Karyana / General store|کریانہ / جنرل اسٹور
+Keep PrintBridge open|پرنٹ برج کھلا رکھیں
+Keep PrintBridge open (minimize is fine).|پرنٹ برج کھلا رکھیں (چھوٹا کرنا ٹھیک ہے)۔
+Kilogram|کلوگرام
+LOW STOCK|کم اسٹاک
+Label|لیبل
+Label printing|لیبل پرنٹنگ
+Languages|زبانیں
+Last 7 days|پچھلے 7 دن
+Last cost|آخری لاگت
+Last month|پچھلا مہینہ
+Latest sales|تازہ سیلز
+Laundry / Dry clean|لانڈری / ڈرائی کلین
+Leave|چھٹی
+Leave blank to use Settings shop name|سیٹنگز والا دکان کا نام استعمال کرنے کے لیے خالی چھوڑیں
+Liability|واجبات
+List price vs paid cost|فہرست قیمت بمقابلہ ادا شدہ لاگت
+Litre|لیٹر
+Live preview|لائیو پیش نظارہ
+Location|مقام
+Log out when the browser is closed|براؤزر بند ہونے پر لاگ آؤٹ کریں
+Login history|لاگ ان کی تاریخ
+Logo|لوگو
+Logo size|لوگو سائز
+Loss not shared yet|نقصان ابھی تقسیم نہیں ہوا
+Loss share %|نقصان میں حصہ %
+Low stock|کم اسٹاک
+Low-stock alert|کم اسٹاک الرٹ
+Loyalty points|لائلٹی پوائنٹس
+Main Branch|مین برانچ
+Main branch|مین برانچ
+Make bills + load sheet|بل بنائیں + لوڈ شیٹ
+Manager|منیجر
+Manual (I set the cost)|دستی (لاگت میں خود رکھوں)
+Manufacturing|مینوفیکچرنگ
+Margin|مارجن
+Mart|مارٹ
+Meat shop (Beef / Mutton / Chicken)|گوشت کی دکان (بیف / مٹن / چکن)
+Method|طریقہ
+Milk & Dairy|دودھ اور ڈیری
+Mobile phones & accessories|موبائل فون اور لوازمات
+Mobile services|موبائل سروسز
+Monday|پیر
+Money|رقم
+Money In|رقم آمد
+Money Out|رقم خرچ
+Money goes to|رقم کہاں جاتی ہے
+Money in & out, cash and bank|رقم کی آمد و خرچ، نقد اور بینک
+Money in (cash & bank)|رقم آمد (نقد اور بینک)
+Money in / out|رقم آمد / خرچ
+Money in all banks now|اب تمام بینکوں میں رقم
+Money in business|کاروبار میں رقم
+Money out (cash & bank)|رقم خرچ (نقد اور بینک)
+Money taken out|نکالی گئی رقم
+Monthly Report|ماہانہ رپورٹ
+Monthly Salary|ماہانہ تنخواہ
+Months|مہینے
+NTN / STRN|این ٹی این / ایس ٹی آر این
+Name|نام
+Narration|تفصیل
+Near-expiry & expired stock|میعاد کے قریب اور ختم اسٹاک
+Net|خالص
+Net Pay|خالص تنخواہ
+Net invoices|خالص انوائسز
+Net profit|خالص منافع
+Net tax|خالص ٹیکس
+Net total|خالص کل
+New dashboard|نیا ڈیش بورڈ
+New day starts at|نیا دن شروع ہوتا ہے
+New password|نیا پاس ورڈ
+No JazzCash / Easypaisa / bank account yet. Add one so the money is tracked.|ابھی کوئی جاز کیش / ایزی پیسہ / بینک اکاؤنٹ نہیں۔ ایک شامل کریں تاکہ رقم کا حساب رہے۔
+No barcode|بغیر بارکوڈ
+No paise on bills|بلوں پر پیسے نہیں
+No.|نمبر
+Not selling|نہیں بک رہے
+Not shown in POS|پی او ایس میں نظر نہیں آتے
+Note|نوٹ
+Note / Reason|نوٹ / وجہ
+Notes|نوٹس
+Old dashboard|پرانا ڈیش بورڈ
+On the item name (default)|آئٹم کے نام پر (ڈیفالٹ)
+One account, running balance|ایک اکاؤنٹ، چلتا بیلنس
+One file with all sales, purchases, khata, stock and settings of your shop. Keep it safe.|آپ کی دکان کی تمام سیلز، خریداری، کھاتہ، اسٹاک اور سیٹنگز ایک فائل میں۔ اسے محفوظ رکھیں۔
+Only customers who owe|صرف ادھار والے گاہک
+Only items in stock|صرف اسٹاک والے آئٹمز
+Open|کھلا
+Open return|واپسی کھولیں
+Open udhar invoice|کھلی ادھار انوائس
+Opening Balance|ابتدائی بیلنس
+Opening Cash|ابتدائی نقد
+Opening cash & bank|ابتدائی نقد اور بینک
+Opening stock|ابتدائی اسٹاک
+Operator|آپریٹر
+Order discount|آرڈر رعایت
+Ordered|آرڈر شدہ
+Other|دیگر
+Out|ختم
+Out of stock|اسٹاک ختم
+Overdue|تاخیر شدہ
+Own Unit column|الگ یونٹ کالم
+Owner / partner|مالک / شراکت دار
+PAYABLE ACCOUNTS|قابل ادائیگی اکاؤنٹس
+PDF / receipt language|پی ڈی ایف / رسید کی زبان
+POS SCREEN|پی او ایس اسکرین
+POS day open & close|پی او ایس دن کھولنا اور بند کرنا
+POS keyboard shortcuts|پی او ایس کی بورڈ شارٹ کٹس
+POS screen theme|پی او ایس اسکرین تھیم
+PRICE|قیمت
+Paid|ادا شدہ
+Paid and change|ادا شدہ اور بقایا
+Paid now|ابھی ادا
+Paid via|ادائیگی بذریعہ
+Parent|بنیادی کیٹیگری
+Partially received|جزوی وصول
+Partly paid|جزوی ادا
+Partner shares|شراکت داروں کے حصے
+Party name|پارٹی کا نام
+Party reminder language|پارٹی یاد دہانی کی زبان
+Pay|ادا کریں
+Payment|ادائیگی
+Payment date|ادائیگی کی تاریخ
+Payment method|ادائیگی کا طریقہ
+Payment received|ادائیگی وصول
+Payments made|کی گئی ادائیگیاں
+Pending|زیر التواء
+Period|مدت
+Permissions|اجازتیں
+Pesticide / Seeds / Fertilizer|کیڑے مار دوا / بیج / کھاد
+Pet shop|پالتو جانوروں کی دکان
+Pharmacy|فارمیسی
+Pharmacy / Medical store|فارمیسی / میڈیکل اسٹور
+Phone|فون
+Photos|تصاویر
+Physical count correction|گنتی کے مطابق درستگی
+Piece|عدد
+Potential profit|ممکنہ منافع
+Pre-filled from the day open count.|دن کھولنے کی گنتی سے پہلے سے بھرا ہوا۔
+Present|حاضر
+Press Save at the bottom to print like this.|ایسے پرنٹ کرنے کے لیے نیچے محفوظ کریں دبائیں۔
+Preview|پیش نظارہ
+Price|قیمت
+Print|پرنٹ
+Print A4|A4 پرنٹ
+Print notes on receipt|رسید پر نوٹس پرنٹ کریں
+Print thermal|تھرمل پرنٹ
+Print wholesale|ہول سیل پرنٹ
+Printed on receipts from this branch only. Blank = shop-wide name from Settings.|صرف اس برانچ کی رسیدوں پر پرنٹ ہوگا۔ خالی = سیٹنگز والا نام۔
+Printing press / Flex|پرنٹنگ پریس / فلیکس
+Problems and fixes|مسائل اور حل
+Product|پروڈکٹ
+Product name|پروڈکٹ کا نام
+Product profit|پروڈکٹ منافع
+Product video links (YouTube, TikTok…)|پروڈکٹ ویڈیو لنکس (یوٹیوب، ٹک ٹاک…)
+Profile information|پروفائل معلومات
+Profit|منافع
+Profit & margin per invoice|ہر انوائس کا منافع اور مارجن
+Profit & margin per product|ہر پروڈکٹ کا منافع اور مارجن
+Profit from each customer|ہر گاہک سے منافع
+Profit share %|منافع میں حصہ %
+Profit sharing history|منافع تقسیم کی تاریخ
+Purchase #|خریداری نمبر
+Purchase Price|خرید قیمت
+Purchase date|خریداری کی تاریخ
+Purchase invoices by date range|تاریخ کے لحاظ سے خریداری انوائسز
+Purchase return|خریداری واپسی
+Purchase: move between boxes with Tab only|خریداری: خانوں میں صرف Tab سے جائیں
+Purchase: sale price follows new cost|خریداری: فروخت قیمت نئی لاگت کے ساتھ بدلے
+Purchase: supplier is a must|خریداری: سپلائر لازمی ہے
+Push invoices live to the FBR API (Tier-1 retailers)|انوائسز براہ راست ایف بی آر کو بھیجیں (ٹیئر-1 ریٹیلرز)
+QTY|مقدار
+Qty|مقدار
+Quantity|مقدار
+Quick Payment|فوری ادائیگی
+Quick pay|فوری ادائیگی
+Rack / shelf location|ریک / شیلف مقام
+Rate (price each)|ریٹ (فی عدد قیمت)
+Reason|وجہ
+Receipt|رسید
+Receipt format|رسید کی شکل
+Receipt logo|رسید لوگو
+Receipt notes / footer|رسید نوٹس / آخری پیغام
+Receipt printer|رسید پرنٹر
+Receipt shop name|رسید پر دکان کا نام
+Receivable balance|قابل وصولی بیلنس
+Receive payment|ادائیگی وصول کریں
+Received|وصول شدہ
+Recovery list|وصولی فہرست
+Recovery list language|وصولی فہرست کی زبان
+Recovery total|کل وصولی
+Reminder time|یاد دہانی کا وقت
+Remove line|لائن ہٹائیں
+Repair job card|مرمت جاب کارڈ
+Reports & PDF language|رپورٹس اور پی ڈی ایف کی زبان
+Retail|ریٹیل
+Retail and wholesale price|ریٹیل اور ہول سیل قیمت
+Return|واپسی
+Returns|واپسیاں
+Revenue|آمدنی
+Revenue vs cost|آمدنی بمقابلہ لاگت
+Review|جائزہ
+Roman Urdu|رومن اردو
+Route day|روٹ کا دن
+Run|چلائیں
+Run Setup|سیٹ اپ چلائیں
+Run Setup again. It finds the new printer.|سیٹ اپ دوبارہ چلائیں۔ یہ نیا پرنٹر ڈھونڈ لے گا۔
+SELLING|فروخت
+SHOP DETAILS|دکان کی تفصیل
+STOCK & PURCHASES|اسٹاک اور خریداری
+SUPPLIER CREDIT (PAYABLE)|سپلائرز کا ادھار (قابل ادائیگی)
+SUPPLIERS|سپلائرز
+Salaries|تنخواہیں
+Sale & profit by category|کیٹیگری وار فروخت اور منافع
+Sale Price|فروخت قیمت
+Sale date|سیل کی تاریخ
+Sale order #|سیل آرڈر نمبر
+Sale return|سیل واپسی
+Sale, cost and profit per brand|ہر برانڈ کی فروخت، لاگت اور منافع
+Sale, profit and udhar of today. Send it on WhatsApp in one tap.|آج کی فروخت، منافع اور ادھار۔ ایک ٹیپ میں واٹس ایپ پر بھیجیں۔
+Sales Revenue|سیلز آمدنی
+Sales and profit|سیلز اور منافع
+Sales by date range|تاریخ کے لحاظ سے سیلز
+Sales per day|روزانہ سیلز
+Sales, profit & commission per staff|ہر اسٹاف کی سیلز، منافع اور کمیشن
+Salesman|سیلز مین
+Salon / Beauty parlour|سیلون / بیوٹی پارلر
+Same as app language|ایپ کی زبان جیسی
+Same as receipts|رسیدوں جیسی
+Save|محفوظ کریں
+Save payment|ادائیگی محفوظ کریں
+Scan barcode|بارکوڈ اسکین کریں
+Scan or type barcode, then press Enter|بارکوڈ اسکین کریں یا لکھیں، پھر Enter دبائیں
+Scan or type item code, then press Enter|آئٹم کوڈ اسکین کریں یا لکھیں، پھر Enter دبائیں
+Search|تلاش
+Search / Barcode|تلاش / بارکوڈ
+See all|سب دیکھیں
+Select all|سب منتخب کریں
+Select —|منتخب کریں —
+Select|منتخب کریں
+Selling the most|سب سے زیادہ بکنے والے
+Send on WhatsApp|واٹس ایپ پر بھیجیں
+Send services to FBR|سروسز ایف بی آر کو بھیجیں
+Separate PDF page per day|ہر دن کا الگ پی ڈی ایف صفحہ
+Serial / product code|سیریل / پروڈکٹ کوڈ
+Setup in 8 easy steps|8 آسان مراحل میں سیٹ اپ
+Share|شیئر
+Shelf|شیلف
+Shoes|جوتے
+Shop|دکان
+Shop Name|دکان کا نام
+Shop name with logo|لوگو کے ساتھ دکان کا نام
+Short Name|مختصر نام
+Short|کمی
+Shortage|کمی
+Shortage and extra are worked out at cost price.|کمی اور زیادتی لاگت قیمت پر نکالی جاتی ہے۔
+Show|دکھائیں
+Show "How the money came in" on the Sales report|سیلز رپورٹ پر "رقم کیسے آئی" دکھائیں
+Show a list under the search box while typing|لکھتے وقت تلاش کے نیچے فہرست دکھائیں
+Show cost price (CP) on the POS product list|پی او ایس پروڈکٹ فہرست پر لاگت قیمت دکھائیں
+Show customer balance / udhar on invoice|انوائس پر گاہک کا بیلنس / ادھار دکھائیں
+Show expiry on POS|پی او ایس پر میعاد دکھائیں
+Show items on khata print|کھاتہ پرنٹ پر آئٹمز دکھائیں
+Show list|فہرست دکھائیں
+Show out-of-stock products on POS|پی او ایس پر ختم اسٹاک پروڈکٹس دکھائیں
+Show out-of-stock products, but do not sell them|ختم اسٹاک پروڈکٹس دکھائیں مگر نہ بیچیں
+Show sale notes on POS checkout|چیک آؤٹ پر سیل نوٹس دکھائیں
+Show sales channel on POS|پی او ایس پر سیلز چینل دکھائیں
+Show shipping / carriage on POS checkout|چیک آؤٹ پر شپنگ / کرایہ دکھائیں
+Show supplier price field|سپلائر قیمت کا خانہ دکھائیں
+Show webcam barcode scan on desktop/laptop POS|ڈیسک ٹاپ/لیپ ٹاپ پر ویب کیم بارکوڈ اسکین دکھائیں
+Show “Sold by” picker on the POS|پی او ایس پر "فروخت کنندہ" چناؤ دکھائیں
+Sign|دستخط
+Sizes & colours (clothes, shoes, bags…)|سائز اور رنگ (کپڑے، جوتے، بیگ…)
+Slow & dead stock|سست اور مردہ اسٹاک
+Sort by|ترتیب
+Source|ذریعہ
+Spanish|ہسپانوی
+Sports|کھیل
+Sq ft calculator (Quick item)|مربع فٹ کیلکولیٹر (فوری آئٹم)
+Staff performance|اسٹاف کارکردگی
+Staff targets and leaderboard|اسٹاف اہداف اور لیڈر بورڈ
+Status|حیثیت
+Still stuck? Send a photo of the PrintBridge window to Studio 404 support.|اب بھی مسئلہ؟ پرنٹ برج ونڈو کی تصویر اسٹوڈیو 404 سپورٹ کو بھیجیں۔
+Stock Valuation|اسٹاک کی مالیت
+Stock adjustments|اسٹاک ایڈجسٹمنٹس
+Stock after|بعد میں اسٹاک
+Stock audit report|اسٹاک آڈٹ رپورٹ
+Stock audit: names are a must|اسٹاک آڈٹ: نام لازمی ہیں
+Stock count this month|اس ماہ اسٹاک گنتی
+Stock value|اسٹاک کی مالیت
+Stock value (cost)|اسٹاک مالیت (لاگت)
+Stock value (sale)|اسٹاک مالیت (فروخت)
+Stock written off|رائٹ آف اسٹاک
+Storage space|اسٹوریج
+Subtotal|ذیلی کل
+Suggested qty|تجویز کردہ مقدار
+Supermarket / Mart|سپر مارکیٹ / مارٹ
+Supplier|سپلائر
+Supplier bill photo|سپلائر بل کی تصویر
+Supplier bonus & discount % (purchases)|سپلائر بونس اور رعایت % (خریداری)
+Supplier discounts|سپلائر رعایتیں
+Supplier invoice no.|سپلائر انوائس نمبر
+Supplier payments|سپلائر ادائیگیاں
+Supplier reorder on WhatsApp|واٹس ایپ پر سپلائر کو دوبارہ آرڈر
+THIS MONTH|اس ماہ
+TODAY'S ACTIVITY|آج کی سرگرمی
+TODAY'S SALES|آج کی سیلز
+TOP OF THE BILL|بل کا اوپری حصہ
+TOTAL|کل
+Tailor / Boutique|درزی / بوتیک
+Tax|ٹیکس
+Tax summary|ٹیکس خلاصہ
+Test a print|ٹیسٹ پرنٹ کریں
+Thank you for your business!|آپ کی خریداری کا شکریہ!
+The big coloured tiles with a few figures on top, as before.|بڑی رنگین ٹائلیں اور اوپر چند اعداد، پہلے کی طرح۔
+The language you speak at the counter. Urdu also understands Punjabi spoken the Urdu way.|کاؤنٹر پر بولی جانے والی زبان۔ اردو، اردو انداز میں بولی گئی پنجابی بھی سمجھتی ہے۔
+The print popup still opens|پرنٹ پاپ اپ اب بھی کھلتا ہے
+Theme POS|پی او ایس تھیم
+Thermal paper size|تھرمل کاغذ سائز
+Thermal slip|تھرمل پرچی
+Thermal: retail layout|تھرمل: ریٹیل ڈیزائن
+This month|اس ماہ
+This week|اس ہفتے
+Thursday|جمعرات
+Till now|اب تک
+Timezone|ٹائم زون
+To|تک
+To Branch|برانچ تک
+To collect today|آج وصول کرنا ہے
+Today|آج
+Today's Vouchers|آج کے واؤچرز
+Total|کل
+Total Expenses (All time)|کل اخراجات (شروع سے اب تک)
+Total purchases|کل خریداری
+Total qty|کل مقدار
+Total sales|کل سیلز
+Totals per item in the date range|تاریخ کی حد میں ہر آئٹم کا کل
+Tour / Travel agent|ٹور / ٹریول ایجنٹ
+Toys & Gifts|کھلونے اور تحائف
+Transfer no.|ٹرانسفر نمبر
+Trial Balance|ٹرائل بیلنس
+Tuesday|منگل
+Turn on the computer. PrintBridge starts by itself.|کمپیوٹر آن کریں۔ پرنٹ برج خود چل جائے گا۔
+Turn on the printer|پرنٹر آن کریں
+Turn on voice selling|آواز سے فروخت آن کریں
+Type|قسم
+Type of shop|دکان کی قسم
+Types on the POS|پی او ایس پر اقسام
+UDHAR ACCOUNTS|ادھار اکاؤنٹس
+UDHAR TO COLLECT|وصول کرنا ادھار
+Udhaar (credit)|ادھار
+Udhaar (credit) bills|ادھار بل
+Udhaar by age: 30 / 60 / 90 days|عمر کے لحاظ سے ادھار: 30 / 60 / 90 دن
+Udhar|ادھار
+Udhar (Credit)|ادھار
+Udhar (credit)|ادھار
+Udhar due only|صرف باقی ادھار
+Udhar to collect|وصول کرنا ادھار
+Undo last clear / remove (desktop)|آخری صفائی / ہٹانا واپس کریں
+Unit|یونٹ
+Unzip|ان زِپ کریں
+Upcoming|آنے والے
+Update password|پاس ورڈ بدلیں
+Update product cost from this purchase|اس خریداری سے پروڈکٹ لاگت اپڈیٹ کریں
+Urdu / Punjabi|اردو / پنجابی
+Urdu typing & voice|اردو ٹائپنگ اور آواز
+User|صارف
+Valid until|کب تک درست
+Value|مالیت
+Value (cost)|مالیت (لاگت)
+Vegetables & Fruits|سبزیاں اور پھل
+Vehicle no.|گاڑی نمبر
+View|دیکھیں
+Voice language|آواز کی زبان
+Voice selling|آواز سے فروخت
+Voucher|واؤچر
+Voucher #|واؤچر نمبر
+Walk-in customer|عام گاہک
+Walk-in customer: Search|عام گاہک: تلاش
+Wastage this month|اس ماہ ضائع
+Weighted Average (auto on purchase)|وزنی اوسط (خریداری پر خودکار)
+What goes in the list|فہرست میں کیا جائے
+What the customer gets|گاہک کو کیا ملے
+What to print|کیا پرنٹ کریں
+WhatsApp|واٹس ایپ
+Where does it come from?|یہ کہاں سے آتی ہے؟
+Which bank?|کون سا بینک؟
+Who paid back udhaar|کس نے ادھار واپس کیا
+Wholesale|ہول سیل
+Wholesale Price|ہول سیل قیمت
+Wholesale invoice|ہول سیل انوائس
+Wholesale paper size|ہول سیل کاغذ سائز
+Why this payment (e.g. Shop rent December)|یہ ادائیگی کیوں (مثلاً دکان کا کرایہ دسمبر)
+Withdrawal|رقم نکالنا
+Write Off|رائٹ آف
+Yesterday|کل (گزشتہ)
+already deducted|پہلے سے کٹا ہوا
+before expiry|میعاد سے پہلے
+by|از
+e.g. Rs 100 short, given as change by mistake|مثلاً 100 روپے کم، غلطی سے بقایا دے دیا
+e.g. Saddar Branch|مثلاً صدر برانچ
+optional)|اختیاری)
+what you physically counted)|جو آپ نے خود گنا)
+Correction reason *|درستگی کی وجہ
+Make bills|بل بنائیں
+Cash Rs|نقد Rs
+Bank Rs|بینک Rs
+CP Rs|لاگت Rs
+Grocery|کریانہ
+Expense: electricity bill|خرچہ: بجلی کا بل
+Pakistan · UTC+5|پاکستان · UTC+5
+Customers & Suppliers|گاہک اور سپلائرز
+Muhammad ShahZaib|محمد شاہ زیب
+Main Bazaar|مین بازار
+Model Town|ماڈل ٹاؤن
+Saddar|صدر
+Studio 404 PrintBridge is not running on this computer yet. Follow the steps below.|اسٹوڈیو 404 پرنٹ برج ابھی اس کمپیوٹر پر نہیں چل رہا۔ نیچے دیے گئے مراحل پر عمل کریں۔
+Open Downloads. Right click Studio404-PrintBridge-Windows.zip → Extract All → Extract.|Downloads کھولیں۔ Studio404-PrintBridge-Windows.zip پر رائٹ کلک → Extract All → Extract۔
+Open the new folder and double click Studio404-PrintBridge-Setup.exe.|نیا فولڈر کھولیں اور Studio404-PrintBridge-Setup.exe پر ڈبل کلک کریں۔
+Open PrintBridge and choose your thermal printer from the list.|پرنٹ برج کھولیں اور فہرست سے اپنا تھرمل پرنٹر چنیں۔
+Open Start, type PrintBridge and open it again. Or restart the computer.|اسٹارٹ کھولیں، PrintBridge لکھیں اور دوبارہ کھولیں۔ یا کمپیوٹر ری اسٹارٹ کریں۔
+Open Studio 404 POS in Chrome and sell as usual.|کروم میں اسٹوڈیو 404 پی او ایس کھولیں اور معمول کے مطابق بیچیں۔
+Numbering: 1xxx Asset · 2xxx Liability · 3xxx Equity · 4xxx Income · 5xxx Expense|نمبرنگ: 1xxx اثاثہ · 2xxx واجبات · 3xxx سرمایہ · 4xxx آمدنی · 5xxx خرچہ
+Good afternoon, Muhammad 👋|سہ پہر بخیر، محمد 👋
+Held (0)|رکے ہوئے (0)
+Set a payment date on an udhar bill and it shows here. Send a WhatsApp reminder in one tap.|ادھار بل پر ادائیگی کی تاریخ لگائیں، وہ یہاں نظر آئے گی۔ ایک ٹیپ میں واٹس ایپ یاد دہانی بھیجیں۔
+Items at or below their low-stock alert, by supplier. Tick, set the quantity and send the list on WhatsApp. Nothing is saved and no stock moves.|کم اسٹاک الرٹ تک پہنچے آئٹمز، سپلائر کے لحاظ سے۔ ٹک کریں، مقدار لکھیں اور فہرست واٹس ایپ پر بھیجیں۔ کچھ محفوظ نہیں ہوتا اور اسٹاک نہیں ہلتا۔
+Every stock in and out with its voucher, price and the stock left after it. Stock on the shelf is different? Press ✏️ Correct stock, type what you counted, and the stock is fixed.|ہر اسٹاک آمد و رفت واؤچر، قیمت اور بعد کے اسٹاک کے ساتھ۔ شیلف پر اسٹاک مختلف ہے؟ ✏️ اسٹاک درست کریں دبائیں، گنتی لکھیں، اسٹاک ٹھیک ہو جائے گا۔
+Items counted 14 · 3 with difference|14 آئٹمز گنے گئے · 3 میں فرق
+Remove damaged, expired or lost stock. The value is booked as a loss so profit stays accurate.|خراب، میعاد ختم یا گم شدہ اسٹاک نکالیں۔ مالیت نقصان میں درج ہوتی ہے تاکہ منافع درست رہے۔
+cheque · not in the bank yet|چیک · ابھی بینک میں نہیں
+cheque · not out of the bank yet|چیک · ابھی بینک سے نہیں نکلا
+Add your banks here. When you pay or receive via bank, pick the bank. Each keeps its own ledger.|اپنے بینک یہاں شامل کریں۔ بینک سے لین دین پر بینک چنیں۔ ہر بینک کا اپنا کھاتہ ہے۔
+Salaries & Wages|تنخواہیں اور اجرت
+Rent|کرایہ
+Utilities|یوٹیلیٹیز
+Transport|ٹرانسپورٹ
+Miscellaneous|متفرق
+This posts a double entry automatically: the expense account is debited and cash or bank is credited.|یہ خود بخود ڈبل انٹری بناتا ہے: خرچ اکاؤنٹ ڈیبٹ اور نقد یا بینک کریڈٹ ہوتا ہے۔
+Books (cash in hand)|کھاتہ (ہاتھ میں نقد)
+same as expected.|متوقع کے برابر۔
+Less|کم
+Sales, their cost and returns follow the sale date. Expenses, other income and supplier bills follow their entry date.|سیلز، ان کی لاگت اور واپسی سیل کی تاریخ پر۔ اخراجات، دیگر آمدنی اور سپلائر بل اپنی اندراج کی تاریخ پر۔
+Each sale is credited to the employee who made it. Set a commission % on the employee (HR → Employees) to see it here.|ہر سیل اسی ملازم کے نام ہوتی ہے جس نے کی۔ یہاں دیکھنے کے لیے ملازم پر کمیشن % لگائیں (ایچ آر ← ملازمین)۔
+Editing settings for: Main Branch|سیٹنگز تبدیل ہو رہی ہیں: مین برانچ
+Which ways your shop takes money. Add your own, or hide what you do not use, the whole app follows this list.|آپ کی دکان کن طریقوں سے رقم لیتی ہے۔ اپنا طریقہ شامل کریں یا جو استعمال نہیں کرتے چھپائیں، پوری ایپ یہی فہرست مانتی ہے۔
+Optional. Blank = shop-wide logo from Settings. PNG/JPG/WEBP, up to 1 MB.|اختیاری۔ خالی = سیٹنگز والا لوگو۔ PNG/JPG/WEBP، زیادہ سے زیادہ 1 MB۔
+Print receipts straight to your thermal printer from this computer. For a Windows PC with Chrome.|اس کمپیوٹر سے رسیدیں سیدھی تھرمل پرنٹر پر پرنٹ کریں۔ کروم والے ونڈوز پی سی کے لیے۔
+Connect the USB cable to the computer and switch the printer ON. Windows should show it in Start → Settings → Printers & scanners. If it is not there, install the printer driver from its CD or website first.|USB کیبل کمپیوٹر سے جوڑیں اور پرنٹر آن کریں۔ ونڈوز میں Start ← Settings ← Printers & scanners میں نظر آنا چاہیے۔ نہ ہو تو پہلے پرنٹر ڈرائیور انسٹال کریں۔
+A message says Installed successfully and shows your printer name. Click OK. PrintBridge opens.|پیغام آئے گا Installed successfully اور پرنٹر کا نام۔ OK دبائیں۔ پرنٹ برج کھل جائے گا۔
+This window is the bridge. You can minimize it, but do not close it while you are selling.|یہی ونڈو پل ہے۔ اسے چھوٹا کر سکتے ہیں مگر فروخت کے دوران بند نہ کریں۔
+Open Studio 404 POS in Chrome on this computer. If Chrome asks to allow devices on your local network, click Allow. Make a sale and press Print. The slip comes out directly, without the print popup.|اسی کمپیوٹر پر کروم میں اسٹوڈیو 404 پی او ایس کھولیں۔ کروم مقامی نیٹ ورک کی اجازت مانگے تو Allow دبائیں۔ سیل کریں اور پرنٹ دبائیں۔ پرچی سیدھی نکلے گی، پاپ اپ کے بغیر۔
+Check the USB cable and that the printer shows in Windows Printers & scanners. Then close PrintBridge and open it again.|USB کیبل چیک کریں اور دیکھیں پرنٹر ونڈوز میں نظر آ رہا ہے۔ پھر پرنٹ برج بند کر کے دوبارہ کھولیں۔
+PrintBridge is not running or Chrome blocked it. Press Check again above. Allow local network devices if Chrome asks.|پرنٹ برج نہیں چل رہا یا کروم نے روک دیا۔ اوپر دوبارہ چیک کریں دبائیں۔ کروم پوچھے تو اجازت دیں۔
+Download the template, fill it in Excel, save as CSV and upload it here. You will see a preview before anything is saved.|ٹیمپلیٹ ڈاؤن لوڈ کریں، ایکسل میں بھریں، CSV میں محفوظ کریں اور یہاں اپ لوڈ کریں۔ محفوظ ہونے سے پہلے پیش نظارہ دکھے گا۔
+India · UTC+5:30|بھارت · UTC+5:30
+Bangladesh · UTC+6|بنگلہ دیش · UTC+6
+UAE · UTC+4|متحدہ عرب امارات · UTC+4
+Saudi Arabia · UTC+3|سعودی عرب · UTC+3
+Qatar · UTC+3|قطر · UTC+3
+Oman · UTC+4|عمان · UTC+4
+Malaysia · UTC+8|ملائیشیا · UTC+8
+United Kingdom · UTC+0|برطانیہ · UTC+0
+United States · UTC−5|امریکہ · UTC−5
+Canada · UTC−5|کینیڈا · UTC−5

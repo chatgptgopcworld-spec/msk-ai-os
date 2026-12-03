@@ -1,0 +1,114 @@
+# Pashto (پښتو) - core words; needs a native speaker's check
+Dashboard|ډشبورډ
+SELLING|پلور
+Sales|پلور
+Recent Sales|وروستي پلورونه
+Customers / Suppliers|پېرودونکي / عرضه کوونکي
+Customers & Suppliers|پېرودونکي او عرضه کوونکي
+Credit recovery|د پور راټولول
+Areas|سیمې
+STOCK & PURCHASES|ذخیره او پېرود
+Products|توکي
+Categories|ډولونه
+Brands|برانډونه
+Units|واحدونه
+Stock|ذخیره
+Purchases|پېرودونه
+MONEY|پیسې
+Accounts|حسابونه
+Bank Accounts|بانکي حسابونه
+Expenses|لګښتونه
+Day open / close|ورځ پرانیستل / تړل
+Investment|پانګونه
+Cheques|چکونه
+Reports|راپورونه
+Today's report|د نن راپور
+Profit & Loss|ګټه او زیان
+TEAM & SETTINGS|ټیم او ترتیبات
+Employees|کارکوونکي
+Attendance|حاضري
+Payroll|معاشونه
+Settings|ترتیبات
+Payment methods|د تادیې لارې
+Branches|څانګې
+Printer|پرنټر
+Printer setup|د پرنټر جوړول
+Home|کور
+Back|شاته
+Add|زیاتول
+Add Product|توکی زیات کړئ
+Add Expense|لګښت زیات کړئ
+New Sale|نوی پلور
+Search|لټون
+Save|خوندي کول
+Cancel|لغوه
+Edit|سمول
+Delete|ړنګول
+View|کتل
+Print|چاپ
+Actions|کړنې
+Name|نوم
+Type|ډول
+Phone|تلیفون
+Address|پته
+Balance|بیلانس
+Status|حالت
+Date|نېټه
+From|له
+To|تر
+Total|ټول
+Amount|اندازه
+Paid|ورکړل شوي
+Due|پاتې
+Payment|تادیه
+Payment method|د تادیې لاره
+Customer|پېرودونکی
+Customers|پېرودونکي
+Supplier|عرضه کوونکی
+Product|توکی
+Category|ډول
+Price|بیه
+Cost price|د لګښت بیه
+Sale price|د پلور بیه
+Qty|شمېر
+Quantity|شمېر
+Items|توکي
+Invoice No.|د بل شمېره
+Note|یادښت
+Profit|ګټه
+Today|نن
+Yesterday|پرون
+This month|دا میاشت
+All|ټول
+Cash|نغدې
+Card|کارت
+Bank|بانک
+Udhar|پور
+Udhar (credit)|پور
+Walk-in customer|عام پېرودونکی
+CUSTOMERS|پېرودونکي
+SUPPLIERS|عرضه کوونکي
+TODAY'S SALES|د نن پلور
+CASH IN HAND|په لاس کې نغدې
+LOW STOCK|لږه ذخیره
+Low stock|لږه ذخیره
+Discount|تخفیف
+Tax|مالیه
+TOTAL|ټول
+Change|پاتې پیسې
+Received|ترلاسه شوي
+Cart|ټوکرۍ
+Return|بېرته
+Checkout|حساب
+CHECKOUT|حساب
+Shop|دوکان
+Receipt|رسید
+Languages|ژبې
+Shop Name|د دوکان نوم
+Main Branch|اصلي څانګه
+Active|فعال
+Employee|کارکوونکی
+Present|حاضر
+Absent|غیر حاضر
+Thank you for your business!|ستاسو د پېرود مننه!
+English|انګلیسي
