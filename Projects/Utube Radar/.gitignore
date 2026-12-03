@@ -1,0 +1,7 @@
+# Capture output: large and rebuildable with tools/ur_*.py
+ui-ux/screens/
+ui-ux/sections/
+ui-ux/components/
+ui-ux/states/
+ui-ux/video/
+ui-ux/data/
