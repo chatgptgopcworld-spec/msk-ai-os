@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Register - AI Tutor Pakistan</title>
+    <link rel="manifest" href="pwa/manifest.json">
+    <meta name="theme-color" content="#3741AA">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="AI Tutor PK">
+    <link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32x32.png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        html, body { height:100%; }
+        body { font-family:'Plus Jakarta Sans',-apple-system,sans-serif; background:#3741AA; -webkit-tap-highlight-color:transparent; }
+
+        .reg-page { min-height:100vh; display:flex; flex-direction:column; }
+
+        /* Brand header */
+        .brand-section {
+            background:linear-gradient(160deg,#3741AA 0%,#2563EB 100%);
+            padding:2rem 1.5rem 3rem;
+            text-align:center;
+            position:relative;
+            overflow:hidden;
+            flex-shrink:0;
+        }
+        .brand-section::after { content:''; position:absolute; bottom:-2px; left:0; right:0; height:28px; background:white; border-radius:24px 24px 0 0; }
+        .deco1 { position:absolute; width:160px; height:160px; border-radius:50%; background:rgba(255,255,255,0.05); top:-60px; right:-40px; }
+        .deco2 { position:absolute; width:90px; height:90px; border-radius:50%; background:rgba(255,255,255,0.04); bottom:25px; left:-25px; }
+        .brand-logo { width:56px; height:56px; border-radius:14px; margin:0 auto 0.65rem; box-shadow:0 6px 20px rgba(0,0,0,0.3); }
+        .brand-name { color:white; font-size:1.15rem; font-weight:800; margin-bottom:0.15rem; }
+        .brand-tagline { color:rgba(255,255,255,0.7); font-size:0.72rem; font-weight:500; }
+
+        /* Form section */
+        .form-section {
+            background:white;
+            flex:1;
+            padding:1.25rem 1.35rem 2rem;
+            display:flex;
+            flex-direction:column;
+        }
+        .form-title { font-size:1.25rem; font-weight:800; color:#0F172A; margin-bottom:0.15rem; }
+        .form-subtitle { font-size:0.78rem; color:#94A3B8; margin-bottom:1.25rem; font-weight:500; }
+
+        /* Messages */
+        .msg { padding:0.75rem 0.85rem; border-radius:10px; margin-bottom:1rem; font-size:0.82rem; font-weight:600; display:flex; align-items:center; gap:0.45rem; }
+        .msg-success { background:#ECFDF5; color:#059669; border:1px solid #A7F3D0; }
+        .msg-error { background:#FEF2F2; color:#DC2626; border:1px solid #FECACA; }
+
+        /* Role selector */
+        .role-tabs {
+            display:grid;
+            grid-template-columns:1fr 1fr 1fr;
+            gap:0.4rem;
+            margin-bottom:1.15rem;
+        }
+        .role-tab {
+            padding:0.7rem 0.5rem;
+            border:2px solid #E2E8F0;
+            border-radius:12px;
+            background:white;
+            text-align:center;
+            cursor:pointer;
+            transition:all 0.2s;
+            font-family:inherit;
+        }
+        .role-tab:hover { border-color:#CBD5E1; }
+        .role-tab.active { border-color:#3741AA; background:#EFF6FF; }
+        .role-tab .role-icon { font-size:1.35rem; margin-bottom:0.2rem; display:block; }
+        .role-tab .role-name { font-size:0.72rem; font-weight:700; color:#475569; }
+        .role-tab.active .role-name { color:#3741AA; }
+
+        /* Banners */
+        .role-banner {
+            display:none;
+            padding:0.85rem 1rem;
+            border-radius:12px;
+            margin-bottom:1rem;
+            text-align:center;
+            animation:slideIn 0.3s ease;
+        }
+        .role-banner.show { display:block; }
+        .role-banner.teacher { background:linear-gradient(135deg,#3741AA,#2563EB); color:white; }
+        .role-banner.parent { background:linear-gradient(135deg,#6366F1,#8B5CF6); color:white; }
+        .role-banner .rb-icon { font-size:1.5rem; margin-bottom:0.35rem; }
+        .role-banner .rb-title { font-size:0.95rem; font-weight:800; margin-bottom:0.25rem; }
+        .role-banner .rb-amount { font-size:1.5rem; font-weight:800; margin:0.25rem 0; }
+        .role-banner .rb-text { font-size:0.72rem; opacity:0.9; line-height:1.5; }
+        .role-banner .rb-badge { display:inline-block; background:rgba(255,255,255,0.2); padding:0.35rem 0.85rem; border-radius:100px; font-size:0.72rem; font-weight:700; margin-top:0.45rem; }
+        @keyframes slideIn { from{opacity:0;transform:translateY(-12px)} to{opacity:1;transform:translateY(0)} }
+
+        /* Form fields */
+        .form-group { margin-bottom:0.9rem; }
+        .form-label { display:block; font-size:0.7rem; font-weight:700; color:#475569; margin-bottom:0.3rem; text-transform:uppercase; letter-spacing:0.04em; }
+        .form-hint { font-size:0.65rem; color:#94A3B8; margin-top:0.2rem; }
+        .input-wrap { position:relative; }
+        .input-icon { position:absolute; left:12px; top:50%; transform:translateY(-50%); font-size:1rem; color:#94A3B8; pointer-events:none; }
+        .form-input {
+            width:100%; padding:0.8rem 0.85rem 0.8rem 2.4rem;
+            border:2px solid #E2E8F0; border-radius:12px;
+            font-family:inherit; font-size:1rem; color:#0F172A;
+            outline:none; transition:border-color 0.2s,box-shadow 0.2s;
+            background:#F8FAFC; -webkit-appearance:none;
+        }
+        .form-input.no-icon { padding-left:0.85rem; }
+        .form-input:focus { border-color:#3741AA; box-shadow:0 0 0 4px rgba(55,65,170,0.1); background:white; }
+        .form-input::placeholder { color:#CBD5E1; }
+        select.form-input { cursor:pointer; }
+        .form-row { display:grid; grid-template-columns:1fr 1fr; gap:0.65rem; }
+
+        .submit-btn {
+            width:100%; padding:0.88rem;
+            background:linear-gradient(135deg,#3741AA 0%,#2563EB 100%);
+            color:white; border:none; border-radius:12px;
+            font-family:inherit; font-size:0.95rem; font-weight:700;
+            cursor:pointer; transition:transform 0.15s,box-shadow 0.15s;
+            box-shadow:0 4px 15px rgba(55,65,170,0.35);
+            margin-top:0.25rem; -webkit-appearance:none;
+        }
+        .submit-btn:hover { transform:translateY(-1px); box-shadow:0 6px 20px rgba(55,65,170,0.45); }
+        .submit-btn:active { transform:translateY(0); }
+
+        .login-link { text-align:center; margin-top:1rem; font-size:0.82rem; color:#64748B; }
+        .login-link a { color:#3741AA; font-weight:700; text-decoration:none; }
+
+        .success-card {
+            text-align:center;
+            padding:2rem 1rem;
+        }
+        .success-icon { font-size:3rem; margin-bottom:0.75rem; }
+        .success-title { font-size:1.15rem; font-weight:800; color:#059669; margin-bottom:0.5rem; }
+        .success-text { font-size:0.85rem; color:#475569; margin-bottom:1.5rem; line-height:1.6; }
+        .success-btn {
+            display:inline-block; padding:0.8rem 2rem;
+            background:linear-gradient(135deg,#3741AA,#2563EB);
+            color:white; border-radius:12px; text-decoration:none;
+            font-weight:700; font-size:0.92rem;
+            box-shadow:0 4px 15px rgba(55,65,170,0.35);
+        }
+
+        .cond-section { display:none; }
+        .cond-section.show { display:block; }
+
+        /* Desktop */
+        @media (min-width:769px) {
+            body { background:#F1F5F9; }
+            .reg-page { flex-direction:row; justify-content:center; align-items:flex-start; padding:2rem; min-height:100vh; }
+            .reg-wrapper { display:grid; grid-template-columns:1fr 1.15fr; max-width:880px; width:100%; border-radius:20px; overflow:hidden; box-shadow:0 25px 60px rgba(0,0,0,0.12); margin:auto; }
+            .brand-section { padding:3rem 2rem; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+            .brand-section::after { display:none; }
+            .brand-logo { width:76px; height:76px; border-radius:18px; margin-bottom:1rem; }
+            .brand-name { font-size:1.5rem; margin-bottom:0.35rem; }
+            .brand-tagline { font-size:0.82rem; max-width:240px; line-height:1.6; margin-bottom:1.5rem; }
+            .brand-features { display:flex; flex-direction:column; gap:0.5rem; }
+            .feat { display:flex; align-items:center; gap:0.5rem; font-size:0.78rem; color:rgba(255,255,255,0.85); }
+            .feat-dot { width:20px; height:20px; background:rgba(255,255,255,0.15); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:0.6rem; color:white; }
+            .form-section { padding:2rem 2.25rem; overflow-y:auto; }
+            .form-title { font-size:1.35rem; }
+        }
+        @media (max-width:768px) {
+            .reg-wrapper { display:flex; flex-direction:column; min-height:100vh; }
+            .brand-features { display:none; }
+            .brand-section { padding-top:max(1.5rem,env(safe-area-inset-top,0px)); }
+        }
+        @media (max-width:380px) {
+            .brand-section { padding:1.25rem 1rem 2.5rem; }
+            .brand-logo { width:48px; height:48px; border-radius:12px; }
+            .brand-name { font-size:1rem; }
+            .form-section { padding:1rem; }
+            .form-title { font-size:1.05rem; }
+            .form-input { padding:0.7rem 0.75rem 0.7rem 2.2rem; font-size:16px; }
+            .role-tabs { gap:0.3rem; }
+            .role-tab { padding:0.55rem 0.35rem; }
+            .role-tab .role-icon { font-size:1.1rem; }
+            .role-tab .role-name { font-size:0.65rem; }
+            .form-row { grid-template-columns:1fr; }
+        }
+
+        @keyframes fadeUp { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+        .fade-1 { animation:fadeUp 0.4s ease forwards; }
+        .fade-2 { animation:fadeUp 0.4s ease 0.08s forwards; opacity:0; }
+        .fade-3 { animation:fadeUp 0.4s ease 0.16s forwards; opacity:0; }
+    </style>
+</head>
+<body>
+<div class="reg-page">
+<div class="reg-wrapper">
+
+    <div class="brand-section">
+        <div class="deco1"></div><div class="deco2"></div>
+        <img src="pwa/icons/icon-192x192.png" alt="AI Tutor" class="brand-logo fade-1">
+        <div class="brand-name fade-1">AI TUTOR PAKISTAN</div>
+        <div class="brand-tagline fade-2">Create your account to start learning</div>
+        <div class="brand-features fade-3">
+            <div class="feat"><div class="feat-dot">&#10003;</div> Free for Students</div>
+            <div class="feat"><div class="feat-dot">&#10003;</div> AI-Powered Learning</div>
+            <div class="feat"><div class="feat-dot">&#10003;</div> All Pakistani Boards</div>
+            <div class="feat"><div class="feat-dot">&#10003;</div> Earn as Teacher</div>
+        </div>
+    </div>
+
+    <div class="form-section">
+
+        
+        <h1 class="form-title fade-1">Create Account</h1>
+        <p class="form-subtitle fade-2">Choose your role and fill in details</p>
+
+        
+        <form method="POST" class="fade-3">
+
+            <!-- Role selector tabs -->
+            <div class="form-group">
+                <label class="form-label">I am a</label>
+                <div class="role-tabs">
+                    <button type="button" class="role-tab" data-role="student" onclick="selectRole('student',this)">
+                        <span class="role-icon">&#127891;</span>
+                        <span class="role-name">Student</span>
+                    </button>
+                    <button type="button" class="role-tab" data-role="parent" onclick="selectRole('parent',this)">
+                        <span class="role-icon">&#128106;</span>
+                        <span class="role-name">Parent</span>
+                    </button>
+                    <button type="button" class="role-tab" data-role="teacher" onclick="selectRole('teacher',this)">
+                        <span class="role-icon">&#128105;&#8205;&#127891;</span>
+                        <span class="role-name">Teacher</span>
+                    </button>
+                </div>
+                <input type="hidden" name="role" id="roleInput" required>
+            </div>
+
+            <!-- Common fields -->
+            <div class="form-group">
+                <label class="form-label">Full Name</label>
+                <div class="input-wrap">
+                    <span class="input-icon">&#128100;</span>
+                    <input type="text" name="full_name" class="form-input" placeholder="Your full name" required
+                           value="">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Email</label>
+                <div class="input-wrap">
+                    <span class="input-icon">&#128231;</span>
+                    <input type="email" name="email" class="form-input" placeholder="your@email.com" required
+                           value="" autocomplete="email" inputmode="email">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Password</label>
+                <div class="input-wrap">
+                    <span class="input-icon">&#128274;</span>
+                    <input type="password" name="password" class="form-input" placeholder="Minimum 8 characters" required minlength="8" autocomplete="new-password">
+                </div>
+            </div>
+
+            <!-- Student fields -->
+            <div class="cond-section" id="studentFields">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Board</label>
+                        <select name="board_id" class="form-input no-icon">
+                            <option value="">Select Board</option>
+                                                        <option value="1">FBISE Islamabad</option>
+                                                        <option value="2">Punjab Board</option>
+                                                        <option value="6">BISE Lahore</option>
+                                                        <option value="7">BISE Gujranwala</option>
+                                                        <option value="8">BISE Faisalabad</option>
+                                                        <option value="9">BISE Rawalpindi</option>
+                                                        <option value="10">BISE Multan</option>
+                                                        <option value="12">BISE Sargodha</option>
+                                                        <option value="13">BISE Bahawalpur</option>
+                                                        <option value="14">BISE Dera Ghazi Khan</option>
+                                                        <option value="15">BISE Sahiwal</option>
+                                                        <option value="17">Abbottabad Board</option>
+                                                        <option value="18">BISE Bannu</option>
+                                                        <option value="19">BISE DI Khan</option>
+                                                    </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Grade / Class</label>
+                        <select name="grade_id" class="form-input no-icon">
+                            <option value="">Select Grade</option>
+                                                        <option value="1">Class 9</option>
+                                                        <option value="2">Class 10 (Matric)</option>
+                                                        <option value="3">Class 11 (1st Year)</option>
+                                                        <option value="4">Class 12 (2nd Year)</option>
+                                                        <option value="90">Play Group</option>
+                                                        <option value="116">Nursery</option>
+                                                        <option value="117">KG</option>
+                                                        <option value="118">Prep</option>
+                                                        <option value="119">Class 1</option>
+                                                        <option value="120">Class 2</option>
+                                                        <option value="121">Class 3</option>
+                                                        <option value="122">Class 4</option>
+                                                        <option value="123">Class 5</option>
+                                                        <option value="124">Class 6</option>
+                                                        <option value="125">Class 7</option>
+                                                        <option value="126">Class 8</option>
+                                                        <option value="127">Starter</option>
+                                                        <option value="128">Play group</option>
+                                                        <option value="129">DPT First Semster</option>
+                                                        <option value="130">PlayGroup</option>
+                                                        <option value="132">Pre Montessori</option>
+                                                        <option value="133">Junior Montessori</option>
+                                                        <option value="134">Senior Montessori</option>
+                                                        <option value="135">Advance Montessori</option>
+                                                        <option value="136">Play</option>
+                                                        <option value="137">Pre Nine</option>
+                                                        <option value="139">Montesorri</option>
+                                                        <option value="143">Montessori</option>
+                                                        <option value="146">Advance Montessori</option>
+                                                        <option value="147">1st year</option>
+                                                        <option value="148">KG 1</option>
+                                                        <option value="149">KG 2.</option>
+                                                        <option value="150">KG I</option>
+                                                        <option value="151">KG II</option>
+                                                        <option value="152">Special Hifz</option>
+                                                        <option value="153">Nazra Quran</option>
+                                                        <option value="154">Qaida</option>
+                                                        <option value="155">check123</option>
+                                                        <option value="156">Class 7th</option>
+                                                    </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parent fields -->
+            <div class="cond-section" id="parentFields">
+                <div class="form-group">
+                    <label class="form-label">Child's Email (on AI Tutor)</label>
+                    <div class="input-wrap">
+                        <span class="input-icon">&#128231;</span>
+                        <input type="email" name="child_email" class="form-input" placeholder="child@email.com" inputmode="email">
+                    </div>
+                    <div class="form-hint">Your child must already have an account. You can also link later.</div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Relation</label>
+                    <select name="relation_type" class="form-input no-icon">
+                        <option value="father">Father</option>
+                        <option value="mother">Mother</option>
+                        <option value="guardian">Guardian</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">Create Account</button>
+        </form>
+
+        <div class="login-link">Already have an account? <a href="login.html">Sign in</a></div>
+
+            </div>
+
+</div>
+</div>
+
+<script>
+function selectRole(role, el) {
+    document.querySelectorAll('.role-tab').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('roleInput').value = role;
+
+    // Toggle conditional sections
+    document.getElementById('studentFields').classList.toggle('show', role === 'student');
+    document.getElementById('parentFields').classList.toggle('show', role === 'parent');
+
+    // Update button
+    const btn = document.getElementById('submitBtn');
+    if (role === 'teacher') btn.textContent = 'Register as Teacher 🚀';
+    else if (role === 'parent') btn.textContent = 'Register as Parent 👪';
+    else btn.textContent = 'Create Student Account 🎓';
+}
+</script>
+<script src="pwa/pwa-install.js"></script>
+
+<script src="assets/db.js"></script><script src="assets/portal.js"></script><script src="assets/bridge.js" data-page="signup"></script>
+</body>
+</html>

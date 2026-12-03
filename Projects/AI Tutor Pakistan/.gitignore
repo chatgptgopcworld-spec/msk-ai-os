@@ -1,0 +1,8 @@
+portal-site/
+source-mirror/portals/
+source-mirror/portals-anon/
+deliverables/*PRIVATE*
+tools/anon-map.json
+source-mirror/*-extra-urls.json
+source-mirror/portal-assets.txt
+ui-ux/

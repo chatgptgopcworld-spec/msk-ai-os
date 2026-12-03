@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="facebook-domain-verification" content="vtr0d8e6tq1upguq5vwt8e0nxr8pbn" />
+    <!-- PWA -->
+    <link rel="manifest" href="pwa/manifest.json">
+    <meta name="theme-color" content="#0D9373">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="AI Tutor PK">
+    <link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="pwa/icons/favicon-16x16.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>School Management Software Pakistan | AI Tutor Pakistan</title>
+    <meta name="description" content="Complete school management software for Pakistani schools — attendance, fees, exams, AI paper generation, 24/7 AI tutoring &amp; an Android app. 135+ features. Free">
+    <meta name="keywords" content="school management software Pakistan, school management system Pakistan, school ERP Pakistan, school attendance software, fee management software, exam paper generator, AI paper generator, report card software, school app Pakistan, AI tutor Pakistan, FBISE paper generator, school software for Pakistani schools">
+
+        <link rel="icon" type="image/x-icon" href="images/logo.jpg">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="School Management Software Pakistan | AI Tutor Pakistan">
+    <meta property="og:description" content="Complete school management software for Pakistani schools — attendance, fees, exams, AI paper generation, 24/7 AI tutoring &amp; an Android app. 135+ features. Free">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="aitutorpk.com/">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="School Management Software Pakistan | AI Tutor Pakistan">
+    <meta name="twitter:description" content="Complete school management software for Pakistani schools — attendance, fees, exams, AI paper generation, 24/7 AI tutoring &amp; an Android app. 135+ features. Free">
+
+    
+    <!-- Google Analytics -->
+    
+        
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --emerald: #0D9373; --emerald-dark: #0A7B62; --emerald-light: #10B981;
+            --navy: #0B1222; --navy-light: #152238; --navy-mid: #1A2D4A;
+            --gold: #F59E0B; --gold-light: #FDE68A;
+            --cream: #FAFAF8; --white: #FFFFFF;
+            --text: #111827; --text-2: #4B5563; --text-3: #9AA4B2;
+            --line: #ECECE6;
+            --radius: 18px; --radius-sm: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: var(--text); background: var(--cream); overflow-x: hidden;
+            line-height: 1.65; font-size: 16px; letter-spacing: -0.006em;
+            -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+        }
+        .urdu { font-family: 'Noto Nastaliq Urdu', serif; direction: rtl; letter-spacing: 0; }
+        a { text-decoration: none; }
+        h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
+
+        /* icon chips */
+        .ichip { display: inline-flex; align-items: center; justify-content: center; }
+
+        /* ===== NAVBAR ===== */
+        .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255,255,255,0.9); backdrop-filter: blur(20px); border-bottom: 1px solid var(--line); padding: 0 2rem; transition: box-shadow .3s; }
+        .navbar.scrolled { box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+        .nav-inner { max-width: 1180px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 66px; }
+        .nav-logo { font-size: 1.1rem; font-weight: 700; color: var(--emerald); display: flex; align-items: center; gap: 9px; letter-spacing: -0.02em; }
+        .nav-logo i { font-size: 1.35rem; }
+        .nav-links { display: flex; gap: 1.35rem; align-items: center; }
+        .nav-links a { font-size: 0.86rem; font-weight: 500; color: var(--text-2); transition: color 0.2s; letter-spacing: -0.01em; }
+        .nav-links a:hover { color: var(--emerald); }
+        .nav-students { color: var(--gold) !important; font-weight: 600; }
+        .nav-cta { background: var(--emerald); color: white !important; padding: 0.55rem 1.3rem; border-radius: 10px; font-weight: 600; transition: all 0.2s; }
+        .nav-cta:hover { background: var(--emerald-dark); transform: translateY(-1px); }
+        .nav-login { border: 1px solid var(--line); color: var(--text-2) !important; padding: 0.5rem 1.1rem; border-radius: 10px; font-weight: 600; }
+        .nav-login:hover { border-color: var(--emerald); color: var(--emerald) !important; }
+        .mobile-menu { display: none; background: none; border: none; font-size: 1.4rem; color: var(--text); cursor: pointer; }
+        .nav-links.show { display: flex !important; flex-direction: column; align-items: flex-start; position: absolute; top: 66px; left: 0; right: 0; background: white; padding: 1.25rem 2rem; gap: 1rem; border-bottom: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+
+        /* ===== HERO ===== */
+        .hero { min-height: 100vh; display: flex; align-items: center; position: relative; background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 42%, var(--emerald-dark) 100%); padding: 7rem 2rem 4rem; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 820px; height: 820px; background: radial-gradient(circle, rgba(16,185,129,0.16) 0%, transparent 70%); border-radius: 50%; }
+        .hero::after { content: ''; position: absolute; bottom: -30%; left: -10%; width: 620px; height: 620px; background: radial-gradient(circle, rgba(245,158,11,0.09) 0%, transparent 70%); border-radius: 50%; }
+        .hero-inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 4rem; align-items: center; position: relative; z-index: 2; }
+        .hero-text { color: white; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.78rem; font-weight: 600; margin-bottom: 1.5rem; color: var(--gold-light); letter-spacing: -0.005em; }
+        .hero h1 { font-size: clamp(2.05rem, 4.4vw, 3rem); font-weight: 800; line-height: 1.12; margin-bottom: 0.9rem; }
+        .hero h1 .highlight { color: var(--emerald-light); }
+        .hero-urdu { font-size: 1.3rem; color: rgba(255,255,255,0.7); margin-bottom: 1.4rem; line-height: 2.1; font-weight: 400; }
+        .hero p { font-size: 1.06rem; color: rgba(255,255,255,0.72); line-height: 1.7; margin-bottom: 1.75rem; max-width: 540px; }
+        .hero-btns { display: flex; gap: 0.9rem; flex-wrap: wrap; margin-bottom: 1.4rem; }
+        .btn-hero { padding: 0.82rem 1.9rem; border-radius: 11px; font-family: inherit; font-size: 0.98rem; font-weight: 600; display: inline-flex; align-items: center; gap: 9px; transition: all 0.25s; border: none; cursor: pointer; letter-spacing: -0.01em; }
+        .btn-register { background: var(--gold); color: var(--navy); }
+        .btn-register:hover { background: #FBBF24; transform: translateY(-2px); box-shadow: 0 10px 26px rgba(245,158,11,0.28); }
+        .btn-demo { background: rgba(255,255,255,0.08); color: white; border: 1px solid rgba(255,255,255,0.22); }
+        .btn-demo:hover { background: rgba(255,255,255,0.14); }
+        .hero-apptease { display: inline-flex; align-items: center; gap: 9px; font-size: 0.85rem; color: rgba(255,255,255,0.62); margin-bottom: 1.6rem; }
+        .hero-apptease i { color: var(--emerald-light); font-size: 1rem; }
+        .hero-apptease a { color: var(--emerald-light); font-weight: 600; }
+        .hero-stats { display: flex; gap: 2.2rem; flex-wrap: wrap; }
+        .hero-stat-val { font-size: 1.75rem; font-weight: 800; color: var(--emerald-light); letter-spacing: -0.03em; }
+        .hero-stat-lbl { font-size: 0.72rem; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.07em; font-weight: 500; }
+
+        .hero-visual { position: relative; }
+        .hero-card { background: white; border-radius: 22px; padding: 1.75rem; box-shadow: 0 30px 70px rgba(0,0,0,0.32); transform: perspective(800px) rotateY(-5deg) rotateX(3deg); transition: transform 0.5s; }
+        .hero-card:hover { transform: perspective(800px) rotateY(0deg) rotateX(0deg); }
+        .hc-header { display: flex; align-items: center; gap: 9px; margin-bottom: 1.25rem; }
+        .hc-dot { width: 9px; height: 9px; border-radius: 50%; }
+        .hc-school { font-weight: 700; font-size: 0.92rem; flex: 1; }
+        .hc-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 1rem; }
+        .hc-stat { background: #F0FDF8; border-radius: var(--radius-sm); padding: 0.8rem; text-align: center; }
+        .hc-stat-val { font-size: 1.4rem; font-weight: 800; color: var(--emerald); letter-spacing: -0.03em; }
+        .hc-stat-lbl { font-size: 0.72rem; color: var(--text-3); }
+        .hc-bar { height: 8px; background: #E9ECEF; border-radius: 4px; overflow: hidden; margin-bottom: 6px; }
+        .hc-bar-fill { height: 100%; background: var(--emerald-light); border-radius: 4px; }
+        .hc-bar-label { font-size: 0.72rem; color: var(--text-3); display: flex; justify-content: space-between; }
+        .floating-badge { position: absolute; background: white; border-radius: 14px; padding: 0.6rem 0.9rem; box-shadow: 0 12px 36px rgba(0,0,0,0.16); font-size: 0.8rem; font-weight: 600; display: flex; align-items: center; gap: 7px; animation: float 4s ease-in-out infinite; }
+        .floating-badge i { color: var(--emerald); }
+        .fb-1 { top: -18px; right: -28px; }
+        .fb-2 { bottom: 60px; left: -40px; animation-delay: 1.5s; }
+        .fb-3 { bottom: -10px; right: 20px; animation-delay: 3s; }
+        @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+        /* ===== SECTION BASE ===== */
+        .section { padding: 5rem 2rem; }
+        .section-inner { max-width: 1080px; margin: 0 auto; }
+        .section-header { text-align: center; margin-bottom: 3.25rem; }
+        .section-label { display: inline-block; background: rgba(13,147,115,0.1); color: var(--emerald); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.35rem 0.9rem; border-radius: 50px; margin-bottom: 0.9rem; }
+        .section-header h2 { font-size: clamp(1.6rem, 3.3vw, 2.25rem); font-weight: 800; line-height: 1.18; margin-bottom: 0.6rem; }
+        .section-header p { font-size: 1.02rem; color: var(--text-2); max-width: 640px; margin: 0 auto; }
+
+        /* ===== TRUST BAR ===== */
+        .trust-bar { background: white; padding: 2rem; border-bottom: 1px solid var(--line); }
+        .trust-inner { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; text-align: center; }
+        .trust-item .ti-val { font-size: 1.75rem; font-weight: 800; color: var(--emerald); letter-spacing: -0.03em; }
+        .trust-item .ti-lbl { font-size: 0.8rem; color: var(--text-2); font-weight: 500; }
+
+        /* ===== ANDROID APP ===== */
+        .apps-section { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: white; }
+        .apps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; margin-bottom: 2rem; }
+        .app-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.09); border-radius: var(--radius); padding: 1.7rem 1.4rem; text-align: center; transition: all 0.3s; }
+        .app-card:hover { background: rgba(255,255,255,0.09); transform: translateY(-4px); }
+        .app-icon { width: 58px; height: 58px; border-radius: 15px; display: inline-flex; align-items: center; justify-content: center; background: rgba(16,185,129,0.14); color: var(--emerald-light); font-size: 1.5rem; margin-bottom: 0.9rem; }
+        .app-card h4 { font-size: 1rem; font-weight: 700; margin-bottom: 0.45rem; }
+        .app-card p { font-size: 0.8rem; color: rgba(255,255,255,0.58); line-height: 1.6; }
+        .apps-download { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+        .play-btn { display: inline-flex; align-items: center; gap: 11px; background: #fff; color: var(--navy); padding: 0.7rem 1.5rem; border-radius: 12px; font-weight: 700; font-size: 0.9rem; transition: transform .2s; }
+        .play-btn:hover { transform: translateY(-2px); }
+        .play-btn i { font-size: 1.5rem; color: var(--emerald-dark); }
+        .play-btn small { display: block; font-size: 0.62rem; font-weight: 500; color: var(--text-3); text-transform: uppercase; letter-spacing: .05em; }
+        .play-btn.wa i { color: #25D366; }
+        .apps-highlight { text-align: center; background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.22); border-radius: var(--radius-sm); padding: 1rem 1.5rem; font-size: 0.88rem; color: var(--emerald-light); font-weight: 500; max-width: 760px; margin: 0 auto; }
+
+        /* ===== COMPARISON ===== */
+        .comparison-section { background: white; }
+        .comparison-table { width: 100%; border-collapse: separate; border-spacing: 0; border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 20px rgba(0,0,0,0.05); }
+        .comparison-table thead th { padding: 1.05rem 1.2rem; font-size: 0.9rem; font-weight: 700; text-align: left; }
+        .comparison-table thead th:first-child { background: #F3F4F6; color: var(--text-2); width: 20%; }
+        .comparison-table thead th:nth-child(2) { background: #FEE2E2; color: #991B1B; width: 40%; }
+        .comparison-table thead th:nth-child(3) { background: #D1FAE5; color: #065F46; width: 40%; }
+        .comparison-table tbody td { padding: 0.85rem 1.2rem; font-size: 0.88rem; border-bottom: 1px solid #F3F4F6; vertical-align: top; }
+        .comparison-table tbody td:first-child { font-weight: 600; color: var(--text); background: #FAFAF9; }
+        .comparison-table tbody td:nth-child(2) { color: #9F1239; background: #FEF2F2; }
+        .comparison-table tbody td:nth-child(3) { color: #065F46; background: #F0FDF4; font-weight: 500; }
+        .comparison-table tbody tr:last-child td { border-bottom: none; }
+
+        /* ===== DASHBOARDS ===== */
+        .dashboards-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.35rem; }
+        .dash-card { background: white; border-radius: var(--radius); padding: 1.9rem; border: 1px solid var(--line); transition: all 0.3s; }
+        .dash-card:hover { box-shadow: 0 15px 40px rgba(0,0,0,0.07); transform: translateY(-3px); }
+        .dash-icon { width: 52px; height: 52px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; background: rgba(13,147,115,0.1); color: var(--emerald); font-size: 1.4rem; margin-bottom: 1rem; }
+        .dash-card h4 { font-size: 1.08rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .dash-card p { font-size: 0.85rem; color: var(--text-2); line-height: 1.7; margin-bottom: 1rem; }
+        .dash-features { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+        .dash-tag { background: #F0FDF8; color: #065F46; font-size: 0.72rem; font-weight: 600; padding: 0.25rem 0.65rem; border-radius: 50px; }
+
+        /* ===== FEATURES ===== */
+        .features-group { margin-bottom: 2.75rem; }
+        .features-group-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1.25rem; }
+        .fg-icon { width: 46px; height: 46px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
+        .fg-title { font-size: 1.15rem; font-weight: 700; }
+        .fg-count { font-size: 0.74rem; color: var(--text-3); font-weight: 500; }
+        .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+        .feature-card { background: white; border-radius: var(--radius-sm); padding: 1.35rem; border: 1px solid var(--line); transition: all 0.3s; position: relative; overflow: hidden; }
+        .feature-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.06); border-color: var(--emerald); }
+        .fc-icon { width: 44px; height: 44px; border-radius: 11px; display: inline-flex; align-items: center; justify-content: center; background: rgba(13,147,115,0.1); color: var(--emerald); font-size: 1.1rem; margin-bottom: 0.85rem; }
+        .fc-title { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.3rem; }
+        .fc-desc { font-size: 0.82rem; color: var(--text-2); line-height: 1.6; }
+        .fc-new { position: absolute; top: 12px; right: 12px; background: var(--gold); color: var(--navy); font-size: 0.6rem; font-weight: 800; padding: 0.15rem 0.5rem; border-radius: 50px; letter-spacing: 0.04em; }
+
+        /* ===== STEPS ===== */
+        .steps-section { background: var(--navy); color: white; }
+        .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+        .step { text-align: center; position: relative; }
+        .step-num { width: 54px; height: 54px; border-radius: 50%; background: var(--emerald); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; font-weight: 800; margin: 0 auto 1rem; }
+        .step h4 { font-size: 1rem; font-weight: 700; margin-bottom: 0.35rem; }
+        .step p { font-size: 0.82rem; color: rgba(255,255,255,0.58); line-height: 1.55; }
+        .step::after { content: '\f061'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; top: 18px; right: -14px; font-size: 0.9rem; color: rgba(255,255,255,0.18); }
+        .step:last-child::after { display: none; }
+
+        /* ===== PRICING ===== */
+        .pricing-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.4rem; }
+        .pricing-card { background: white; border-radius: var(--radius); padding: 2rem; border: 1.5px solid var(--line); text-align: center; transition: all 0.3s; position: relative; }
+        .pricing-card:hover { transform: translateY(-4px); box-shadow: 0 15px 40px rgba(0,0,0,0.07); }
+        .pricing-card.featured { border-color: var(--emerald); }
+        .pricing-card.featured::before { content: 'POPULAR'; position: absolute; top: -11px; left: 50%; transform: translateX(-50%); background: var(--gold); color: var(--navy); font-size: 0.66rem; font-weight: 800; padding: 0.25rem 0.9rem; border-radius: 50px; letter-spacing: 0.08em; }
+        .pc-name { font-size: 1.12rem; font-weight: 800; margin-bottom: 0.4rem; }
+        .pc-price { font-size: 2.1rem; font-weight: 800; color: var(--emerald); margin-bottom: 0.25rem; letter-spacing: -0.03em; }
+        .pc-price span { font-size: 0.85rem; font-weight: 500; color: var(--text-3); }
+        .pc-desc { font-size: 0.82rem; color: var(--text-2); margin-bottom: 1.25rem; }
+        .pc-features { text-align: left; margin-bottom: 1.5rem; }
+        .pc-features li { list-style: none; padding: 0.35rem 0; font-size: 0.85rem; color: var(--text-2); display: flex; align-items: center; gap: 8px; }
+        .pc-features li i { color: var(--emerald); font-size: 0.8rem; }
+        .pc-btn { display: block; padding: 0.75rem; border-radius: 11px; font-weight: 600; font-size: 0.92rem; transition: all 0.2s; }
+        .pc-btn-primary { background: var(--emerald); color: white; }
+        .pc-btn-primary:hover { background: var(--emerald-dark); }
+        .pc-btn-outline { background: transparent; border: 1.5px solid var(--emerald); color: var(--emerald); }
+        .pc-btn-outline:hover { background: var(--emerald); color: white; }
+
+        /* ===== SUMMARY ===== */
+        .summary-section { background: linear-gradient(135deg, #F0FDF8, #ECFDF5); }
+        .summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+        .summary-card { background: white; border-radius: var(--radius-sm); padding: 1.25rem; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.04); }
+        .summary-card .sc-val { font-size: 1.7rem; font-weight: 800; color: var(--emerald); letter-spacing: -0.03em; }
+        .summary-card .sc-lbl { font-size: 0.78rem; color: var(--text-2); font-weight: 500; }
+
+        /* ===== BOARDS ===== */
+        .boards-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; text-align: center; }
+        .board-card { background: white; border-radius: var(--radius-sm); padding: 1.5rem 1rem; border: 1px solid var(--line); }
+        .board-card.active { border-color: var(--emerald); background: #F0FDF8; }
+        .board-card i { font-size: 1.5rem; color: var(--emerald); margin-bottom: 0.5rem; }
+        .board-card.soon i { color: var(--text-3); }
+        .board-card h5 { font-size: 0.86rem; font-weight: 700; margin-bottom: 0.25rem; }
+        .board-card .board-status { font-size: 0.72rem; font-weight: 600; }
+        .board-card .board-status.live { color: var(--emerald); }
+        .board-card .board-status.soon { color: var(--gold); }
+
+        /* ===== STUDENTS CROSS-LINK ===== */
+        .students-section { background: linear-gradient(135deg, #312E81 0%, #1E1B4B 100%); color: white; }
+        .students-inner { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3rem; align-items: center; }
+        .students-inner h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 800; margin-bottom: 0.75rem; }
+        .students-inner p { color: rgba(255,255,255,0.72); margin-bottom: 1.4rem; line-height: 1.7; font-size: 0.98rem; }
+        .students-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+        .students-badges span { background: rgba(255,255,255,0.09); padding: 0.4rem 0.9rem; border-radius: 50px; font-size: 0.8rem; font-weight: 500; }
+        .btn-students { background: var(--gold); color: var(--navy); padding: 0.8rem 1.9rem; border-radius: 11px; font-weight: 600; display: inline-flex; align-items: center; gap: 9px; transition: transform .2s; }
+        .btn-students:hover { transform: translateY(-2px); }
+        .students-art { width: 150px; height: 150px; border-radius: 50%; background: rgba(255,255,255,0.07); display: flex; align-items: center; justify-content: center; font-size: 3.6rem; color: var(--gold-light); margin: 0 auto; }
+
+        /* ===== BLOG ===== */
+        .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.4rem; }
+        .blog-card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border: 1px solid var(--line); transition: all 0.3s; }
+        .blog-card:hover { box-shadow: 0 12px 30px rgba(0,0,0,0.09); transform: translateY(-3px); }
+        .blog-card .bc-img { width: 100%; height: 180px; object-fit: cover; }
+        .blog-card .bc-ph { width: 100%; height: 180px; background: linear-gradient(135deg, #ecfdf5, #d1fae5); display: flex; align-items: center; justify-content: center; font-size: 2.2rem; color: var(--emerald); }
+        .blog-card .bc-body { padding: 1.25rem; }
+        .blog-card h3 { font-size: 1.02rem; font-weight: 700; margin: 0.5rem 0; color: var(--text); line-height: 1.45; }
+        .blog-card p { color: var(--text-2); font-size: 0.85rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+        /* ===== TESTIMONIAL ===== */
+        .testimonial-section { background: white; }
+        .testimonial { max-width: 720px; margin: 0 auto; text-align: center; }
+        .testimonial .quote-mark { font-size: 2.5rem; color: var(--emerald); margin-bottom: 0.75rem; }
+        .testimonial blockquote { font-size: 1.25rem; font-weight: 500; line-height: 1.7; color: var(--text); margin-bottom: 1.5rem; }
+        .testimonial .author { font-weight: 700; color: var(--emerald); }
+        .testimonial .role { font-size: 0.85rem; color: var(--text-3); }
+
+        /* ===== CONTACT ===== */
+        .contact-section { background: var(--cream); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+        .contact-info h3 { font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; }
+        .contact-item { display: flex; gap: 1.1rem; align-items: flex-start; margin-bottom: 1.4rem; }
+        .contact-item-icon { width: 46px; height: 46px; background: rgba(13,147,115,0.1); color: var(--emerald); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.15rem; flex-shrink: 0; }
+        .contact-item h4 { font-size: 1rem; font-weight: 700; margin-bottom: 0.2rem; }
+        .contact-item p, .contact-item a { color: var(--text-2); }
+        .contact-form { background: white; padding: 2.25rem; border-radius: var(--radius); box-shadow: 0 2px 20px rgba(0,0,0,0.05); }
+        .contact-form h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: 1.5rem; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .form-group { margin-bottom: 1.15rem; }
+        .form-label { display: block; font-weight: 600; margin-bottom: 0.45rem; font-size: 0.88rem; }
+        .form-input, .form-textarea { width: 100%; padding: 0.8rem; border: 1.5px solid var(--line); border-radius: 11px; font-size: 0.95rem; font-family: inherit; transition: all 0.2s; }
+        .form-input:focus, .form-textarea:focus { outline: none; border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(13,147,115,0.1); }
+        .form-textarea { resize: vertical; min-height: 110px; }
+        .form-btn { width: 100%; background: var(--emerald); color: white; border: none; padding: 0.85rem; border-radius: 11px; font-weight: 600; font-size: 0.95rem; cursor: pointer; font-family: inherit; transition: background .2s; display:flex; align-items:center; justify-content:center; gap:8px; }
+        .form-btn:hover { background: var(--emerald-dark); }
+
+        /* ===== CTA ===== */
+        .cta-section { background: linear-gradient(135deg, var(--navy), var(--emerald-dark)); color: white; text-align: center; padding: 5rem 2rem; }
+        .cta-section h2 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); font-weight: 800; margin-bottom: 0.75rem; }
+        .cta-section p { font-size: 1.05rem; opacity: 0.78; margin-bottom: 2rem; max-width: 550px; margin-left: auto; margin-right: auto; }
+        .cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+        /* ===== FOOTER ===== */
+        .footer { background: var(--navy); color: rgba(255,255,255,0.58); padding: 3.5rem 2rem 2rem; }
+        .footer-inner { max-width: 1080px; margin: 0 auto; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.2fr; gap: 2.5rem; margin-bottom: 2.5rem; }
+        .footer h3 { color: white; font-size: 1.05rem; font-weight: 700; margin-bottom: 1rem; }
+        .footer h3 i { color: var(--emerald-light); margin-right: 6px; }
+        .footer a { color: rgba(255,255,255,0.58); display: block; margin-bottom: 0.55rem; transition: color .2s; font-size: 0.89rem; }
+        .footer a:hover { color: var(--emerald-light); }
+        .footer-social { display: flex; gap: 0.9rem; margin-top: 1rem; }
+        .footer-social a { font-size: 1.2rem; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem; text-align: center; font-size: 0.85rem; }
+
+        /* ===== WHATSAPP FLOAT ===== */
+        .whatsapp-float { position: fixed; bottom: 24px; right: 24px; z-index: 999; width: 58px; height: 58px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.7rem; color: white; box-shadow: 0 6px 20px rgba(37,211,102,0.4); transition: transform 0.3s; }
+        .whatsapp-float:hover { transform: scale(1.1); }
+
+        /* ===== ANIMATION ===== */
+        .fade-up { opacity: 0; transform: translateY(26px); transition: all 0.6s ease-out; }
+        .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .apps-grid { grid-template-columns: 1fr 1fr; }
+            .summary-grid { grid-template-columns: 1fr 1fr; }
+            .boards-grid { grid-template-columns: repeat(3, 1fr); }
+            .trust-inner { grid-template-columns: repeat(2,1fr); gap: 1.5rem; }
+        }
+        @media (max-width: 900px) {
+            .hero-inner { grid-template-columns: 1fr; text-align: center; }
+            .hero p { margin: 0 auto 1.75rem; }
+            .hero-btns, .hero-stats { justify-content: center; }
+            .hero-visual { display: none; }
+            .features-grid { grid-template-columns: 1fr 1fr; }
+            .dashboards-grid { grid-template-columns: 1fr; }
+            .steps { grid-template-columns: 1fr 1fr; }
+            .step::after { display: none; }
+            .pricing-cards { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+            .comparison-table { font-size: 0.82rem; }
+            .comparison-table thead th, .comparison-table tbody td { padding: 0.65rem 0.7rem; }
+            .students-inner, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .students-art { display: none; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 600px) {
+            .features-grid, .apps-grid, .steps, .boards-grid { grid-template-columns: 1fr; }
+            .summary-grid { grid-template-columns: 1fr 1fr; }
+            .trust-inner { grid-template-columns: 1fr 1fr; }
+            .hero { padding: 6rem 1.25rem 3rem; }
+            .section { padding: 3.5rem 1.25rem; }
+            .comparison-table { display: block; overflow-x: auto; }
+            .form-row { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+            <img src="images/logo.jpg" alt="AI Tutor Pakistan " style="height:34px;">            AI Tutor Pakistan         </a>
+        <div class="nav-links" id="navLinks">
+            <a href="#features">Features</a>
+            <a href="#dashboards">Dashboards</a>
+            <a href="#app">Android App</a>
+            <a href="#pricing">Pricing</a>
+            <a href="for-students.html" class="nav-students">For Students</a>
+            <a href="blog.html">Blog</a>
+            <a href="#contact">Contact</a>
+            <a href="login.html" class="nav-login">Login</a>
+            <a href="register.html" class="nav-cta">Register School</a>
+        </div>
+        <button class="mobile-menu" onclick="document.getElementById('navLinks').classList.toggle('show')"><i class="fas fa-bars"></i></button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-inner">
+        <div class="hero-text">
+            <div class="hero-badge"><i class="fas fa-circle-check"></i> Complete School Management + AI Education Platform</div>
+            <h1>Run Your Entire School from <span class="highlight">One Smart Platform</span></h1>
+            <div class="hero-urdu urdu">اپنے اسکول کو ذہین ٹیکنالوجی سے چلائیں — مکمل اسکول مینجمنٹ اور AI تعلیم</div>
+            <p>Admissions, attendance, exams, fees, payroll, AI paper generation and 24/7 AI tutoring — plus one Android app with dedicated dashboards for admins, teachers, students and parents. Everything a Pakistani school needs in one place.</p>
+            <div class="hero-btns">
+                <a href="register.html" class="btn-hero btn-register">Start Free Trial <i class="fas fa-arrow-right"></i></a>
+                <a href="https://wa.me/923555713840?text=I%20want%20a%20demo%20of%20AI%20Tutor%20for%20my%20school" class="btn-hero btn-demo" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Demo</a>
+            </div>
+            <div class="hero-apptease"><i class="fab fa-google-play"></i> One Android app, four role-based dashboards — <a href="#app">see the app</a></div>
+            <div class="hero-stats">
+                <div class="hero-stat"><div class="hero-stat-val">135+</div><div class="hero-stat-lbl">Features</div></div>
+                <div class="hero-stat"><div class="hero-stat-val">4</div><div class="hero-stat-lbl">Role Dashboards</div></div>
+                <div class="hero-stat"><div class="hero-stat-val">50+</div><div class="hero-stat-lbl">Admin Modules</div></div>
+                <div class="hero-stat"><div class="hero-stat-val">24/7</div><div class="hero-stat-lbl">AI Tutoring</div></div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card">
+                <div class="hc-header">
+                    <div class="hc-dot" style="background:#10B981;"></div>
+                    <div class="hc-dot" style="background:#F59E0B;"></div>
+                    <div class="hc-dot" style="background:#EF4444;"></div>
+                    <div class="hc-school">School Dashboard</div>
+                </div>
+                <div class="hc-stats">
+                    <div class="hc-stat"><div class="hc-stat-val">245</div><div class="hc-stat-lbl">Students</div></div>
+                    <div class="hc-stat"><div class="hc-stat-val">18</div><div class="hc-stat-lbl">Teachers</div></div>
+                    <div class="hc-stat"><div class="hc-stat-val">95%</div><div class="hc-stat-lbl">Attendance</div></div>
+                    <div class="hc-stat"><div class="hc-stat-val">Rs.2.1L</div><div class="hc-stat-lbl">Fee Collected</div></div>
+                </div>
+                <div class="hc-bar"><div class="hc-bar-fill" style="width:87%;"></div></div>
+                <div class="hc-bar-label"><span>Fee Collection</span><span>87%</span></div>
+            </div>
+            <div class="floating-badge fb-1"><i class="fas fa-file-circle-check"></i> AI Paper Generated</div>
+            <div class="floating-badge fb-2"><i class="fas fa-bell"></i> Parent Alert Sent</div>
+            <div class="floating-badge fb-3"><i class="fas fa-qrcode"></i> QR Attendance 98%</div>
+        </div>
+    </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trust-bar">
+    <div class="trust-inner">
+        <div class="trust-item"><div class="ti-val">135+</div><div class="ti-lbl">Features in one platform</div></div>
+        <div class="trust-item"><div class="ti-val">1</div><div class="ti-lbl">Android app · 4 role dashboards</div></div>
+        <div class="trust-item"><div class="ti-val">&lt; 1 day</div><div class="ti-lbl">To go live</div></div>
+        <div class="trust-item"><div class="ti-val">24/7</div><div class="ti-lbl">AI tutoring for students</div></div>
+    </div>
+</section>
+
+<!-- ANDROID APP -->
+<section class="section apps-section" id="app">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-label" style="background:rgba(245,158,11,0.15);color:var(--gold);">Mobile First</div>
+            <h2 style="color:white;">One Android App, Four Role-Based Dashboards</h2>
+            <p style="color:rgba(255,255,255,0.58);">A single app on Google Play — each user signs in and gets their own purpose-built dashboard, with push notifications and offline-ready features</p>
+        </div>
+        <div class="apps-grid">
+            <div class="app-card fade-up"><div class="app-icon"><i class="fas fa-user-tie"></i></div><h4>Admin Dashboard</h4><p>Full school management on the go — students, teachers, fee collection, attendance and financial reports from your phone.</p></div>
+            <div class="app-card fade-up" style="animation-delay:0.1s;"><div class="app-icon"><i class="fas fa-chalkboard-user"></i></div><h4>Teacher Dashboard</h4><p>Daily schedule, QR + manual attendance, homework, AI paper/notes generation, marks entry and parent messaging.</p></div>
+            <div class="app-card fade-up" style="animation-delay:0.2s;"><div class="app-icon"><i class="fas fa-user-graduate"></i></div><h4>Student Dashboard</h4><p>24/7 AI tutoring, homework tracker, datesheet, timetable, results, practice tests and achievement badges.</p></div>
+            <div class="app-card fade-up" style="animation-delay:0.3s;"><div class="app-icon"><i class="fas fa-people-roof"></i></div><h4>Parent Dashboard</h4><p>Multi-child monitoring with real-time attendance alerts, results, fee status, teacher messaging and leave applications.</p></div>
+        </div>
+        <div class="apps-download">
+            <a href="https://play.google.com/store/apps/details?id=com.aitutorpk.app&amp;hl=en" target="_blank" rel="noopener" class="play-btn"><i class="fab fa-google-play"></i><span><small>Get it on</small>Google Play</span></a>
+            <a href="https://wa.me/923555713840?text=Please%20send%20me%20the%20AI%20Tutor%20Android%20app%20link" target="_blank" class="play-btn wa"><i class="fab fa-whatsapp"></i><span><small>Request via</small>WhatsApp</span></a>
+        </div>
+        <div class="apps-highlight"><i class="fas fa-mobile-screen-button"></i> &nbsp;Modern design with push notifications, pull-to-refresh, sidebar navigation and offline-capable features</div>
+    </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="section comparison-section fade-up">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-label">The Difference</div>
+            <h2>How AI Tutor Pakistan Transforms Your School</h2>
+            <p>Every area of school operations — modernized</p>
+        </div>
+        <table class="comparison-table">
+            <thead><tr><th>Area</th><th>Without AI Tutor</th><th>With AI Tutor Pakistan</th></tr></thead>
+            <tbody>
+                <tr><td>Attendance</td><td>Manual registers, lost records, no parent visibility</td><td>QR scanning at the gate, digital marking, instant parent alerts</td></tr>
+                <tr><td>Exam Papers</td><td>Teachers spend hours typing papers manually</td><td>AI generates complete papers in minutes with school branding</td></tr>
+                <tr><td>Results</td><td>Handwritten result cards, calculation errors</td><td>Auto-calculated, printable report cards with analytics</td></tr>
+                <tr><td>Fee Collection</td><td>Paper challans, manual tracking</td><td>Digital vouchers, automated tracking, defaulter alerts</td></tr>
+                <tr><td>Parent Updates</td><td>Parents unaware until PTM day</td><td>Real-time mobile app: attendance, results, homework, fees</td></tr>
+                <tr><td>Student Learning</td><td>Limited to classroom hours only</td><td>24/7 AI tutor that understands their exact board syllabus</td></tr>
+                <tr><td>Mobile Access</td><td>No mobile app, desktop only</td><td>One Android app with role-based dashboards for every user</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- DASHBOARDS -->
+<section class="section" id="dashboards">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-label">Dashboards</div>
+            <h2>Four Dedicated Dashboards</h2>
+            <p>Every role gets a purpose-built, mobile-responsive dashboard with real-time data and one-tap quick actions</p>
+        </div>
+        <div class="dashboards-grid">
+            <div class="dash-card fade-up"><div class="dash-icon"><i class="fas fa-user-tie"></i></div><h4>School Admin Dashboard</h4><p>Complete school oversight with 50+ management modules across academics, finance, attendance, HR, website and analytics.</p><div class="dash-features"><span class="dash-tag">Live Stats</span><span class="dash-tag">Quick Actions</span><span class="dash-tag">Fee Alerts</span><span class="dash-tag">Financial Snapshot</span><span class="dash-tag">Staff Status</span></div></div>
+            <div class="dash-card fade-up" style="animation-delay:0.1s;"><div class="dash-icon"><i class="fas fa-chalkboard-user"></i></div><h4>Teacher Dashboard</h4><p>Daily schedule, class management, homework, QR attendance, AI paper/notes generation, marks entry and parent communication.</p><div class="dash-features"><span class="dash-tag">Today's Schedule</span><span class="dash-tag">QR Scanning</span><span class="dash-tag">AI Papers</span><span class="dash-tag">Marks Entry</span><span class="dash-tag">Messaging</span></div></div>
+            <div class="dash-card fade-up" style="animation-delay:0.2s;"><div class="dash-icon"><i class="fas fa-user-graduate"></i></div><h4>Student Dashboard</h4><p>Personalized learning with 24/7 AI tutoring, homework tracker, exam schedule, timetable, results and achievement badges.</p><div class="dash-features"><span class="dash-tag">AI Tutor Chat</span><span class="dash-tag">Practice Tests</span><span class="dash-tag">Progress</span><span class="dash-tag">Badges</span><span class="dash-tag">Results</span></div></div>
+            <div class="dash-card fade-up" style="animation-delay:0.3s;"><div class="dash-icon"><i class="fas fa-people-roof"></i></div><h4>Parent Dashboard</h4><p>Real-time visibility into every child's school life — multi-child switcher, attendance, results, fees, teacher messaging and alerts.</p><div class="dash-features"><span class="dash-tag">Multi-Child View</span><span class="dash-tag">Attendance</span><span class="dash-tag">Results</span><span class="dash-tag">Fee History</span><span class="dash-tag">Alerts</span></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features" style="background:white;">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-label">Features</div>
+            <h2>135+ Features — Everything Your School Needs</h2>
+            <p>From AI tutoring to payroll — one platform for complete school digitization</p>
+        </div>
+
+        <div class="features-group fade-up">
+            <div class="features-group-header"><div class="fg-icon" style="background:#EFF6FF;color:#2563EB;"><i class="fas fa-user-graduate"></i></div><div><div class="fg-title">Student & Enrollment Management</div><div class="fg-count">25+ features</div></div></div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-user-plus"></i></div><div class="fc-title">Student Registration</div><div class="fc-desc">Complete profiles with name, father name, class, section, roll number, contact, CNIC, photo and board affiliation.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-file-import"></i></div><div class="fc-title">Bulk CSV Import</div><div class="fc-desc">Import hundreds of students at once from CSV/Excel with auto-validation and error reporting.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-id-card"></i></div><div class="fc-title">Student ID Cards</div><div class="fc-desc">Auto-generated ID cards with photo, QR code, school branding and validity dates. Print-ready.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-arrow-up-right-dots"></i></div><div class="fc-title">Promotions & Transfers</div><div class="fc-desc">End-of-year batch promotions with section reassignment, roll number updates and status management.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-file-signature"></i></div><div class="fc-title">Admission Forms</div><div class="fc-desc">Auto-generated printable admission forms with school monogram, plus an online admissions portal.</div><span class="fc-new">NEW</span></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-user-shield"></i></div><div class="fc-title">Role-Based Access</div><div class="fc-desc">Custom admin roles (Vice Principal, Accountant, Clerk) with granular permissions for every module.</div></div>
+            </div>
+        </div>
+
+        <div class="features-group fade-up">
+            <div class="features-group-header"><div class="fg-icon" style="background:#F0FDF4;color:#059669;"><i class="fas fa-qrcode"></i></div><div><div class="fg-title">Attendance System — QR & Manual</div><div class="fg-count">15+ features</div></div></div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-door-open"></i></div><div class="fc-title">Gate QR Scanning</div><div class="fc-desc">Scan all students at the gate. Auto-detects class, live progress counter, one-tap finalize marks remaining absent.</div><span class="fc-new">NEW</span></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-camera"></i></div><div class="fc-title">Class QR Attendance</div><div class="fc-desc">Teachers scan student ID QR codes for instant attendance via phone camera. Auto-saves.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-list-check"></i></div><div class="fc-title">Manual Attendance</div><div class="fc-desc">Class-wise daily marking (Present, Absent, Leave) with quick bulk P/A/L actions.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-clock"></i></div><div class="fc-title">Staff QR Check-in</div><div class="fc-desc">Staff clock in/out via QR with GPS verification and timestamp. Monthly summaries and leave tracking.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-chart-column"></i></div><div class="fc-title">Reports & Alerts</div><div class="fc-desc">Daily, weekly and monthly reports. Auto-flag students below threshold. Parent notifications for absences.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-calendar-check"></i></div><div class="fc-title">Leave Management</div><div class="fc-desc">Parents apply through the portal; teachers/admin approve. Staff casual, sick and earned leave quotas.</div></div>
+            </div>
+        </div>
+
+        <div class="features-group fade-up">
+            <div class="features-group-header"><div class="fg-icon" style="background:#F5F3FF;color:#7C3AED;"><i class="fas fa-award"></i></div><div><div class="fg-title">Examinations, Results & Certificates</div><div class="fg-count">12+ features</div></div></div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-file-pen"></i></div><div class="fc-title">Exam Creation</div><div class="fc-desc">Create exams (First Term, Mid Term, Final, Unit Tests) with multi-class support and subject configuration.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-calendar-days"></i></div><div class="fc-title">Datesheet Builder</div><div class="fc-desc">Build datesheets with date, time, room allocation, roll ranges, duty teachers and conflict detection.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-table-list"></i></div><div class="fc-title">Marks Entry & Report Cards</div><div class="fc-desc">Subject-by-subject marks entry, admin lock/unlock, auto-calculated report cards and merit lists.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-certificate"></i></div><div class="fc-title">Certificate Generator</div><div class="fc-desc">School leaving, character, bonafide and attendance certificates with letterhead — one click.</div></div>
+            </div>
+        </div>
+
+        <div class="features-group fade-up">
+            <div class="features-group-header"><div class="fg-icon" style="background:#FEF3C7;color:#D97706;"><i class="fas fa-money-bill-trend-up"></i></div><div><div class="fg-title">Fee Management & Accounts</div><div class="fg-count">25+ features</div></div></div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-receipt"></i></div><div class="fc-title">Fee Vouchers</div><div class="fc-desc">Auto-generate branded vouchers with itemized breakdown. Monthly, quarterly or annual schedules.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-money-bill-wave"></i></div><div class="fc-title">Payment Collection</div><div class="fc-desc">Record cash, bank, JazzCash or EasyPaisa payments. Partial payments with running balance and challan receipts.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-triangle-exclamation"></i></div><div class="fc-title">Defaulter Management</div><div class="fc-desc">Auto-identify defaulters by outstanding balance. One-click defaulter notices for all pending students.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-tags"></i></div><div class="fc-title">Discounts & Scholarships</div><div class="fc-desc">Sibling, merit, need-based, staff-child or custom discounts, auto-applied when generating vouchers.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-wallet"></i></div><div class="fc-title">Salary & Payroll</div><div class="fc-desc">Salary structure builder, monthly payroll, payslip printing, loan management and recovery tracking.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-book"></i></div><div class="fc-title">Full Accounts Module</div><div class="fc-desc">Chart of accounts, bank management, expense tracking, budgets, income statements, balance sheets and audit trail.</div></div>
+            </div>
+        </div>
+
+        <div class="features-group fade-up">
+            <div class="features-group-header"><div class="fg-icon" style="background:#FCE7F3;color:#DB2777;"><i class="fas fa-robot"></i></div><div><div class="fg-title">AI-Powered Teaching & Learning</div><div class="fg-count">20+ features</div></div></div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-comment-dots"></i></div><div class="fc-title">24/7 AI Tutor</div><div class="fc-desc">Students chat with an AI trained on their board's syllabus using RAG with board-approved textbooks.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-file-lines"></i></div><div class="fc-title">AI Paper Generator</div><div class="fc-desc">Generate complete papers with MCQs, SRQs and ERQs. Pick chapters, marks and difficulty — print-ready.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-note-sticky"></i></div><div class="fc-title">AI Notes Generator</div><div class="fc-desc">Generate chapter notes topic-by-topic in three styles: detailed, exam prep and quick revision.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-pen-to-square"></i></div><div class="fc-title">AI Practice Tests</div><div class="fc-desc">Students generate tests on any chapter with auto-grading, feedback, score trends and weak-area detection.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-book-open"></i></div><div class="fc-title">Homework & Daily Diary</div><div class="fc-desc">Assign homework with due dates, track submissions, give star ratings and post a class diary for parents.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-trophy"></i></div><div class="fc-title">Badges & Gamification</div><div class="fc-desc">Achievement badges for study streaks, test completions and high scores to keep students motivated.</div></div>
+            </div>
+        </div>
+
+        <div class="features-group fade-up">
+            <div class="features-group-header"><div class="fg-icon" style="background:#E0E7FF;color:#4F46E5;"><i class="fas fa-tower-broadcast"></i></div><div><div class="fg-title">Communication, Website & More</div><div class="fg-count">15+ features</div></div></div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-comments"></i></div><div class="fc-title">Parent-Teacher Messaging</div><div class="fc-desc">Chat-style messaging with admin oversight and thread-based conversations.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-globe"></i></div><div class="fc-title">School Website Builder</div><div class="fc-desc">Auto-generated professional website with about, academics, gallery, admissions and contact.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-calendar-week"></i></div><div class="fc-title">Timetable & Adjustments</div><div class="fc-desc">Drag-and-drop timetable builder with conflict detection and auto-notified teacher substitutions.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-bell"></i></div><div class="fc-title">Push Notifications</div><div class="fc-desc">Real-time alerts for attendance, homework, fees, messages and notices across all roles.</div><span class="fc-new">NEW</span></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-clipboard-list"></i></div><div class="fc-title">Online Admissions</div><div class="fc-desc">Accept applications online with form customization and application tracking from your website.</div></div>
+                <div class="feature-card"><div class="fc-icon"><i class="fas fa-chart-line"></i></div><div class="fc-title">Analytics & Reports</div><div class="fc-desc">Attendance trends, exam performance, fee patterns and trend charts for data-driven decisions.</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SUMMARY -->
+<section class="section summary-section fade-up">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-label">By The Numbers</div><h2>What Your School Gets</h2></div>
+        <div class="summary-grid">
+            <div class="summary-card"><div class="sc-val">25+</div><div class="sc-lbl">Admin & Enrollment</div></div>
+            <div class="summary-card"><div class="sc-val">15+</div><div class="sc-lbl">Attendance (QR & Manual)</div></div>
+            <div class="summary-card"><div class="sc-val">12+</div><div class="sc-lbl">Exams & Certificates</div></div>
+            <div class="summary-card"><div class="sc-val">25+</div><div class="sc-lbl">Fee, Accounts & Payroll</div></div>
+            <div class="summary-card"><div class="sc-val">20+</div><div class="sc-lbl">AI Teaching & Learning</div></div>
+            <div class="summary-card"><div class="sc-val">15+</div><div class="sc-lbl">Communication & Website</div></div>
+            <div class="summary-card"><div class="sc-val">4</div><div class="sc-lbl">Role Dashboards</div></div>
+            <div class="summary-card"><div class="sc-val">1</div><div class="sc-lbl">Android App</div></div>
+        </div>
+        <div style="text-align:center;margin-top:1.5rem;">
+            <div style="display:inline-block;background:white;border:1.5px solid var(--emerald);border-radius:var(--radius-sm);padding:0.9rem 2.25rem;font-size:1.35rem;font-weight:800;color:var(--emerald);letter-spacing:-0.02em;">Total: 135+ Features</div>
+        </div>
+    </div>
+</section>
+
+<!-- BOARDS -->
+<section class="section" id="boards" style="background:white;">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-label">Curriculum</div><h2>Built for Pakistani Education Boards</h2><p>AI Tutor understands the Pakistani education system — boards, local curricula, and how Pakistani schools actually work</p></div>
+        <div class="boards-grid fade-up">
+            <div class="board-card active"><i class="fas fa-building-columns"></i><h5>FBISE</h5><div class="board-status live">Full Coverage</div></div>
+            <div class="board-card active"><i class="fas fa-building-columns"></i><h5>Punjab Boards</h5><div class="board-status live">Available</div></div>
+            <div class="board-card soon"><i class="fas fa-building-columns"></i><h5>Sindh Board</h5><div class="board-status soon">Coming Soon</div></div>
+            <div class="board-card soon"><i class="fas fa-building-columns"></i><h5>KPK Board</h5><div class="board-status soon">Coming Soon</div></div>
+            <div class="board-card soon"><i class="fas fa-building-columns"></i><h5>Other Boards</h5><div class="board-status soon">Coming Soon</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section steps-section" id="how-it-works">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-label" style="background:rgba(245,158,11,0.15);color:var(--gold);">Getting Started</div><h2 style="color:white;">Go Live in 4 Simple Steps</h2><p style="color:rgba(255,255,255,0.58);">Get your school running on AI Tutor Pakistan in less than a day</p></div>
+        <div class="steps">
+            <div class="step fade-up"><div class="step-num">1</div><h4>Register</h4><p>Fill in school details — name, address, board, classes offered. We approve within 24 hours.</p></div>
+            <div class="step fade-up" style="animation-delay:0.15s;"><div class="step-num">2</div><h4>Configure</h4><p>Our wizard sets up classes, sections, fee structure and subjects. Print student ID cards with QR codes.</p></div>
+            <div class="step fade-up" style="animation-delay:0.3s;"><div class="step-num">3</div><h4>Add Users</h4><p>Add teachers and students individually or via CSV. Assign subjects; parents get auto-linked.</p></div>
+            <div class="step fade-up" style="animation-delay:0.45s;"><div class="step-num">4</div><h4>Go Live</h4><p>Teachers mark QR attendance, generate AI papers and share notes. Parents and students log in — day one.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-label">Pricing</div><h2>Flexible Plans for Every School</h2><p>Pricing scales with student count — no hidden fees.</p></div>
+        <div class="pricing-cards">
+                        <div class="pricing-card  fade-up" style="animation-delay:0s;">
+                <div class="pc-name" style="color:#64748b;">Basic School Package</div>
+                <div style="font-size:0.78rem;color:var(--text-3);margin:-0.25rem 0 0.75rem;">PG to 8th</div>
+                <div class="pc-price">Rs. 2,500 <span>/month</span></div>
+                <div class="pc-desc">Essential school management for primary &amp; middle schools</div>
+                                <div style="background:#64748b0A;border:1px solid #64748b20;border-radius:10px;padding:0.65rem 0.85rem;margin:0.75rem 0;font-size:0.78rem;">
+                    <div style="font-weight:700;color:#64748b;margin-bottom:0.35rem;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.06em;">Pricing by Student Count</div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>1–100 students</span><span style="font-weight:700;color:var(--text);">Rs. 2,500</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>101–300 students</span><span style="font-weight:700;color:var(--text);">Rs. 4,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>301–600 students</span><span style="font-weight:700;color:var(--text);">Rs. 6,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>601–1000 students</span><span style="font-weight:700;color:var(--text);">Rs. 9,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>1001–1500 students</span><span style="font-weight:700;color:var(--text);">Rs. 13,000</span></div>
+                                    </div>
+                                <ul class="pc-features">
+                    <li><i class="fas fa-check"></i> Student Management</li><li><i class="fas fa-check"></i> Attendance System</li><li><i class="fas fa-check"></i> Fee Management</li><li><i class="fas fa-check"></i> School Mini Website</li><li><i class="fas fa-check"></i> Online Admission Form</li><li><i class="fas fa-check"></i> Accounts Management</li>                    <li style="color:#64748b;font-weight:700;">+10 more features</li>                    <li style="color:var(--text-3);text-decoration:line-through;"><i class="fas fa-xmark" style="color:var(--text-3);"></i> AI Tutor</li><li style="color:var(--text-3);text-decoration:line-through;"><i class="fas fa-xmark" style="color:var(--text-3);"></i> AI Grading</li><li style="color:var(--text-3);text-decoration:line-through;"><i class="fas fa-xmark" style="color:var(--text-3);"></i> AI Paper Generation</li><li style="color:var(--text-3);text-decoration:line-through;"><i class="fas fa-xmark" style="color:var(--text-3);"></i> Mock Exams</li>                </ul>
+                <a href="register.html" class="pc-btn pc-btn-outline">Start 2-Day Free Trial</a>
+            </div>
+                        <div class="pricing-card  fade-up" style="animation-delay:0.1s;">
+                <div class="pc-name" style="color:#2563eb;">Secondary School Package</div>
+                <div style="font-size:0.78rem;color:var(--text-3);margin:-0.25rem 0 0.75rem;">PG to 10th</div>
+                <div class="pc-price">Rs. 5,000 <span>/month</span></div>
+                <div class="pc-desc">Full management + AI tutoring for board exam preparation</div>
+                                <div style="background:#2563eb0A;border:1px solid #2563eb20;border-radius:10px;padding:0.65rem 0.85rem;margin:0.75rem 0;font-size:0.78rem;">
+                    <div style="font-weight:700;color:#2563eb;margin-bottom:0.35rem;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.06em;">Pricing by Student Count</div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>1–100 students</span><span style="font-weight:700;color:var(--text);">Rs. 5,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>101–300 students</span><span style="font-weight:700;color:var(--text);">Rs. 7,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>301–600 students</span><span style="font-weight:700;color:var(--text);">Rs. 12,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>601–1000 students</span><span style="font-weight:700;color:var(--text);">Rs. 18,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>1001–1500 students</span><span style="font-weight:700;color:var(--text);">Rs. 23,000</span></div>
+                                    </div>
+                                <ul class="pc-features">
+                    <li><i class="fas fa-check"></i> Student Management</li><li><i class="fas fa-check"></i> Attendance System</li><li><i class="fas fa-check"></i> Fee Management</li><li><i class="fas fa-check"></i> School Mini Website</li><li><i class="fas fa-check"></i> Online Admission Form</li><li><i class="fas fa-check"></i> Accounts Management</li>                    <li style="color:#2563eb;font-weight:700;">+19 more features</li>                    <li style="color:var(--text-3);text-decoration:line-through;"><i class="fas fa-xmark" style="color:var(--text-3);"></i> Multi-Campus Support</li><li style="color:var(--text-3);text-decoration:line-through;"><i class="fas fa-xmark" style="color:var(--text-3);"></i> Priority Support</li>                </ul>
+                <a href="register.html" class="pc-btn pc-btn-outline">Start 2-Day Free Trial</a>
+            </div>
+                        <div class="pricing-card featured fade-up" style="animation-delay:0.2s;">
+                <div class="pc-name" style="color:#0d9373;">Complete School &amp; College Package</div>
+                <div style="font-size:0.78rem;color:var(--text-3);margin:-0.25rem 0 0.75rem;">PG to 12th / FSC / ICS / ICOM</div>
+                <div class="pc-price">Rs. 5,000 <span>/month</span></div>
+                <div class="pc-desc">Everything included for higher secondary &amp; composite institutions</div>
+                                <div style="background:#0d93730A;border:1px solid #0d937320;border-radius:10px;padding:0.65rem 0.85rem;margin:0.75rem 0;font-size:0.78rem;">
+                    <div style="font-weight:700;color:#0d9373;margin-bottom:0.35rem;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.06em;">Pricing by Student Count</div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>1–100 students</span><span style="font-weight:700;color:var(--text);">Rs. 5,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>101–300 students</span><span style="font-weight:700;color:var(--text);">Rs. 7,500</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>301–600 students</span><span style="font-weight:700;color:var(--text);">Rs. 13,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>601–1000 students</span><span style="font-weight:700;color:var(--text);">Rs. 20,000</span></div>
+                                        <div style="display:flex;justify-content:space-between;padding:0.2rem 0;color:var(--text-2);"><span>1001–1500 students</span><span style="font-weight:700;color:var(--text);">Rs. 25,000</span></div>
+                                    </div>
+                                <ul class="pc-features">
+                    <li><i class="fas fa-check"></i> Student Management</li><li><i class="fas fa-check"></i> Attendance System</li><li><i class="fas fa-check"></i> Fee Management</li><li><i class="fas fa-check"></i> School Mini Website</li><li><i class="fas fa-check"></i> Online Admission Form</li><li><i class="fas fa-check"></i> Accounts Management</li>                    <li style="color:#0d9373;font-weight:700;">+28 more features</li>                                    </ul>
+                <a href="register.html" class="pc-btn pc-btn-primary">Start 2-Day Free Trial</a>
+            </div>
+            
+                        <div class="pricing-card fade-up" style="animation-delay:0.4s;">
+                <div class="pc-name" style="color:#7c3aed;">Enterprise Package</div>
+                <div style="font-size:0.78rem;color:var(--text-3);margin:-0.25rem 0 0.75rem;">1500+ students / Multi-Campus</div>
+                <div class="pc-price">Custom <span>pricing</span></div>
+                <div class="pc-desc">Custom pricing for large institutions, networks &amp; multi-campus</div>
+                <ul class="pc-features"><li><i class="fas fa-check"></i> Everything in Complete Package</li><li><i class="fas fa-check"></i> Dedicated Account Manager</li><li><i class="fas fa-check"></i> Multi-Campus Support</li><li><i class="fas fa-check"></i> Custom Integrations</li><li><i class="fas fa-check"></i> On-Site Training</li><li><i class="fas fa-check"></i> SLA & Priority Support</li></ul>
+                <a href="https://wa.me/923555713840?text=I'm%20interested%20in%20the%20Enterprise%20plan%20for%20my%20school%20network" class="pc-btn pc-btn-outline" target="_blank">Contact for Quote</a>
+            </div>
+                    </div>
+        <div style="text-align:center;margin-top:1.5rem;">
+            <div style="display:inline-block;background:var(--white);border:1.5px solid #059669;border-radius:var(--radius-sm);padding:0.85rem 1.75rem;"><span style="font-size:0.82rem;font-weight:600;color:#059669;"><i class="fas fa-gift"></i> &nbsp;Annual Billing: Pay for 10 months, get <strong>2 months FREE</strong></span></div>
+        </div>
+    </div>
+</section>
+
+<!-- STUDENTS CROSS-LINK -->
+<section class="section students-section">
+    <div class="students-inner">
+        <div>
+            <h2>Not a school? Students welcome too</h2>
+            <p>Individual students and parents can use our 24/7 AI tutor, auto-generated practice tests and progress tracking — pay only for the subjects you study, from Rs 200/month.</p>
+            <div class="students-badges"><span>24/7 AI Tutor</span><span>Practice Tests</span><span>Pay Per Subject</span><span>Parent Monitoring</span></div>
+            <a href="for-students.html" class="btn-students">Explore For Students <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="students-art"><i class="fas fa-robot"></i></div>
+    </div>
+</section>
+
+<!-- BLOG -->
+<section class="section" id="blog" style="background:#F7F8FA;">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-label">Blog</div><h2>Latest from Our Blog</h2><p>Study tips, exam guides and school-management resources</p></div>
+        <div class="blog-grid">
+                        <a href="post-1.html" style="color:inherit;">
+                <div class="blog-card">
+                                        <div class="bc-ph"><i class="fas fa-pen-nib"></i></div>
+                                        <div class="bc-body">
+                        <div style="display:flex;align-items:center;gap:10px;font-size:0.78rem;color:var(--text-3);">
+                            <span style="background:#0891B2;color:white;padding:2px 10px;border-radius:6px;font-weight:600;">Study Tips</span>                            <span><i class="far fa-clock"></i> 3 min</span>
+                        </div>
+                        <h3>10 Proven Study Techniques Every Pakistani Student Should Know</h3>
+                        <p>Discover scientifically-backed study methods that top Pakistani board exam achievers use to score 90%+ marks consistently.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;color:var(--text-3);margin-top:12px;"><span>AI Tutor Team</span><span>May 09, 2026</span></div>
+                    </div>
+                </div>
+            </a>
+                        <a href="post-2.html" style="color:inherit;">
+                <div class="blog-card">
+                                        <div class="bc-ph"><i class="fas fa-pen-nib"></i></div>
+                                        <div class="bc-body">
+                        <div style="display:flex;align-items:center;gap:10px;font-size:0.78rem;color:var(--text-3);">
+                            <span style="background:#059669;color:white;padding:2px 10px;border-radius:6px;font-weight:600;">Exam Preparation</span>                            <span><i class="far fa-clock"></i> 7 min</span>
+                        </div>
+                        <h3>Board Exam 2026: Complete Preparation Strategy for Matric Students</h3>
+                        <p>A month-by-month preparation plan for matric students appearing in 2026 board exams across all Pakistani boards.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;color:var(--text-3);margin-top:12px;"><span>AI Tutor Team</span><span>May 07, 2026</span></div>
+                    </div>
+                </div>
+            </a>
+                        <a href="post-3.html" style="color:inherit;">
+                <div class="blog-card">
+                                        <div class="bc-ph"><i class="fas fa-pen-nib"></i></div>
+                                        <div class="bc-body">
+                        <div style="display:flex;align-items:center;gap:10px;font-size:0.78rem;color:var(--text-3);">
+                            <span style="background:#7C3AED;color:white;padding:2px 10px;border-radius:6px;font-weight:600;">Subject Guides</span>                            <span><i class="far fa-clock"></i> 9 min</span>
+                        </div>
+                        <h3>9th Class Physics — Chapter 1 to 9 Key Concepts Summary</h3>
+                        <p>Quick revision summaries of all 9 chapters of 9th class Physics covering key concepts, formulas, and important definitions for board exams.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;color:var(--text-3);margin-top:12px;"><span>AI Tutor Team</span><span>May 05, 2026</span></div>
+                    </div>
+                </div>
+            </a>
+                    </div>
+        <div style="text-align:center;margin-top:2rem;"><a href="blog.html" class="btn-hero btn-register" style="background:var(--emerald);color:white;">View All Articles <i class="fas fa-arrow-right"></i></a></div>
+    </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section testimonial-section">
+    <div class="section-inner">
+        <div class="testimonial fade-up">
+            <div class="quote-mark"><i class="fas fa-quote-left"></i></div>
+            <blockquote>AI Tutor Pakistan has completely changed how we manage our school. From paper generation to fee collection, everything is now digital and efficient. Our teachers save hours every week.</blockquote>
+            <div class="author">Principal — Sky Science Academy Skardu</div>
+            <div class="role">FBISE Islamabad Board</div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-label">Contact</div><h2>Talk to Us About Your School</h2><p>Have questions? Reach out and we'll get your school set up.</p></div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-location-dot"></i></div><div><h4>Our Office</h4><p>Pakistan</p></div></div>
+                <div class="contact-item"><div class="contact-item-icon" style="background:rgba(37,211,102,0.12);color:#25D366;"><i class="fab fa-whatsapp"></i></div><div><h4>WhatsApp Business</h4><p><a href="https://wa.me/923555713840" target="_blank" style="color:#25D366;font-weight:600;">0355-5713840</a></p></div></div>
+                <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><p><a href="mailto:info@aitutor.com">info@aitutor.com</a></p></div></div>
+                <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-headset"></i></div><div><h4>Support</h4><p>24/7 — AI support always available</p></div></div>
+            </div>
+            <div class="contact-form">
+                <h3>Send us a Message</h3>
+                <div id="contactAlert" style="display:none;padding:14px 20px;border-radius:10px;margin-bottom:20px;font-weight:500;"></div>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group"><label class="form-label">Your Name</label><input type="text" name="name" class="form-input" placeholder="Enter your name" required></div>
+                        <div class="form-group"><label class="form-label">Email</label><input type="email" name="email" class="form-input" placeholder="Enter your email" required></div>
+                    </div>
+                    <div class="form-group"><label class="form-label">Subject</label><input type="text" name="subject" class="form-input" placeholder="How can we help?" required></div>
+                    <div class="form-group"><label class="form-label">Message</label><textarea name="message" class="form-textarea" placeholder="Your message..." required></textarea></div>
+                    <button type="submit" id="contactSubmitBtn" class="form-btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <h2>Ready to Transform Your School?</h2>
+    <div class="urdu" style="font-size:1.25rem;opacity:0.72;margin-bottom:1.5rem;line-height:2.1;">کیا آپ اپنے اسکول کو ڈیجیٹل بنانے کے لیے تیار ہیں؟</div>
+    <p>135+ features, one Android app with four role dashboards, 24/7 AI tutoring. Registration takes just 2 minutes.</p>
+    <div class="cta-btns">
+        <a href="register.html" class="btn-hero btn-register">Start Free Trial <i class="fas fa-arrow-right"></i></a>
+        <a href="https://wa.me/923555713840?text=Hi%2C%20I%20want%20to%20know%20more%20about%20AI%20Tutor%20for%20schools" class="btn-hero btn-demo" target="_blank"><i class="fab fa-whatsapp"></i> Schedule a Demo</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-grid">
+            <div>
+                <h3><i class="fas fa-graduation-cap"></i>AI Tutor Pakistan </h3>
+                <p style="font-size:0.89rem;line-height:1.7;">AI-Powered Learning. Smarter School Management.. Empowering Pakistani schools with modern education technology.</p>
+                <div class="footer-social">
+                                                                                                </div>
+            </div>
+            <div><h3>For Schools</h3><a href="#features">Features</a><a href="#dashboards">Dashboards</a><a href="#app">Android App</a><a href="#pricing">Pricing</a><a href="register.html">Register School</a></div>
+            <div><h3>For Students</h3><a href="for-students.html">AI Tutoring</a><a href="for-students.html#pricing">Student Pricing</a><a href="for-students.html#boards">Boards</a><a href="login.html">Login</a></div>
+            <div><h3>Contact</h3><p style="font-size:0.89rem;"><i class="fas fa-phone"></i> 03555713840</p><p style="font-size:0.89rem;"><i class="fab fa-whatsapp" style="color:#25D366;"></i> <a href="https://wa.me/923555713840" target="_blank" style="color:#25D366;display:inline;">0355-5713840</a></p><a href="mailto:info@aitutor.com">info@aitutor.com</a><a href="https://play.google.com/store/apps/details?id=com.aitutorpk.app&amp;hl=en" target="_blank">Android App</a></div>
+        </div>
+        <div class="footer-bottom">© 2026 AI Tutor Pakistan  — aitutorpk.com — Made with care for Pakistani Schools</div>
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/923555713840?text=Hi%2C%20I%20want%20to%20learn%20about%20AI%20Tutor%20for%20my%20school" class="whatsapp-float" target="_blank" title="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('show')));
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) { e.preventDefault(); window.scrollTo({ top: target.offsetTop - 66, behavior: 'smooth' }); }
+    });
+});
+const cf = document.getElementById('contactForm');
+if (cf) cf.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('contactSubmitBtn');
+    const alert = document.getElementById('contactAlert');
+    const form = this;
+    btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...'; alert.style.display = 'none';
+    fetch('contact_handler.php', { method: 'POST', body: new FormData(form) })
+    .then(r => r.json())
+    .then(data => {
+        alert.style.display = 'block';
+        if (data.success) { alert.style.background = '#f0fff4'; alert.style.color = '#22543d'; alert.style.border = '1px solid #48bb78'; alert.innerHTML = '✅ ' + data.message; form.reset(); }
+        else { alert.style.background = '#fff5f5'; alert.style.color = '#c53030'; alert.style.border = '1px solid #f56565'; alert.innerHTML = '❌ ' + data.message; }
+        btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+    })
+    .catch(() => {
+        alert.style.display = 'block'; alert.style.background = '#fff5f5'; alert.style.color = '#c53030'; alert.style.border = '1px solid #f56565'; alert.innerHTML = '❌ Something went wrong. Please try again.';
+        btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+    });
+});
+</script>
+<script src="pwa/pwa-install.js"></script>
+
+<script src="assets/db.js"></script><script src="assets/portal.js"></script><script src="assets/bridge.js" data-page="index"></script>
+</body>
+</html>

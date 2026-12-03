@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Reset Password - AI Tutor Pakistan</title>
+    <link rel="manifest" href="/pwa/manifest.json">
+    <meta name="theme-color" content="#3741AA">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="apple-touch-icon" href="/pwa/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/pwa/icons/favicon-32x32.png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        html, body { height:100%; }
+        body { font-family:'Plus Jakarta Sans',-apple-system,sans-serif; background:#3741AA; -webkit-tap-highlight-color:transparent; }
+
+        .page { min-height:100vh; display:flex; flex-direction:column; }
+
+        .brand-section {
+            background:linear-gradient(160deg,#3741AA 0%,#2563EB 100%);
+            padding:2rem 1.5rem 3rem;
+            text-align:center;
+            position:relative;
+            overflow:hidden;
+            flex-shrink:0;
+        }
+        .brand-section::after { content:''; position:absolute; bottom:-2px; left:0; right:0; height:28px; background:white; border-radius:24px 24px 0 0; }
+        .deco1 { position:absolute; width:160px; height:160px; border-radius:50%; background:rgba(255,255,255,0.05); top:-60px; right:-40px; }
+        .deco2 { position:absolute; width:90px; height:90px; border-radius:50%; background:rgba(255,255,255,0.04); bottom:25px; left:-25px; }
+        .brand-logo { width:56px; height:56px; border-radius:14px; margin:0 auto 0.65rem; box-shadow:0 6px 20px rgba(0,0,0,0.3); }
+        .brand-name { color:white; font-size:1.15rem; font-weight:800; margin-bottom:0.15rem; }
+        .brand-tagline { color:rgba(255,255,255,0.7); font-size:0.72rem; font-weight:500; }
+
+        .form-section {
+            background:white;
+            flex:1;
+            padding:1.5rem 1.35rem 2rem;
+            display:flex;
+            flex-direction:column;
+        }
+        .form-title { font-size:1.25rem; font-weight:800; color:#0F172A; margin-bottom:0.15rem; }
+        .form-subtitle { font-size:0.8rem; color:#94A3B8; margin-bottom:1.25rem; font-weight:500; line-height:1.5; }
+
+        .msg { padding:0.75rem 0.85rem; border-radius:10px; margin-bottom:1rem; font-size:0.8rem; font-weight:600; display:flex; align-items:center; gap:0.45rem; }
+        .msg-success { background:#ECFDF5; color:#059669; border:1px solid #A7F3D0; }
+        .msg-error { background:#FEF2F2; color:#DC2626; border:1px solid #FECACA; }
+
+        .form-group { margin-bottom:1rem; }
+        .form-label { display:block; font-size:0.7rem; font-weight:700; color:#475569; margin-bottom:0.3rem; text-transform:uppercase; letter-spacing:0.04em; }
+        .input-wrap { position:relative; }
+        .input-icon { position:absolute; left:12px; top:50%; transform:translateY(-50%); font-size:1rem; color:#94A3B8; pointer-events:none; }
+        .form-input {
+            width:100%; padding:0.85rem 0.85rem 0.85rem 2.4rem;
+            border:2px solid #E2E8F0; border-radius:12px;
+            font-family:inherit; font-size:1rem; color:#0F172A;
+            outline:none; transition:border-color 0.2s,box-shadow 0.2s;
+            background:#F8FAFC; -webkit-appearance:none;
+        }
+        .form-input:focus { border-color:#3741AA; box-shadow:0 0 0 4px rgba(55,65,170,0.1); background:white; }
+        .form-input::placeholder { color:#CBD5E1; }
+
+        .code-input {
+            text-align:center;
+            font-size:1.75rem;
+            letter-spacing:10px;
+            font-weight:800;
+            padding:0.85rem 1rem !important;
+            padding-left:1rem !important;
+            color:#3741AA;
+        }
+
+        .submit-btn {
+            width:100%; padding:0.88rem;
+            background:linear-gradient(135deg,#3741AA 0%,#2563EB 100%);
+            color:white; border:none; border-radius:12px;
+            font-family:inherit; font-size:0.95rem; font-weight:700;
+            cursor:pointer; transition:transform 0.15s,box-shadow 0.15s;
+            box-shadow:0 4px 15px rgba(55,65,170,0.35);
+            margin-top:0.25rem; -webkit-appearance:none;
+        }
+        .submit-btn:hover { transform:translateY(-1px); box-shadow:0 6px 20px rgba(55,65,170,0.45); }
+        .submit-btn:active { transform:translateY(0); }
+
+        .resend-btn {
+            background:none; border:none; color:#3741AA;
+            font-family:inherit; font-size:0.82rem; font-weight:600;
+            cursor:pointer; padding:0.5rem;
+        }
+        .resend-btn:hover { text-decoration:underline; }
+
+        .back-link { text-align:center; margin-top:1.25rem; }
+        .back-link a { color:#94A3B8; font-size:0.82rem; text-decoration:none; font-weight:600; display:inline-flex; align-items:center; gap:0.3rem; }
+        .back-link a:hover { color:#3741AA; }
+
+        /* Success card */
+        .success-card { text-align:center; padding:2rem 1rem; }
+        .success-icon { width:64px; height:64px; border-radius:50%; background:#ECFDF5; color:#059669; display:flex; align-items:center; justify-content:center; font-size:1.75rem; margin:0 auto 1rem; }
+        .success-title { font-size:1.15rem; font-weight:800; color:#059669; margin-bottom:0.4rem; }
+        .success-text { font-size:0.85rem; color:#475569; margin-bottom:1.5rem; line-height:1.5; }
+        .login-btn-link {
+            display:inline-block; padding:0.8rem 2.5rem;
+            background:linear-gradient(135deg,#3741AA,#2563EB);
+            color:white; border-radius:12px; text-decoration:none;
+            font-weight:700; font-size:0.92rem;
+            box-shadow:0 4px 15px rgba(55,65,170,0.35);
+        }
+
+        /* Steps indicator */
+        .steps { display:flex; align-items:center; justify-content:center; gap:0.5rem; margin-bottom:1.25rem; }
+        .step { width:32px; height:4px; border-radius:100px; background:#E2E8F0; transition:all 0.3s; }
+        .step.active { background:#3741AA; width:48px; }
+        .step.done { background:#059669; }
+
+        /* Desktop */
+        @media (min-width:769px) {
+            body { background:#F1F5F9; }
+            .page { flex-direction:row; align-items:center; justify-content:center; padding:2rem; }
+            .wrapper { display:grid; grid-template-columns:1fr 1.1fr; max-width:820px; width:100%; border-radius:20px; overflow:hidden; box-shadow:0 25px 60px rgba(0,0,0,0.12); }
+            .brand-section { padding:3rem 2rem; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+            .brand-section::after { display:none; }
+            .brand-logo { width:72px; height:72px; border-radius:18px; margin-bottom:1rem; }
+            .brand-name { font-size:1.4rem; margin-bottom:0.3rem; }
+            .brand-tagline { font-size:0.82rem; max-width:240px; line-height:1.6; }
+            .form-section { padding:2.5rem; }
+        }
+        @media (max-width:768px) {
+            .wrapper { display:flex; flex-direction:column; min-height:100vh; }
+            .brand-section { padding-top:max(1.5rem,env(safe-area-inset-top,0px)); }
+        }
+        @media (max-width:380px) {
+            .brand-section { padding:1.25rem 1rem 2.5rem; }
+            .brand-logo { width:48px; height:48px; }
+            .brand-name { font-size:1rem; }
+            .form-section { padding:1.15rem 1rem 1.5rem; }
+            .form-title { font-size:1.05rem; }
+            .form-input { font-size:16px; }
+            .code-input { font-size:1.5rem; letter-spacing:8px; }
+        }
+
+        @keyframes fadeUp { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+        .fade-1 { animation:fadeUp 0.4s ease forwards; }
+        .fade-2 { animation:fadeUp 0.4s ease 0.1s forwards; opacity:0; }
+    </style>
+</head>
+<body>
+<div class="page">
+<div class="wrapper">
+
+    <div class="brand-section">
+        <div class="deco1"></div><div class="deco2"></div>
+        <img src="/pwa/icons/icon-192x192.png" alt="AI Tutor" class="brand-logo fade-1">
+        <div class="brand-name fade-1">AI TUTOR PAKISTAN</div>
+        <div class="brand-tagline fade-2">Reset your password securely</div>
+    </div>
+
+    <div class="form-section">
+
+                <!-- STEP 1: ENTER EMAIL -->
+        <div class="steps fade-1">
+            <div class="step active"></div>
+            <div class="step"></div>
+        </div>
+
+        <h1 class="form-title fade-1">Forgot Password?</h1>
+        <p class="form-subtitle fade-2">Enter your email and we'll send you a 6-digit code to reset your password.</p>
+
+        
+        <form method="POST" class="fade-2">
+            <input type="hidden" name="action" value="send_code">
+
+            <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <div class="input-wrap">
+                    <span class="input-icon">&#128231;</span>
+                    <input type="email" name="email" class="form-input" required
+                           placeholder="your@email.com" value=""
+                           autocomplete="email" inputmode="email">
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Reset Code</button>
+        </form>
+
+        <div class="back-link"><a href="login.php">&#8592; Back to Login</a></div>
+
+        
+    </div>
+
+</div>
+</div>
+<script src="/pwa/pwa-install.js"></script>
+</body>
+</html>

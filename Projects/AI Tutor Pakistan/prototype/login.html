@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Login - AI Tutor Pakistan</title>
+    <link rel="manifest" href="pwa/manifest.json">
+    <meta name="theme-color" content="#3741AA">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="AI Tutor PK">
+    <link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32x32.png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        html, body { height:100%; }
+        body { font-family:'Plus Jakarta Sans',-apple-system,sans-serif; background:#3741AA; -webkit-tap-highlight-color:transparent; }
+
+        .login-page { min-height:100vh; display:flex; flex-direction:column; }
+
+        /* Brand header */
+        .brand-section {
+            background:linear-gradient(160deg,#3741AA 0%,#2563EB 100%);
+            padding:2.5rem 2rem 3.5rem;
+            text-align:center;
+            position:relative;
+            overflow:hidden;
+        }
+        .brand-section::after { content:''; position:absolute; bottom:-2px; left:0; right:0; height:28px; background:white; border-radius:24px 24px 0 0; }
+        .deco1 { position:absolute; width:180px; height:180px; border-radius:50%; background:rgba(255,255,255,0.05); top:-70px; right:-50px; }
+        .deco2 { position:absolute; width:100px; height:100px; border-radius:50%; background:rgba(255,255,255,0.04); bottom:30px; left:-30px; }
+        .brand-logo { width:68px; height:68px; border-radius:16px; margin:0 auto 0.85rem; box-shadow:0 8px 25px rgba(0,0,0,0.3); }
+        .brand-name { color:white; font-size:1.3rem; font-weight:800; letter-spacing:0.02em; margin-bottom:0.2rem; }
+        .brand-tagline { color:rgba(255,255,255,0.7); font-size:0.75rem; font-weight:500; }
+
+        /* Form */
+        .form-section {
+            background:white;
+            flex:1;
+            padding:1.5rem 1.35rem 2rem;
+            display:flex;
+            flex-direction:column;
+        }
+        .form-title { font-size:1.3rem; font-weight:800; color:#0F172A; margin-bottom:0.2rem; }
+        .form-subtitle { font-size:0.8rem; color:#94A3B8; margin-bottom:1.35rem; font-weight:500; }
+        .alert-error { background:#FEF2F2; color:#DC2626; border:1px solid #FECACA; padding:0.7rem 0.85rem; border-radius:10px; margin-bottom:1.1rem; font-size:0.8rem; font-weight:600; display:flex; align-items:center; gap:0.4rem; }
+        .form-group { margin-bottom:1rem; }
+        .form-label { display:block; font-size:0.7rem; font-weight:700; color:#475569; margin-bottom:0.3rem; text-transform:uppercase; letter-spacing:0.04em; }
+        .input-wrap { position:relative; }
+        .input-icon { position:absolute; left:12px; top:50%; transform:translateY(-50%); font-size:1rem; color:#94A3B8; pointer-events:none; }
+        .form-input {
+            width:100%; padding:0.85rem 1rem 0.85rem 2.5rem;
+            border:2px solid #E2E8F0; border-radius:12px;
+            font-family:inherit; font-size:1rem; color:#0F172A;
+            outline:none; transition:border-color 0.2s,box-shadow 0.2s;
+            background:#F8FAFC; -webkit-appearance:none;
+        }
+        .form-input:focus { border-color:#3741AA; box-shadow:0 0 0 4px rgba(55,65,170,0.1); background:white; }
+        .form-input::placeholder { color:#CBD5E1; }
+        .pass-toggle { position:absolute; right:12px; top:50%; transform:translateY(-50%); background:none; border:none; color:#94A3B8; font-size:1.1rem; cursor:pointer; padding:4px; }
+
+        .login-btn {
+            width:100%; padding:0.9rem;
+            background:linear-gradient(135deg,#3741AA 0%,#2563EB 100%);
+            color:white; border:none; border-radius:12px;
+            font-family:inherit; font-size:1rem; font-weight:700;
+            cursor:pointer; transition:transform 0.15s,box-shadow 0.15s;
+            box-shadow:0 4px 15px rgba(55,65,170,0.35);
+            margin-top:0.35rem; -webkit-appearance:none;
+        }
+        .login-btn:hover { transform:translateY(-1px); box-shadow:0 6px 20px rgba(55,65,170,0.45); }
+        .login-btn:active { transform:translateY(0); box-shadow:0 2px 8px rgba(55,65,170,0.3); }
+
+        .forgot-link { text-align:center; margin-top:0.85rem; }
+        .forgot-link a { color:#94A3B8; font-size:0.8rem; text-decoration:none; font-weight:500; }
+
+        .bottom-links { margin-top:auto; padding-top:1.25rem; text-align:center; }
+        .divider { display:flex; align-items:center; gap:0.65rem; margin:1rem 0; color:#CBD5E1; font-size:0.68rem; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; }
+        .divider::before, .divider::after { content:''; flex:1; height:1px; background:#E2E8F0; }
+
+        .school-btn {
+            width:100%; padding:0.75rem;
+            background:white; color:#0F766E;
+            border:2px solid #99F6E4; border-radius:12px;
+            font-family:inherit; font-size:0.85rem; font-weight:700;
+            cursor:pointer; transition:all 0.2s;
+            display:flex; align-items:center; justify-content:center; gap:0.45rem;
+            text-decoration:none;
+        }
+        .school-btn:hover { background:#F0FDFA; border-color:#0F766E; }
+
+        .register-link { font-size:0.82rem; color:#64748B; margin-top:0.85rem; }
+        .register-link a { color:#3741AA; font-weight:700; text-decoration:none; }
+
+        /* Desktop */
+        @media (min-width:769px) {
+            body { background:#F1F5F9; }
+            .login-page { flex-direction:row; align-items:center; justify-content:center; padding:2rem; }
+            .login-wrapper { display:grid; grid-template-columns:1fr 1fr; max-width:900px; width:100%; border-radius:20px; overflow:hidden; box-shadow:0 25px 60px rgba(0,0,0,0.12); }
+            .brand-section { padding:3rem 2.5rem; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+            .brand-section::after { display:none; }
+            .brand-logo { width:84px; height:84px; border-radius:20px; margin-bottom:1.25rem; }
+            .brand-name { font-size:1.6rem; margin-bottom:0.4rem; }
+            .brand-tagline { font-size:0.85rem; margin-bottom:1.5rem; max-width:260px; line-height:1.6; }
+            .brand-features { display:flex; flex-direction:column; gap:0.55rem; margin-top:0.5rem; }
+            .feat { display:flex; align-items:center; gap:0.55rem; font-size:0.8rem; color:rgba(255,255,255,0.85); }
+            .feat-dot { width:20px; height:20px; background:rgba(255,255,255,0.15); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:0.6rem; color:white; }
+            .form-section { padding:2.5rem; }
+            .form-title { font-size:1.45rem; }
+        }
+        @media (max-width:768px) {
+            .login-wrapper { display:flex; flex-direction:column; min-height:100vh; }
+            .brand-features { display:none; }
+            .brand-section { padding-top:max(2rem,env(safe-area-inset-top,0px)); }
+        }
+        @media (max-width:380px) {
+            .brand-section { padding:1.5rem 1rem 2.75rem; }
+            .brand-logo { width:56px; height:56px; border-radius:14px; }
+            .brand-name { font-size:1.1rem; }
+            .form-section { padding:1.15rem 1rem 1.5rem; }
+            .form-title { font-size:1.1rem; }
+            .form-input { padding:0.75rem 0.85rem 0.75rem 2.3rem; font-size:16px; }
+            .login-btn { padding:0.8rem; font-size:0.92rem; }
+        }
+
+        @keyframes fadeUp { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:translateY(0)} }
+        .fade-1 { animation:fadeUp 0.4s ease forwards; }
+        .fade-2 { animation:fadeUp 0.4s ease 0.08s forwards; opacity:0; }
+        .fade-3 { animation:fadeUp 0.4s ease 0.16s forwards; opacity:0; }
+        .fade-4 { animation:fadeUp 0.4s ease 0.24s forwards; opacity:0; }
+    </style>
+</head>
+<body>
+<div class="login-page">
+<div class="login-wrapper">
+
+    <div class="brand-section">
+        <div class="deco1"></div><div class="deco2"></div>
+        <img src="pwa/icons/icon-192x192.png" alt="AI Tutor" class="brand-logo fade-1">
+        <div class="brand-name fade-2">AI TUTOR PAKISTAN</div>
+        <div class="brand-tagline fade-3">Smart learning for Pakistani students</div>
+        <div class="brand-features fade-4">
+            <div class="feat"><div class="feat-dot">&#10003;</div> AI-Powered Learning</div>
+            <div class="feat"><div class="feat-dot">&#10003;</div> Board Exam Preparation</div>
+            <div class="feat"><div class="feat-dot">&#10003;</div> School Management System</div>
+            <div class="feat"><div class="feat-dot">&#10003;</div> 24/7 AI Tutor Support</div>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <h1 class="form-title fade-1">Welcome back!</h1>
+        <p class="form-subtitle fade-2">Sign in to continue</p>
+
+        
+        <form method="POST" class="fade-3">
+            <div class="form-group">
+                <label class="form-label">Email</label>
+                <div class="input-wrap">
+                    <span class="input-icon">&#128231;</span>
+                    <input type="email" name="email" class="form-input" placeholder="your@email.com" required
+                           value="" autocomplete="email" inputmode="email">
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Password</label>
+                <div class="input-wrap">
+                    <span class="input-icon">&#128274;</span>
+                    <input type="password" name="password" id="pw" class="form-input" placeholder="Enter password" required autocomplete="current-password">
+                    <button type="button" class="pass-toggle" onclick="const p=document.getElementById('pw');p.type=p.type==='password'?'text':'password'">&#128065;</button>
+                </div>
+            </div>
+            <button type="submit" class="login-btn">Sign In</button>
+        </form>
+
+        <div class="forgot-link"><a href="forgot.html">Forgot password?</a></div>
+
+        <div class="bottom-links fade-4">
+            <div class="divider">or</div>
+            <a href="register.html" class="school-btn"><span>&#127979;</span> Register Your School</a>
+            <div class="register-link">New student? <a href="signup.html">Create account</a></div>
+        </div>
+    </div>
+
+</div>
+</div>
+<script src="pwa/pwa-install.js"></script>
+
+<script src="assets/db.js"></script><script src="assets/portal.js"></script><script src="assets/bridge.js" data-page="login"></script>
+</body>
+</html>

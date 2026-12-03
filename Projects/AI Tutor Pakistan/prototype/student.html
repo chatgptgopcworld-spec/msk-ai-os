@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student · AI Tutor Pakistan</title><link rel="icon" href="assets/favicon-32x32.png"><link rel="stylesheet" href="assets/app.css"></head><body>
+<script src="assets/db.js"></script><script src="assets/portal.js"></script><script src="assets/learner.js"></script><script>
+const ME = Auth.require('student'), D = DB.d, S = DB.stu(ME.studentId), L = learnerPages(S);
+bootPortal({ title: 'Student', sub: DB.clsName(S.classId) + ' · Roll ' + S.roll, user: S.name, role: 'Student · ' + DB.cls(S.classId).name, accent: '#f59e0b', accentbg: '#fff4e0', logo: '🎒',
+  badges: () => ({ homework: L.hwOf().filter(h => !h.done.includes(S.id) && h.due >= TODAY).length }),
+  groups: [{ g: 'My school', items: [
+    { id: 'dashboard', label: 'Dashboard', icon: '🏠', render: () => { const h = new Date().getHours(), a = DB.attOf(S.id), stars = D.homework.filter(x => x.done.includes(S.id)).length, pend = L.hwOf().filter(x => !x.done.includes(S.id) && x.due >= TODAY).length; let streak = 0; Object.keys(D.attendance).sort().reverse().some(d => { if (D.attendance[d][S.id] === 'P') { streak++; return false; } return !!D.attendance[d][S.id]; });
+      return `<div class="card" style="background:linear-gradient(120deg,#f7a325,#fbbf24);color:#fff;border:0;display:flex;justify-content:space-between;align-items:center"><div><h2 style="margin:0">Good ${h < 12 ? 'morning' : h < 17 ? 'afternoon' : 'evening'}, ${H.esc(S.name.split(' ')[0])}! 👋</h2><span>${H.esc(DB.cls(S.classId).name)} · Section ${DB.cls(S.classId).section}</span></div><span style="font-size:48px">${h < 17 ? '⛅' : '🌙'}</span></div><div style="height:14px"></div>
+      <div class="grid g4">${[['📝', pend, 'Pending homework', '#homework'], ['⭐', stars, 'Stars earned', '#homework'], ['📅', a.pct + '%', 'Attendance', '#dashboard'], ['🔥', streak, 'Day streak', '#dashboard']].map(x => `<a class="card" href="${x[3]}" style="text-align:center"><div style="font-size:26px">${x[0]}</div><b style="font-size:22px;color:#f59e0b">${x[1]}</b><br><small class="hint">${x[2]}</small></a>`).join('')}</div>
+      <div class="card" style="margin-top:14px"><b>📅 Attendance & Homework · ${monthName(MONTH)}</b><div style="height:10px"></div>${H.cal(L.marks())}</div><div class="sec">Notices</div>${L.notices()}`; } },
+    { id: 'homework', label: 'Homework', icon: '📒', render: L.homework },
+    { id: 'assignments', label: 'My Assignments', icon: '📝', render: L.assignments },
+    { id: 'results', label: 'Results', icon: '🏆', render: L.results },
+    { id: 'datesheet', label: 'Datesheet', icon: '🗓️', render: L.datesheet },
+    { id: 'fees', label: 'Fee Status', icon: '💰', render: L.fees },
+    { id: 'report-card', label: 'My Report Card', icon: '📊', render: L.report }] }] });
+</script></body></html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions — Digital Scholars Academy Islamabad</title>
+    <meta name="description" content="Welcome to Digital Scholars">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --theme: #3d82db;
+            --theme-light: #3d82db15;
+            --accent: #0b1222;
+            --navy: #0B1222;
+            --font: 'Plus Jakarta Sans', sans-serif;
+            --hero-image: url('uploads/school_hero/hero_1_1795271748.jpg');
+            --text: #0F172A; --text-2: #475569; --text-3: #94A3B8;
+            --surface: #FFFFFF; --bg: #F8FAFC;
+            --border: #E2E8F0;
+            --radius: 16px; --radius-sm: 10px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--font); color: var(--text); background: var(--bg); }
+
+        /* NAV */
+        .nav { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+        .nav-inner { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+        .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+        .nav-brand img { height: 36px; width: 36px; object-fit: contain; border-radius: 8px; }
+        .nav-brand span { font-weight: 800; font-size: 1rem; }
+        .nav-links { display: flex; gap: 0.25rem; flex-wrap: wrap; }
+        .nav-links a { padding: 0.4rem 0.75rem; border-radius: 8px; text-decoration: none; font-size: 0.82rem; font-weight: 600; color: var(--text-2); transition: all 0.2s; }
+        .nav-links a:hover, .nav-links a.active { background: var(--theme-light); color: var(--theme); }
+        .nav-hamburger { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+
+        /* HERO */
+        .hero { background: linear-gradient(135deg, var(--navy) 0%, #3d82db 100%); color: white; padding: 4rem 1.5rem; text-align: center; position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -40%; right: -15%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(255,255,255,0.06) 0%, transparent 70%); border-radius: 50%; }
+        .hero-inner { max-width: 800px; margin: 0 auto; position: relative; z-index: 2; }
+        .hero-logo { width: 72px; height: 72px; border-radius: 18px; object-fit: contain; background: white; padding: 8px; margin: 0 auto 1.25rem; display: block; }
+        .hero h1 { font-size: 2.2rem; font-weight: 900; margin-bottom: 0.5rem; letter-spacing: -0.02em; }
+        .hero-tagline { font-size: 1.1rem; opacity: 0.85; margin-bottom: 1.5rem; }
+        .hero-stats { display: inline-flex; justify-content: center; gap: 0; flex-wrap: wrap; margin-top: 1.75rem; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 0.5rem 0.25rem; backdrop-filter: blur(4px); }
+        .hero-stat { text-align: center; padding: 0.35rem 1.5rem; position: relative; }
+        .hero-stat + .hero-stat::before { content: ''; position: absolute; left: 0; top: 20%; height: 60%; width: 1px; background: rgba(255,255,255,0.18); }
+        .hero-stat-val { font-size: 1.8rem; font-weight: 900; }
+        .hero-stat-lbl { font-size: 0.75rem; opacity: 0.7; }
+        .hero-cta { display: inline-flex; align-items: center; gap: 8px; background: white; color: var(--theme); padding: 0.75rem 2rem; border-radius: 50px; font-weight: 700; font-size: 0.95rem; text-decoration: none; margin-top: 1.5rem; transition: all 0.3s; }
+        .hero-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.2); }
+
+        /* CONTENT */
+        .content { max-width: 1100px; margin: 0 auto; padding: 3rem 1.5rem; }
+        .page-title { font-size: 1.8rem; font-weight: 900; margin-bottom: 0.5rem; color: var(--text); }
+        .page-subtitle { font-size: 0.95rem; color: var(--text-2); margin-bottom: 2rem; }
+        .page-content { font-size: 0.95rem; line-height: 1.8; color: var(--text-2); }
+        .page-content h2, .page-content h3 { color: var(--text); margin: 1.5rem 0 0.75rem; }
+        .page-content p { margin-bottom: 1rem; }
+        .page-content img { max-width: 100%; border-radius: var(--radius-sm); margin: 1rem 0; }
+
+        /* CARDS */
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+        .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; transition: all 0.3s; }
+        .card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.06); }
+
+        /* GALLERY */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 0.75rem; margin: 2rem 0; }
+        .gallery-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius-sm); cursor: pointer; transition: transform 0.3s; }
+        .gallery-img:hover { transform: scale(1.03); }
+
+        /* LIGHTBOX */
+        .lb { position: fixed; inset: 0; z-index: 2000; background: rgba(8,12,22,0.92); display: none; align-items: center; justify-content: center; padding: 2rem; }
+        .lb.open { display: flex; }
+        .lb-img { max-width: 92vw; max-height: 82vh; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,0.5); object-fit: contain; }
+        .lb-cap { position: absolute; bottom: 1.1rem; left: 0; right: 0; text-align: center; color: rgba(255,255,255,0.85); font-size: 0.85rem; padding: 0 1rem; }
+        .lb-btn { position: absolute; background: rgba(255,255,255,0.12); color: #fff; border: none; width: 46px; height: 46px; border-radius: 50%; font-size: 1.4rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+        .lb-btn:hover { background: rgba(255,255,255,0.25); }
+        .lb-close { top: 1.1rem; right: 1.1rem; }
+        .lb-prev { left: 1.1rem; top: 50%; transform: translateY(-50%); }
+        .lb-next { right: 1.1rem; top: 50%; transform: translateY(-50%); }
+        @media (max-width: 600px) { .lb-prev { left: 0.5rem; } .lb-next { right: 0.5rem; } .lb-btn { width: 40px; height: 40px; } }
+
+        /* FACULTY */
+        .faculty-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+        .faculty-card { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--theme); border-radius: var(--radius); padding: 1.35rem 1.25rem; text-align: center; transition: all 0.3s; }
+        .faculty-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,0.07); }
+        .faculty-avatar { width: 58px; height: 58px; border-radius: 50%; background: linear-gradient(135deg, var(--theme), var(--accent)); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; font-weight: 800; margin: 0 auto 0.75rem; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+        .faculty-name { font-weight: 700; font-size: 0.9rem; }
+        .faculty-role { font-size: 0.78rem; color: var(--text-3); }
+
+        /* CONTACT */
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.25rem; }
+        .contact-item { display: flex; align-items: flex-start; gap: 12px; padding: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+        .contact-icon { width: 40px; height: 40px; border-radius: 10px; background: var(--theme-light); color: var(--theme); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+        .contact-label { font-size: 0.72rem; color: var(--text-3); font-weight: 600; text-transform: uppercase; }
+        .contact-value { font-size: 0.9rem; font-weight: 600; color: var(--text); margin-top: 2px; }
+
+        /* SECTIONS */
+        .section { margin-bottom: 3rem; }
+        .section-title { font-size: 1.3rem; font-weight: 800; margin-bottom: 0.35rem; display: flex; align-items: center; gap: 8px; }
+        .section-line { width: 40px; height: 3px; background: linear-gradient(90deg, var(--theme), var(--accent)); border-radius: 2px; margin-bottom: 1.25rem; }
+
+        /* CUSTOM HOME SECTIONS */
+        .home-panel { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--theme); border-radius: var(--radius); padding: 1.5rem 1.75rem; }
+        .home-banner { background: linear-gradient(135deg, var(--theme) 0%, var(--accent) 100%); color: #fff; border-radius: var(--radius); padding: 2.25rem 2rem; text-align: center; }
+        .home-banner-title { font-size: 1.4rem; font-weight: 800; margin-bottom: 0.5rem; }
+        .home-banner-body { font-size: 0.95rem; line-height: 1.75; opacity: 0.95; max-width: 760px; margin: 0 auto; }
+        .home-banner-body a { color: #fff; text-decoration: underline; }
+        .hp-cta-btn { display: inline-flex; align-items: center; gap: 8px; background: #fff; color: var(--theme); padding: 0.7rem 1.8rem; border-radius: 50px; font-weight: 700; font-size: 0.92rem; text-decoration: none; margin-top: 1.1rem; transition: transform 0.25s, box-shadow 0.25s; }
+        .hp-cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0,0,0,0.22); }
+
+        /* Welcome / about block */
+        .hp-welcome .hp-lead { font-size: 1rem; line-height: 1.85; color: var(--text-2); max-width: 820px; }
+
+        /* Feature cards ("Why Choose Us") */
+        .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.1rem; }
+        .feat-card { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--theme); border-radius: var(--radius); padding: 1.5rem 1.35rem; transition: transform 0.3s, box-shadow 0.3s; }
+        .feat-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(0,0,0,0.07); }
+        .feat-icon { width: 48px; height: 48px; border-radius: 12px; background: var(--theme-light); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 0.9rem; }
+        .feat-title { font-size: 1rem; font-weight: 800; margin-bottom: 0.35rem; color: var(--text); }
+        .feat-text { font-size: 0.86rem; color: var(--text-2); line-height: 1.6; }
+
+        /* Principal's message */
+        .msg-block { display: flex; gap: 1.5rem; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.75rem; }
+        .msg-photo { width: 130px; height: 130px; border-radius: 16px; object-fit: cover; flex-shrink: 0; box-shadow: 0 6px 18px rgba(0,0,0,0.1); }
+        .msg-photo-ph { background: var(--theme-light); display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+        .msg-body p { font-size: 0.95rem; line-height: 1.8; color: var(--text-2); font-style: italic; margin-bottom: 0.75rem; }
+        .msg-name { font-weight: 800; font-size: 0.95rem; color: var(--text); }
+        .msg-role { font-size: 0.8rem; color: var(--theme); font-weight: 600; }
+        @media (max-width: 600px) { .msg-block { flex-direction: column; text-align: center; } }
+
+        /* FOOTER */
+        .footer { background: var(--navy); color: rgba(255,255,255,0.6); padding: 2rem 1.5rem; text-align: center; font-size: 0.82rem; }
+        .footer a { color: var(--theme); text-decoration: none; font-weight: 600; }
+        .footer .powered { margin-top: 0.5rem; font-size: 0.75rem; opacity: 0.5; }
+
+        /* WHATSAPP */
+        .wa-float { position: fixed; bottom: 20px; right: 20px; z-index: 999; width: 56px; height: 56px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; box-shadow: 0 4px 15px rgba(37,211,102,0.4); text-decoration: none; transition: transform 0.3s; }
+        .wa-float:hover { transform: scale(1.1); }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; background: var(--surface); border-bottom: 1px solid var(--border); flex-direction: column; padding: 0.5rem; box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+            .nav-links.open { display: flex; }
+            .nav-hamburger { display: block; }
+            .hero h1 { font-size: 1.6rem; }
+            .hero { padding: 3rem 1rem; }
+            .content { padding: 2rem 1rem; }
+            .hero-stats { gap: 1.25rem; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+    <style>
+    /* ---- Hero background ---- */
+    body[data-hero="gradient"] .hero { background: linear-gradient(135deg, var(--theme) 0%, var(--accent) 100%); }
+    body[data-hero="solid"] .hero    { background: var(--theme); }
+    body[data-hero="image"] .hero     { background: linear-gradient(rgba(11,18,34,.58), rgba(11,18,34,.58)), var(--hero-image) center/cover no-repeat; }
+
+    /* ---- Nav style ---- */
+    body[data-nav="dark"] .nav { background: var(--navy); border-bottom-color: rgba(255,255,255,.08); }
+    body[data-nav="dark"] .nav-brand span { color: #fff; }
+    body[data-nav="dark"] .nav-links a { color: rgba(255,255,255,.75); }
+    body[data-nav="dark"] .nav-links a:hover,
+    body[data-nav="dark"] .nav-links a.active { background: rgba(255,255,255,.14); color: #fff; }
+
+    /* ---- Template: Modern ---- */
+    body[data-template="modern"] .hero { text-align: left; }
+    body[data-template="modern"] .hero-inner { margin: 0; }
+    body[data-template="modern"] .hero-logo { margin-left: 0; margin-right: auto; }
+    body[data-template="modern"] .hero-stats { justify-content: flex-start; }
+    body[data-template="modern"] .card { box-shadow: none; border: 1.5px solid var(--border); }
+    body[data-template="modern"] .card:hover { transform: none; box-shadow: none; border-color: var(--theme); }
+
+    /* ---- Template: Bold ---- */
+    body[data-template="bold"] .hero { padding-top: 5.5rem; padding-bottom: 5.5rem; }
+    body[data-template="bold"] .hero h1 { font-size: 3rem; letter-spacing: -.03em; }
+    body[data-template="bold"] .hero-stat-val { font-size: 2.2rem; }
+    body[data-template="bold"] .section-title { text-transform: uppercase; letter-spacing: .06em; font-size: 1.5rem; }
+    body[data-template="bold"] .card { border: none; background: var(--theme-light); }
+
+    /* ---- Template: Minimal ---- */
+    body[data-template="minimal"] .hero { padding-top: 3rem; padding-bottom: 3rem; }
+    body[data-template="minimal"] .hero h1 { font-weight: 700; }
+    body[data-template="minimal"] .section-title { font-weight: 700; font-size: 1.1rem; }
+    body[data-template="minimal"] .card { box-shadow: none; border: 1px solid var(--border); }
+    body[data-template="minimal"] .card:hover { transform: none; box-shadow: none; }
+    </style>
+</head>
+<body data-template="classic" data-hero="image" data-nav="light">
+
+<!-- NAV -->
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="school-site.html" class="nav-brand">
+                        <img src="uploads/school_logos/school_1_1795417539.png" alt="">
+                        <span>Digital Scholars Academy Islamabad</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="school-site.html" class="">Home</a>
+                        <a href="school-academics.html" class="">Academics</a>
+                        <a href="school-admissions.html" class="active">Admissions</a>
+                                    <a href="school-apply.html" style="background:var(--theme); color:white; border-radius:8px;">📋 Apply</a>
+            <a href="school-status.html">🔍 Status</a>
+                                                <a href="login.html" style="border:1.5px solid var(--theme); color:var(--theme); border-radius:8px;">🔑 Login</a>
+                    </div>
+        <button class="nav-hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">&#9776;</button>
+    </div>
+</nav>
+
+<!-- CUSTOM PAGE -->
+<div class="content">
+    <div class="page-title">Admissions</div>
+    <div class="section-line"></div>
+    <div class="page-content">
+        <h3 data-section-id="1g2238z" data-start="48" data-end="78"><span role="text"><strong data-start="52" data-end="78">Admissions &ndash; Sky Science Academy Skardu</strong></span></h3>
+<h3 data-section-id="1g2238z" data-start="48" data-end="78"><span role="text"><strong data-start="52" data-end="78">Welcome to Your Future</strong></span></h3>
+<p data-start="79" data-end="411">At <strong data-start="82" data-end="112">Sky Science Academy Skardu</strong>, we are dedicated to providing quality education in a disciplined and supportive environment. We welcome students who are eager to learn, grow, and excel academically. Our campus in <span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">Skardu</span></span> offers a structured pathway for students from foundational to advanced levels.</p>
+<hr data-start="413" data-end="416">
+<h3 data-section-id="51lexn" data-start="418" data-end="440"><span role="text"><strong data-start="422" data-end="440">Admission Open</strong></span></h3>
+<p data-start="441" data-end="529">Admissions are now open for the academic session <strong data-start="490" data-end="503">2026&ndash;2027</strong> for the following levels:</p>
+<ul data-start="530" data-end="728">
+<li data-section-id="1pwx47t" data-start="530" data-end="565"><strong data-start="532" data-end="550">Primary Level:</strong> Grades 1 &ndash; 5</li>
+<li data-section-id="j4n7oy" data-start="566" data-end="600"><strong data-start="568" data-end="585">Middle Level:</strong> Grades 6 &ndash; 8</li>
+<li data-section-id="ffb8j7" data-start="601" data-end="639"><strong data-start="603" data-end="623">Secondary Level:</strong> Grades 9 &ndash; 10</li>
+<li data-section-id="1d1i4z7" data-start="640" data-end="728"><strong data-start="642" data-end="679">Higher Secondary (if applicable):</strong> Pre-Medical, Pre-Engineering, Computer Science</li>
+</ul>
+<hr data-start="730" data-end="733">
+<h3 data-section-id="3vxs0o" data-start="735" data-end="763"><span role="text"><strong data-start="739" data-end="763">Eligibility Criteria</strong></span></h3>
+<ul data-start="764" data-end="1022">
+<li data-section-id="1d4o87z" data-start="764" data-end="855"><strong data-start="766" data-end="786">Primary Classes:</strong> Basic literacy and numeracy skills (informal assessment/interview)</li>
+<li data-section-id="162da2j" data-start="856" data-end="934"><strong data-start="858" data-end="889">Middle &amp; Secondary Classes:</strong> Previous academic record and entrance test</li>
+<li data-section-id="14ufpla" data-start="935" data-end="1022"><strong data-start="937" data-end="958">Higher Secondary:</strong> Based on Secondary School Certificate (SSC) results and merit</li>
+</ul>
+<hr data-start="1024" data-end="1027">
+<h3 data-section-id="7bi4ck" data-start="1029" data-end="1054"><span role="text"><strong data-start="1033" data-end="1054">Admission Process</strong></span></h3>
+<ol data-start="1055" data-end="1622">
+<li data-section-id="1p6mrvr" data-start="1055" data-end="1155"><strong data-start="1058" data-end="1089">Application Form Submission</strong><br data-start="1089" data-end="1092">Obtain and submit the admission form from the school office.</li>
+<li data-section-id="tcpxwx" data-start="1157" data-end="1263"><strong data-start="1160" data-end="1187">Entry Test / Assessment</strong><br data-start="1187" data-end="1190">Students applying for Grades 2 and above must appear in an entry test.</li>
+<li data-section-id="1pnkqon" data-start="1265" data-end="1370"><strong data-start="1268" data-end="1281">Interview</strong><br data-start="1281" data-end="1284">Shortlisted candidates may be called for an interview along with parents/guardians.</li>
+<li data-section-id="1r1w1at" data-start="1372" data-end="1496"><strong data-start="1375" data-end="1394">Final Selection</strong><br data-start="1394" data-end="1397">Admission is granted based on test performance, previous academic record, and seat availability.</li>
+<li data-section-id="1nr2ax9" data-start="1498" data-end="1622"><strong data-start="1501" data-end="1519">Fee Submission</strong><br data-start="1519" data-end="1522">Selected candidates must complete the fee payment within the given deadline to confirm admission.</li>
+</ol>
+<hr data-start="1624" data-end="1627">
+<h3 data-section-id="11q5977" data-start="1629" data-end="1655"><span role="text"><strong data-start="1633" data-end="1655">Required Documents</strong></span></h3>
+<ul data-start="1656" data-end="1858">
+<li data-section-id="ybemn6" data-start="1656" data-end="1694">Copy of Birth Certificate / B-Form</li>
+<li data-section-id="v6rptq" data-start="1695" data-end="1739">Previous school report card / transcript</li>
+<li data-section-id="vt0psk" data-start="1740" data-end="1786">School Leaving Certificate (if applicable)</li>
+<li data-section-id="2wnnm" data-start="1787" data-end="1825">2 recent passport-size photographs</li>
+<li data-section-id="199d0b7" data-start="1826" data-end="1858">Copy of parent/guardian CNIC</li>
+</ul>
+<hr data-start="1860" data-end="1863">
+<h3 data-section-id="a1o7jp" data-start="1865" data-end="1886"><span role="text"><strong data-start="1869" data-end="1886">Fee Structure</strong></span></h3>
+<p data-start="1887" data-end="2056">Our fee structure is designed to be affordable while maintaining high educational standards.<br data-start="1979" data-end="1982">For detailed information, please contact the school administration office.</p>
+<hr data-start="2058" data-end="2061">
+<h3 data-section-id="1c2nzvq" data-start="2063" data-end="2097"><span role="text"><strong data-start="2067" data-end="2097">Scholarships &amp; Concessions</strong></span></h3>
+<p data-start="2098" data-end="2115">We offer limited:</p>
+<ul data-start="2116" data-end="2255">
+<li data-section-id="15jn8uw" data-start="2116" data-end="2176"><strong data-start="2118" data-end="2146">Merit-based scholarships</strong> for high-achieving students</li>
+<li data-section-id="1kbdjz9" data-start="2177" data-end="2208"><strong data-start="2179" data-end="2206">Sibling fee concessions</strong></li>
+<li data-section-id="jc7dlp" data-start="2209" data-end="2255"><strong data-start="2211" data-end="2232">Special discounts</strong> in exceptional cases</li>
+</ul>
+<hr data-start="2257" data-end="2260">
+<h3 data-section-id="ahw1ic" data-start="2262" data-end="2284"><span role="text"><strong data-start="2266" data-end="2284">Why Choose Us?</strong></span></h3>
+<ul data-start="2285" data-end="2529">
+<li data-section-id="p5tkuf" data-start="2285" data-end="2322">Qualified and experienced faculty</li>
+<li data-section-id="19ker8l" data-start="2323" data-end="2375">Strong focus on science and technology education</li>
+<li data-section-id="iplf6v" data-start="2376" data-end="2409">Modern teaching methodologies</li>
+<li data-section-id="w9uoru" data-start="2410" data-end="2465">Safe, disciplined, and student-friendly environment</li>
+<li data-section-id="uve4tm" data-start="2466" data-end="2529">Preparation for board exams and competitive future pathways</li>
+</ul>
+<hr data-start="2531" data-end="2534">
+<h3 data-section-id="1vtmnjb" data-start="2536" data-end="2559"><span role="text"><strong data-start="2540" data-end="2559">Important Dates</strong></span></h3>
+<ul data-start="2560" data-end="2709">
+<li data-section-id="crr0do" data-start="2560" data-end="2601"><strong data-start="2562" data-end="2587">Admission Start Date:</strong> 1 June 2026</li>
+<li data-section-id="qvu4mb" data-start="2602" data-end="2667"><strong data-start="2604" data-end="2619">Entry Test:</strong> As per schedule (announced by administration)</li>
+<li data-section-id="ar1uoo" data-start="2668" data-end="2709"><strong data-start="2670" data-end="2695">Session Commencement:</strong> August 2026</li>
+</ul>
+<hr data-start="2711" data-end="2714">
+<h3 data-section-id="vsrbqp" data-start="2716" data-end="2739"><span role="text"><strong data-start="2720" data-end="2739">Contact &amp; Visit</strong></span></h3>
+<p data-start="2740" data-end="2798">For admissions inquiries or campus visits, please contact:</p>
+<ul data-start="2799" data-end="2923">
+<li data-section-id="h2ua0m" data-start="2799" data-end="2850"><strong data-start="2801" data-end="2821">Office Location:</strong> Sky Science Academy Skardu</li>
+<li data-section-id="8jwn1q" data-start="2851" data-end="2881"><strong data-start="2853" data-end="2863">Phone:</strong> +92-XXX-XXXXXXX</li>
+<li data-section-id="hxj5nt" data-start="2882" data-end="2923"><strong data-start="2884" data-end="2894">Email:</strong> <a class="decorated-link cursor-pointer" rel="noopener" data-start="2895" data-end="2921">info@skyscienceacademy.edu</a></li>
+</ul>
+<hr data-start="2925" data-end="2928">
+<h3 data-section-id="1t63dxg" data-start="2930" data-end="2947"><span role="text"><strong data-start="2934" data-end="2947">Apply Now</strong></span></h3>
+<p data-start="2948" data-end="3111">Take the first step towards a bright academic future. Join <strong data-start="3007" data-end="3037">Sky Science Academy Skardu</strong> and become part of an institution committed to excellence and innovation.</p>    </div>
+
+    
+    </div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div>&copy; 2026 Digital Scholars Academy Islamabad — Mailsi</div>
+    <div class="powered">
+        <img src="pwa/icons/icon-192x192.png" alt="AI Tutor Pakistan" style="width:18px; height:18px; border-radius:4px; vertical-align:middle; margin-right:5px; object-fit:contain; opacity:0.9;">
+        Powered by <a href="https://aitutorpk.com" target="_blank">AI Tutor Pakistan</a>
+    </div>
+</footer>
+
+<a href="https://wa.me/923337793437" class="wa-float" target="_blank" title="WhatsApp">💬</a>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <img class="lb-img" id="lbImg" src="" alt="">
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Next">&#8250;</button>
+    <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script>
+// Close mobile nav on link click
+document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open')));
+
+// Gallery lightbox
+(function () {
+    const imgs = Array.from(document.querySelectorAll('.gallery-img'));
+    if (!imgs.length) return;
+    const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    let i = 0;
+    function show(n) {
+        i = (n + imgs.length) % imgs.length;
+        lbImg.src = imgs[i].src;
+        const cap = imgs[i].getAttribute('alt') || '';
+        lbCap.textContent = cap;
+        lbCap.style.display = cap ? '' : 'none';
+    }
+    function open(n) { show(n); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function close() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+    imgs.forEach((im, n) => im.addEventListener('click', () => open(n)));
+    document.getElementById('lbClose').addEventListener('click', close);
+    document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); show(i - 1); });
+    document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); show(i + 1); });
+    lb.addEventListener('click', e => { if (e.target === lb) close(); }); // click backdrop to close
+    document.addEventListener('keydown', e => {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowLeft') show(i - 1);
+        else if (e.key === 'ArrowRight') show(i + 1);
+    });
+})();
+</script>
+
+
+<script src="assets/db.js"></script><script src="assets/portal.js"></script><script src="assets/bridge.js" data-page="school-admissions"></script>
+</body>
+</html>

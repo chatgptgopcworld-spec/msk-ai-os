@@ -127,3 +127,46 @@
 ## [2026-12-03] schema | New skill: webapp-audit
 - `AIOS/skills/msk-skill-webapp-audit.md`: the full method from the Real Estate & Developers project (audit rounds, print/export capture, patching built files, service-worker and demo-seed traps, Netlify deploy, verify, close out). Listed in the skill map under Projects.
 - Global Claude Code skill `~/.claude/skills/webapp-audit/SKILL.md` points to it, so `/webapp-audit` works in any project.
+
+## [2026-12-03] capture | AI Tutor Pakistan: UI/UX snapshot
+- Saved the aitutorpk.com login page (HTML, icons, screenshot) to `Projects/AI Tutor Pakistan/ui-ux/login/`.
+- Saved screenshots of all 81 school-admin panel pages (17 sidebar sections, school-owner login) to `Projects/AI Tutor Pakistan/ui-ux/school-admin/`, numbered in menu order, with a README. They show real school data, so keep them private.
+- Also saved all 17 teacher panel pages (teacher login) to `Projects/AI Tutor Pakistan/ui-ux/teacher/`, with a README comparing it to the admin panel.
+- Also saved all 7 student panel pages (student login) to `Projects/AI Tutor Pakistan/ui-ux/student/`, with a README comparing it to the admin and teacher panels.
+- Also saved 13 parent portal screens (parent login) to `Projects/AI Tutor Pakistan/ui-ux/parent/`, with a README; noted a possible bug (Leave list shows "Could not load leaves").
+- Also saved 12 board-class student pages (Class 11, AI features) to `Projects/AI Tutor Pakistan/ui-ux/student-board-ai/`; noted Generate Test shows "subscription expired" while the school plan is active.
+- Also saved the registration screens (4-step school wizard with plans, and student/parent/teacher sign-up) to `Projects/AI Tutor Pakistan/ui-ux/registration/`; noted messy Grade list (test entry "check123", duplicates), missing Sindh/Balochistan boards, short 2-day trial.
+- Added public pages (homepage, forgot password, school mini site), mobile views and the full UI/UX + bug report `deliverables/ui-ux-report-2026-12-03.md`.
+- Built a static HTML prototype of the whole site with the bugs fixed: `Projects/AI Tutor Pakistan/prototype/` (homepage, auth, school site, admin/teacher/student/board/parent portals; sample data; launch config `aitutor-prototype`).
+- Made the prototype fully working (localStorage data shared across all portals, login guard, CRUD on every list, cross-panel flows tested on 134 screens) and deployed it public on Netlify: https://strong-gingersnap-31501e.netlify.app/ (zip in `deliverables/aitutor-prototype-2026-12-03.zip`).
+
+## [2026-12-03] build | AI Tutor Pakistan: public pages now exact copies of aitutorpk.com
+- The 15 public pages (home, login, signup, forgot, school register, for-students, school website x5, blog + 3 posts) were replaced with the original HTML from the live site (`tools/build_public.py`). Only the links point to local pages and analytics is removed.
+- `prototype/assets/bridge.js` makes the forms work against local data and applies the bug fixes: clean grade list, missing boards, optional child email, admin password minimum 8.
+- Redeployed to strong-gingersnap-31501e.netlify.app. The portals (admin/teacher/student/board/parent) are still rebuilt from screenshots; exact copies need the owner to log in again so the real portal HTML can be captured.
+
+## [2026-12-03] build | AI Tutor Pakistan: exact admin portal copy on a private Netlify site
+- The 83 admin portal pages were captured from the owner's logged-in account (read-only GET) and rebuilt as a static site laid out like the live one (`tools/build_portal.py`, output `portal-site/`).
+- At the owner's request it keeps the real school data, so it lives on a separate **private** Netlify site, cheery-unicorn-694aad (anonymous visitors get 401). The public demo site stays separate.
+- The real data stays out of git (`.gitignore`). `tools/anonymize.py` can make a fake-data version if one is ever needed.
+- Pages are view-only for now: their forms still post to the live PHP server. Teacher/student/board/parent portals are not captured yet.
+
+## [2026-12-03] build | AI Tutor Pakistan: admin portal forms work in the private copy
+- `tools/portal-local.js` is injected into every captured portal page. It handles every form in the browser and stores changes in localStorage:
+  - filters jump to the right captured page or filter the table
+  - row actions (delete, deactivate, approve and the like) change that row
+  - add/record forms add a table row
+  - settings keep their values
+  - AJAX calls get a local reply
+- 944 more read-only pages were captured: class/filter variants (fee collection per class, attendance and more) and linked sub-pages. Unsafe URLs were skipped. Built with `tools/crawl_list.py` and `build_portal.py`.
+- Redeployed to the private site cheery-unicorn-694aad (still 401 for anyone not logged in). Netlify needs the dashboard tab kept open until a big upload finishes.
+- Limits: changes stay in that browser only, and numbers on other pages (totals, reports) don't recalculate.
+
+## [2026-12-03] build | AI Tutor Pakistan: all 5 portals copied, one private deploy
+- Captured (read-only GET) and built static copies of the admin, teacher, student (Kulsum, Class 3), board student (Naveed Khan, Class 11) and parent portals with real data into `portal-site/` (per-role folders).
+- Engine fix: links with a query (e.g. parent `?child=`) jump to the captured page; menu links rewritten to .html keep the role prefix.
+- Tested every portal locally, then ONE deploy (7.6MB zip) to the private site cheery-unicorn-694aad.netlify.app (401 to anonymous visitors). Skipped live-write links (staff QR check-out, take_test).
+- Follow-up (same day, user approved): "Tap to Check Out" and "Take test" now open local copy pages (check-in/out saved in the browser; test page shows the captured details). A live check-in link with a real key in the teacher dashboard now points at the local page. Second deploy to the private site; nothing sent to the live app.
+- Follow-up 2 (same day): admin class dropdown replies (129 GET) and parent chat messages (13 read-only get_messages POSTs; the live reply has badge HTML appended, which breaks the original's chat; the copy stores clean JSON) recorded; admin staff QR images now encode the private copy's check-in page. Engine serves recorded POST replies. Third private deploy, verified live; still 401 to anonymous visitors.
+- Private site renamed: cheery-unicorn-694aad → **institute-portal-pk.netlify.app** (instituteportal and institute-portal were taken). QR codes rebuilt for the new address; one deploy, verified live; still 401 to anonymous visitors; old address now 404.
+- Login screen (same day): the private copy now opens on the original-style login page (email picks the portal, no real password check); old role picker moved to `roles.html`. Added original-style Register School, Create account and Forgot password pages (forms saved in the browser only, passwords not stored). Tested locally, one deploy.

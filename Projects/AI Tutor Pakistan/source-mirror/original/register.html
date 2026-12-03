@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Registration - AI Tutor Pakistan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0F766E;
+            --primary-light: #14B8A6;
+            --primary-dark: #0D5D56;
+            --primary-bg: #F0FDFA;
+            --accent: #F59E0B;
+            --accent-light: #FEF3C7;
+            --surface: #FFFFFF;
+            --surface-2: #F8FAFC;
+            --surface-3: #F1F5F9;
+            --text: #0F172A;
+            --text-2: #475569;
+            --text-3: #94A3B8;
+            --border: #E2E8F0;
+            --border-focus: #0F766E;
+            --success: #059669;
+            --success-bg: #ECFDF5;
+            --error: #DC2626;
+            --error-bg: #FEF2F2;
+            --radius: 12px;
+            --radius-sm: 8px;
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+            --shadow: 0 4px 6px -1px rgba(0,0,0,0.07), 0 2px 4px -2px rgba(0,0,0,0.05);
+            --shadow-lg: 0 10px 25px -5px rgba(0,0,0,0.08), 0 8px 10px -6px rgba(0,0,0,0.04);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+            background: var(--surface-2);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        /* Top banner */
+        .top-banner {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, var(--primary-light) 100%);
+            color: white;
+            padding: 2.5rem 1.5rem 5rem;
+            text-align: center;
+            position: relative;
+        }
+        .top-banner::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            right: 0;
+            height: 40px;
+            background: var(--surface-2);
+            border-radius: 24px 24px 0 0;
+        }
+        .top-banner h1 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+        .top-banner p {
+            opacity: 0.9;
+            font-size: 0.95rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .top-banner .logo-text {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            opacity: 0.8;
+            margin-bottom: 1rem;
+        }
+
+        /* Form container */
+        .form-container {
+            max-width: 680px;
+            margin: -2rem auto 3rem;
+            padding: 0 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .form-card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+        }
+
+        /* Step indicator */
+        .step-bar {
+            display: flex;
+            background: var(--surface-3);
+            border-bottom: 1px solid var(--border);
+        }
+        .step-tab {
+            flex: 1;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-3);
+            cursor: pointer;
+            position: relative;
+            transition: all 0.3s;
+        }
+        .step-tab.active {
+            color: var(--primary);
+            background: var(--surface);
+        }
+        .step-tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px 3px 0 0;
+        }
+        .step-tab .step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: var(--border);
+            color: var(--text-3);
+            font-size: 0.75rem;
+            margin-right: 6px;
+            transition: all 0.3s;
+        }
+        .step-tab.active .step-num {
+            background: var(--primary);
+            color: white;
+        }
+        .step-tab.completed .step-num {
+            background: var(--success);
+            color: white;
+        }
+
+        /* Form sections */
+        .form-section {
+            display: none;
+            padding: 2rem 2rem 1.5rem;
+            animation: fadeSlide 0.3s ease;
+        }
+        .form-section.active { display: block; }
+
+        @keyframes fadeSlide {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+            color: var(--text);
+        }
+        .section-desc {
+            font-size: 0.85rem;
+            color: var(--text-2);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Form fields */
+        .field-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        .field-full { grid-column: 1 / -1; }
+
+        .field {
+            margin-bottom: 0.25rem;
+        }
+        .field label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-2);
+            margin-bottom: 0.4rem;
+            letter-spacing: 0.01em;
+        }
+        .field label .required {
+            color: var(--error);
+            margin-left: 2px;
+        }
+
+        .field input,
+        .field select,
+        .field textarea {
+            width: 100%;
+            padding: 0.7rem 0.9rem;
+            border: 1.5px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 0.9rem;
+            color: var(--text);
+            background: var(--surface);
+            transition: all 0.2s;
+            outline: none;
+        }
+        .field input:focus,
+        .field select:focus,
+        .field textarea:focus {
+            border-color: var(--border-focus);
+            box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+        }
+        .field textarea { resize: vertical; min-height: 80px; }
+        .field input::placeholder { color: var(--text-3); }
+
+        /* Checkbox group */
+        .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .checkbox-pill {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 0.5rem 1rem;
+            border: 1.5px solid var(--border);
+            border-radius: 100px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 0.85rem;
+            font-weight: 500;
+            user-select: none;
+        }
+        .checkbox-pill:hover { border-color: var(--primary-light); }
+        .checkbox-pill input { display: none; }
+        .checkbox-pill.checked {
+            background: var(--primary-bg);
+            border-color: var(--primary);
+            color: var(--primary-dark);
+        }
+
+        /* Action buttons */
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            padding: 1.25rem 2rem;
+            border-top: 1px solid var(--border);
+            background: var(--surface-3);
+        }
+        .btn {
+            padding: 0.7rem 1.75rem;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+        .btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); }
+        .btn-outline {
+            background: transparent;
+            color: var(--text-2);
+            border: 1.5px solid var(--border);
+        }
+        .btn-outline:hover { border-color: var(--text-2); }
+        .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+        /* Messages */
+        .alert {
+            padding: 1rem 1.25rem;
+            border-radius: var(--radius-sm);
+            margin: 1.5rem 2rem 0;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .alert-success { background: var(--success-bg); color: var(--success); border: 1px solid #A7F3D0; }
+        .alert-error { background: var(--error-bg); color: var(--error); border: 1px solid #FECACA; }
+
+        /* Success state */
+        .success-card {
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        .success-icon {
+            width: 72px;
+            height: 72px;
+            background: var(--success-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+        }
+        .success-card h2 {
+            font-size: 1.3rem;
+            margin-bottom: 0.75rem;
+            color: var(--text);
+        }
+        .success-card p {
+            color: var(--text-2);
+            font-size: 0.95rem;
+            max-width: 420px;
+            margin: 0 auto;
+        }
+        .school-code {
+            display: inline-block;
+            background: var(--primary-bg);
+            color: var(--primary-dark);
+            font-weight: 700;
+            font-size: 1.2rem;
+            padding: 0.5rem 1.5rem;
+            border-radius: var(--radius-sm);
+            margin: 1rem 0;
+            letter-spacing: 0.1em;
+            border: 2px dashed var(--primary-light);
+        }
+
+        /* Login link */
+        .login-link {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--text-2);
+        }
+        .login-link a {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .top-banner { padding: 2rem 1rem 4rem; }
+            .top-banner h1 { font-size: 1.4rem; }
+            .form-section { padding: 1.5rem 1.25rem 1rem; }
+            .form-actions { padding: 1rem 1.25rem; }
+            .field-grid { grid-template-columns: 1fr; }
+            .step-tab { padding: 0.75rem 0.5rem; font-size: 0.7rem; }
+            .step-tab .step-num { width: 20px; height: 20px; font-size: 0.65rem; }
+            .alert { margin: 1rem 1.25rem 0; }
+            /* 16px inputs stop iOS/Android from auto-zooming on focus (fixes misaligned feel) */
+            .field input, .field select, .field textarea { font-size: 16px; }
+            .form-container { padding: 0 0.75rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-banner">
+    <div class="logo-text">AI Tutor Pakistan</div>
+    <h1>Register Your School</h1>
+    <p>Partner with AI Tutor Pakistan and bring AI-powered learning to your students</p>
+</div>
+
+<div class="form-container">
+    
+    
+    <form method="POST" class="form-card" id="regForm">
+        <input type="hidden" name="register_school" value="1">
+
+        <!-- Step tabs -->
+        <div class="step-bar">
+            <div class="step-tab active" data-step="1" onclick="goStep(1)">
+                <span class="step-num">1</span> School Info
+            </div>
+            <div class="step-tab" data-step="2" onclick="goStep(2)">
+                <span class="step-num">2</span> Principal & Board
+            </div>
+            <div class="step-tab" data-step="3" onclick="goStep(3)">
+                <span class="step-num">3</span> Admin Account
+            </div>
+            <div class="step-tab" data-step="4" onclick="goStep(4)">
+                <span class="step-num">4</span> Select Plan
+            </div>
+        </div>
+
+        <!-- Step 1: School Information -->
+        <div class="form-section active" id="step-1">
+            <div class="section-title">School Information</div>
+            <div class="section-desc">Basic details about your institution</div>
+
+            <div class="field-grid">
+                <div class="field field-full">
+                    <label>School Name <span class="required">*</span></label>
+                    <input type="text" name="school_name" placeholder="e.g. City Public School" required
+                           value="">
+                </div>
+                <div class="field">
+                    <label>School Email <span class="required">*</span></label>
+                    <input type="email" name="email" placeholder="info@school.edu.pk" required
+                           value="">
+                </div>
+                <div class="field">
+                    <label>Phone Number</label>
+                    <input type="text" name="phone" placeholder="03xx-xxxxxxx"
+                           value="">
+                </div>
+                <div class="field">
+                    <label>City</label>
+                    <input type="text" name="city" placeholder="e.g. Kohat"
+                           value="">
+                </div>
+                <div class="field">
+                    <label>Province</label>
+                    <select name="province">
+                        <option value="">Select Province</option>
+                                                <option value="Punjab" >Punjab</option>
+                                                <option value="Sindh" >Sindh</option>
+                                                <option value="KPK" >Khyber Pakhtunkhwa</option>
+                                                <option value="Balochistan" >Balochistan</option>
+                                                <option value="Gilgit-Baltistan" >Gilgit-Baltistan</option>
+                                                <option value="AJK" >Azad Jammu &amp; Kashmir</option>
+                                                <option value="ICT" >Islamabad Capital Territory</option>
+                                            </select>
+                </div>
+                <div class="field field-full">
+                    <label>Address</label>
+                    <textarea name="address" placeholder="Full school address"></textarea>
+                </div>
+                <div class="field field-full">
+                    <label>Brief Description</label>
+                    <textarea name="description" rows="2" placeholder="Tell us about your school (optional)"></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 2: Principal & Board Details -->
+        <div class="form-section" id="step-2">
+            <div class="section-title">Principal & Academic Details</div>
+            <div class="section-desc">Academic board and contact person information</div>
+
+            <div class="field-grid">
+                <div class="field">
+                    <label>Principal Name</label>
+                    <input type="text" name="principal_name" placeholder="Full name"
+                           value="">
+                </div>
+                <div class="field">
+                    <label>Principal Phone</label>
+                    <input type="text" name="principal_phone" placeholder="03xx-xxxxxxx"
+                           value="">
+                </div>
+                <div class="field">
+                    <label>Board Registration Number</label>
+                    <input type="text" name="registration_number" placeholder="School registration #"
+                           value="">
+                </div>
+                <div class="field">
+                    <label>Academic Board</label>
+                    <select name="board_id">
+                        <option value="">Select Board</option>
+                                                <option value="17" >
+                            Abbottabad Board                        </option>
+                                                <option value="13" >
+                            BISE Bahawalpur                        </option>
+                                                <option value="18" >
+                            BISE Bannu                        </option>
+                                                <option value="14" >
+                            BISE Dera Ghazi Khan                        </option>
+                                                <option value="19" >
+                            BISE DI Khan                        </option>
+                                                <option value="8" >
+                            BISE Faisalabad                        </option>
+                                                <option value="7" >
+                            BISE Gujranwala                        </option>
+                                                <option value="6" >
+                            BISE Lahore                        </option>
+                                                <option value="10" >
+                            BISE Multan                        </option>
+                                                <option value="9" >
+                            BISE Rawalpindi                        </option>
+                                                <option value="15" >
+                            BISE Sahiwal                        </option>
+                                                <option value="12" >
+                            BISE Sargodha                        </option>
+                                                <option value="1" >
+                            FBISE Islamabad                        </option>
+                                                <option value="2" >
+                            Punjab Board                        </option>
+                                            </select>
+                </div>
+
+                <div class="field field-full">
+                    <label>School Level <span class="required">*</span></label>
+                    <select name="school_level" required onchange="filterGradesByLevel(this.value)" style="font-weight:600;">
+                        <option value="middle" >&#127979; Middle School (up to Class 8)</option>
+                        <option value="high" >&#127891; High School (up to Class 10)</option>
+                        <option value="higher_secondary" >&#128218; Higher Secondary (up to Class 12)</option>
+                        <option value="composite" selected>&#127970; Composite (All Classes 1-12)</option>
+                    </select>
+                    <div style="font-size:0.72rem;color:var(--text-3);margin-top:0.3rem;">This determines available classes and AI features. Can be changed later with admin approval.</div>
+                </div>
+
+                <div class="field field-full">
+                    <label>Classes / Grades Offered <span class="required">*</span></label>
+                    <div class="checkbox-group">
+                                                <label class="checkbox-pill " data-sort="0">
+                            <input type="checkbox" name="grades[]" value="116"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Nursery                        </label>
+                                                <label class="checkbox-pill " data-sort="1">
+                            <input type="checkbox" name="grades[]" value="90"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Play Group                        </label>
+                                                <label class="checkbox-pill " data-sort="2">
+                            <input type="checkbox" name="grades[]" value="117"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            KG                        </label>
+                                                <label class="checkbox-pill " data-sort="3">
+                            <input type="checkbox" name="grades[]" value="118"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Prep                        </label>
+                                                <label class="checkbox-pill " data-sort="4">
+                            <input type="checkbox" name="grades[]" value="119"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 1                        </label>
+                                                <label class="checkbox-pill " data-sort="5">
+                            <input type="checkbox" name="grades[]" value="120"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 2                        </label>
+                                                <label class="checkbox-pill " data-sort="6">
+                            <input type="checkbox" name="grades[]" value="121"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 3                        </label>
+                                                <label class="checkbox-pill " data-sort="7">
+                            <input type="checkbox" name="grades[]" value="122"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 4                        </label>
+                                                <label class="checkbox-pill " data-sort="8">
+                            <input type="checkbox" name="grades[]" value="123"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 5                        </label>
+                                                <label class="checkbox-pill " data-sort="9">
+                            <input type="checkbox" name="grades[]" value="124"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 6                        </label>
+                                                <label class="checkbox-pill " data-sort="10">
+                            <input type="checkbox" name="grades[]" value="2"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 10 (Matric)                        </label>
+                                                <label class="checkbox-pill " data-sort="10">
+                            <input type="checkbox" name="grades[]" value="125"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 7                        </label>
+                                                <label class="checkbox-pill " data-sort="11">
+                            <input type="checkbox" name="grades[]" value="126"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 8                        </label>
+                                                <label class="checkbox-pill " data-sort="11">
+                            <input type="checkbox" name="grades[]" value="3"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 11 (1st Year)                        </label>
+                                                <label class="checkbox-pill " data-sort="12">
+                            <input type="checkbox" name="grades[]" value="1"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 9                        </label>
+                                                <label class="checkbox-pill " data-sort="12">
+                            <input type="checkbox" name="grades[]" value="4"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 12 (2nd Year)                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="150"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            KG I                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="148"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            KG 1                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="143"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Montessori                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="137"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Pre Nine                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="136"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Play                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="156"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Class 7th                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="127"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Starter                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="128"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Play group                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="130"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            PlayGroup                        </label>
+                                                <label class="checkbox-pill " data-sort="101">
+                            <input type="checkbox" name="grades[]" value="132"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Pre Montessori                        </label>
+                                                <label class="checkbox-pill " data-sort="102">
+                            <input type="checkbox" name="grades[]" value="151"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            KG II                        </label>
+                                                <label class="checkbox-pill " data-sort="102">
+                            <input type="checkbox" name="grades[]" value="133"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Junior Montessori                        </label>
+                                                <label class="checkbox-pill " data-sort="102">
+                            <input type="checkbox" name="grades[]" value="149"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            KG 2.                        </label>
+                                                <label class="checkbox-pill " data-sort="102">
+                            <input type="checkbox" name="grades[]" value="146"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Advance Montessori                        </label>
+                                                <label class="checkbox-pill " data-sort="102">
+                            <input type="checkbox" name="grades[]" value="129"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            DPT First Semster                        </label>
+                                                <label class="checkbox-pill " data-sort="103">
+                            <input type="checkbox" name="grades[]" value="134"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Senior Montessori                        </label>
+                                                <label class="checkbox-pill " data-sort="103">
+                            <input type="checkbox" name="grades[]" value="152"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Special Hifz                        </label>
+                                                <label class="checkbox-pill " data-sort="103">
+                            <input type="checkbox" name="grades[]" value="139"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Montesorri                        </label>
+                                                <label class="checkbox-pill " data-sort="104">
+                            <input type="checkbox" name="grades[]" value="135"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Advance Montessori                        </label>
+                                                <label class="checkbox-pill " data-sort="104">
+                            <input type="checkbox" name="grades[]" value="153"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Nazra Quran                        </label>
+                                                <label class="checkbox-pill " data-sort="104">
+                            <input type="checkbox" name="grades[]" value="147"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            1st year                        </label>
+                                                <label class="checkbox-pill " data-sort="105">
+                            <input type="checkbox" name="grades[]" value="154"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            Qaida                        </label>
+                                                <label class="checkbox-pill " data-sort="105">
+                            <input type="checkbox" name="grades[]" value="155"
+                                                                      onchange="this.parentElement.classList.toggle('checked', this.checked)">
+                            check123                        </label>
+                                            </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 3: Admin Account -->
+        <div class="form-section" id="step-3">
+            <div class="section-title">School Admin Account</div>
+            <div class="section-desc">This person will manage the school dashboard</div>
+
+            <div class="field-grid">
+                <div class="field field-full">
+                    <label>Admin Full Name <span class="required">*</span></label>
+                    <input type="text" name="admin_name" placeholder="Person who will manage the dashboard" required
+                           value="">
+                </div>
+                <div class="field">
+                    <label>Admin Email <span class="required">*</span></label>
+                    <input type="email" name="admin_email" placeholder="admin@school.edu.pk" required
+                           value="">
+                </div>
+                <div class="field">
+                    <label>Password <span class="required">*</span></label>
+                    <input type="password" name="admin_password" placeholder="Minimum 6 characters" required minlength="6">
+                </div>
+            </div>
+
+            <div style="background: var(--accent-light); border: 1px solid #FDE68A; border-radius: var(--radius-sm); padding: 1rem; margin-top: 1.5rem;">
+                <div style="font-weight: 600; font-size: 0.85rem; color: #92400E; margin-bottom: 0.25rem;">Almost there!</div>
+                <div style="font-size: 0.82rem; color: #78350F; line-height: 1.5;">
+                    Next step: choose your plan. Every plan starts with a free trial — no payment required.
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 4: Plan Selection -->
+        <div class="form-section" id="step-4">
+            <div class="section-title">Choose Your Plan</div>
+            <div class="section-desc">All plans start with a free trial. You can upgrade or change anytime.</div>
+
+            <input type="hidden" name="selected_plan" id="selectedPlanInput" value="basic">
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.85rem; margin-bottom:1.25rem;">
+                                <div class="plan-option selected" 
+                     onclick="selectPlan(this, 'basic')"
+                     style="border:2px solid #64748b; border-radius:var(--radius); padding:1.25rem; cursor:pointer; position:relative; transition:all 0.2s; background:#64748b08;">
+                    
+                    
+                    <div style="font-weight:900;font-size:1rem;color:#64748b;">Basic School Package</div>
+                    <div style="font-size:0.75rem;color:var(--text-3);margin:2px 0 0.75rem;">PG to 8th</div>
+                    
+                                        <div style="font-size:0.75rem;font-weight:700;color:var(--text-2);margin-bottom:0.4rem;">Starting from</div>
+                    <div style="font-size:1.4rem;font-weight:900;">Rs. 2,500<span style="font-size:0.75rem;font-weight:600;color:var(--text-3);">/month</span></div>
+                                        <div style="font-size:0.68rem;color:var(--text-3);margin-top:2px;">Up to Rs. 13,000/mo for 1500+ students</div>
+                                        
+                    <div style="margin-top:0.85rem;border-top:1px solid var(--border);padding-top:0.75rem;font-size:0.75rem;">
+                        <div style="font-weight:800;color:var(--primary);margin-bottom:0.35rem;">Includes:</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Student Management</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Attendance System</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Fee Management</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> School Mini Website</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Online Admission Form</div>
+                                                                        <div style="color:var(--primary);font-weight:700;">+11 more</div>
+                                                                        <div style="color:var(--text-3);line-height:1.7;text-decoration:line-through;">✕ AI Tutor</div>
+                                                <div style="color:var(--text-3);line-height:1.7;text-decoration:line-through;">✕ AI Grading</div>
+                                            </div>
+
+                    <div style="margin-top:0.75rem;background:#64748b12;color:#64748b;padding:0.4rem 0.75rem;border-radius:50px;text-align:center;font-size:0.75rem;font-weight:800;">
+                        2-Day Free Trial
+                    </div>
+                </div>
+                                <div class="plan-option " 
+                     onclick="selectPlan(this, 'secondary')"
+                     style="border:2px solid var(--border); border-radius:var(--radius); padding:1.25rem; cursor:pointer; position:relative; transition:all 0.2s; background:var(--surface);">
+                    
+                    
+                    <div style="font-weight:900;font-size:1rem;color:#2563eb;">Secondary School Package</div>
+                    <div style="font-size:0.75rem;color:var(--text-3);margin:2px 0 0.75rem;">PG to 10th</div>
+                    
+                                        <div style="font-size:0.75rem;font-weight:700;color:var(--text-2);margin-bottom:0.4rem;">Starting from</div>
+                    <div style="font-size:1.4rem;font-weight:900;">Rs. 5,000<span style="font-size:0.75rem;font-weight:600;color:var(--text-3);">/month</span></div>
+                                        <div style="font-size:0.68rem;color:var(--text-3);margin-top:2px;">Up to Rs. 23,000/mo for 1500+ students</div>
+                                        
+                    <div style="margin-top:0.85rem;border-top:1px solid var(--border);padding-top:0.75rem;font-size:0.75rem;">
+                        <div style="font-weight:800;color:var(--primary);margin-bottom:0.35rem;">Includes:</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Student Management</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Attendance System</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Fee Management</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> School Mini Website</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Online Admission Form</div>
+                                                                        <div style="color:var(--primary);font-weight:700;">+20 more</div>
+                                                                        <div style="color:var(--text-3);line-height:1.7;text-decoration:line-through;">✕ Multi-Campus Support</div>
+                                                <div style="color:var(--text-3);line-height:1.7;text-decoration:line-through;">✕ Priority Support</div>
+                                            </div>
+
+                    <div style="margin-top:0.75rem;background:#2563eb12;color:#2563eb;padding:0.4rem 0.75rem;border-radius:50px;text-align:center;font-size:0.75rem;font-weight:800;">
+                        2-Day Free Trial
+                    </div>
+                </div>
+                                <div class="plan-option " 
+                     onclick="selectPlan(this, 'complete')"
+                     style="border:2px solid var(--border); border-radius:var(--radius); padding:1.25rem; cursor:pointer; position:relative; transition:all 0.2s; background:var(--surface);">
+                    
+                                        <div style="position:absolute;top:-10px;right:12px;background:#0d9373;color:white;font-size:0.6rem;font-weight:800;padding:2px 10px;border-radius:50px;letter-spacing:0.1em;">POPULAR</div>
+                    
+                    <div style="font-weight:900;font-size:1rem;color:#0d9373;">Complete School &amp; College Package</div>
+                    <div style="font-size:0.75rem;color:var(--text-3);margin:2px 0 0.75rem;">PG to 12th / FSC / ICS / ICOM</div>
+                    
+                                        <div style="font-size:0.75rem;font-weight:700;color:var(--text-2);margin-bottom:0.4rem;">Starting from</div>
+                    <div style="font-size:1.4rem;font-weight:900;">Rs. 5,000<span style="font-size:0.75rem;font-weight:600;color:var(--text-3);">/month</span></div>
+                                        <div style="font-size:0.68rem;color:var(--text-3);margin-top:2px;">Up to Rs. 25,000/mo for 1500+ students</div>
+                                        
+                    <div style="margin-top:0.85rem;border-top:1px solid var(--border);padding-top:0.75rem;font-size:0.75rem;">
+                        <div style="font-weight:800;color:var(--primary);margin-bottom:0.35rem;">Includes:</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Student Management</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Attendance System</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Fee Management</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> School Mini Website</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Online Admission Form</div>
+                                                                        <div style="color:var(--primary);font-weight:700;">+29 more</div>
+                                                                    </div>
+
+                    <div style="margin-top:0.75rem;background:#0d937312;color:#0d9373;padding:0.4rem 0.75rem;border-radius:50px;text-align:center;font-size:0.75rem;font-weight:800;">
+                        2-Day Free Trial
+                    </div>
+                </div>
+                                <div class="plan-option " 
+                     onclick="selectPlan(this, 'enterprise')"
+                     style="border:2px solid var(--border); border-radius:var(--radius); padding:1.25rem; cursor:pointer; position:relative; transition:all 0.2s; background:var(--surface);">
+                    
+                    
+                    <div style="font-weight:900;font-size:1rem;color:#7c3aed;">Enterprise Package</div>
+                    <div style="font-size:0.75rem;color:var(--text-3);margin:2px 0 0.75rem;">1500+ students / Multi-Campus</div>
+                    
+                                        <div style="font-size:1.1rem;font-weight:900;">Custom Pricing</div>
+                    <div style="font-size:0.75rem;color:var(--text-3);">Contact us for quote</div>
+                    
+                    <div style="margin-top:0.85rem;border-top:1px solid var(--border);padding-top:0.75rem;font-size:0.75rem;">
+                        <div style="font-weight:800;color:var(--primary);margin-bottom:0.35rem;">Includes:</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Everything in Complete Package</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Dedicated Account Manager</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> Custom Integrations</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> White-Label Option</div>
+                                                <div style="color:var(--text-2);line-height:1.7;"><span style="color:var(--success);">✓</span> On-Site Training</div>
+                                                                        <div style="color:var(--primary);font-weight:700;">+1 more</div>
+                                                                    </div>
+
+                    <div style="margin-top:0.75rem;background:#7c3aed12;color:#7c3aed;padding:0.4rem 0.75rem;border-radius:50px;text-align:center;font-size:0.75rem;font-weight:800;">
+                        8-Day Free Trial
+                    </div>
+                </div>
+                            </div>
+
+            <div style="background:#ECFDF5;border:1px solid #A7F3D0;border-radius:var(--radius-sm);padding:1rem;font-size:0.82rem;color:#065F46;line-height:1.6;">
+                <strong>🎁 No payment required to start!</strong> Your free trial begins immediately upon registration. 
+                You can explore all features and upgrade anytime from your dashboard.
+            </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="form-actions">
+            <button type="button" class="btn btn-outline" id="prevBtn" onclick="prevStep()" style="display:none">
+                &larr; Back
+            </button>
+            <div></div>
+            <button type="button" class="btn btn-primary" id="nextBtn" onclick="nextStep()">
+                Continue &rarr;
+            </button>
+            <button type="submit" class="btn btn-primary" id="submitBtn" style="display:none">
+                Start Free Trial &rarr;
+            </button>
+        </div>
+    </form>
+
+    <div class="login-link">
+        Already registered? <a href="../auth/login.php">Login to your school dashboard</a>
+    </div>
+
+    </div>
+
+<script>
+let currentStep = 1;
+const totalSteps = 4;
+
+function selectPlan(el, slug) {
+    document.querySelectorAll('.plan-option').forEach(p => {
+        p.classList.remove('selected');
+        p.style.borderColor = 'var(--border)';
+        p.style.background = 'var(--surface)';
+    });
+    el.classList.add('selected');
+    el.style.borderColor = getComputedStyle(el.querySelector('[style*="font-weight:900"]')).color;
+    el.style.background = el.style.borderColor.replace(')', ',0.05)').replace('rgb', 'rgba');
+    document.getElementById('selectedPlanInput').value = slug;
+}
+
+function goStep(step) {
+    if (step > currentStep + 1) return;
+    currentStep = step;
+    updateUI();
+}
+
+function nextStep() {
+    if (currentStep < totalSteps) {
+        // Validate current step
+        const section = document.getElementById('step-' + currentStep);
+        const requiredInputs = section.querySelectorAll('[required]');
+        let valid = true;
+        requiredInputs.forEach(input => {
+            if (!input.value.trim()) {
+                input.style.borderColor = 'var(--error)';
+                valid = false;
+                setTimeout(() => input.style.borderColor = '', 2000);
+            }
+        });
+        if (!valid) return;
+
+        currentStep++;
+        updateUI();
+    }
+}
+
+function prevStep() {
+    if (currentStep > 1) {
+        currentStep--;
+        updateUI();
+    }
+}
+
+function updateUI() {
+    // Sections
+    document.querySelectorAll('.form-section').forEach(s => s.classList.remove('active'));
+    document.getElementById('step-' + currentStep).classList.add('active');
+
+    // Tabs
+    document.querySelectorAll('.step-tab').forEach(t => {
+        const step = parseInt(t.dataset.step);
+        t.classList.remove('active', 'completed');
+        if (step === currentStep) t.classList.add('active');
+        else if (step < currentStep) t.classList.add('completed');
+    });
+
+    // Buttons
+    document.getElementById('prevBtn').style.display = currentStep > 1 ? 'inline-flex' : 'none';
+    document.getElementById('nextBtn').style.display = currentStep < totalSteps ? 'inline-flex' : 'none';
+    document.getElementById('submitBtn').style.display = currentStep === totalSteps ? 'inline-flex' : 'none';
+}
+
+// Filter grade checkboxes based on school level
+function filterGradesByLevel(level) {
+    const maxSort = { 'middle': 8, 'high': 10, 'higher_secondary': 12, 'composite': 99 };
+    const max = maxSort[level] || 99;
+    document.querySelectorAll('.checkbox-pill[data-sort]').forEach(pill => {
+        const sort = parseInt(pill.dataset.sort) || 0;
+        if (sort > max) {
+            pill.style.display = 'none';
+            const cb = pill.querySelector('input[type="checkbox"]');
+            if (cb) { cb.checked = false; pill.classList.remove('checked'); }
+        } else {
+            pill.style.display = '';
+        }
+    });
+}
+
+// Run on page load to apply initial filter
+document.addEventListener('DOMContentLoaded', function() {
+    const sel = document.querySelector('select[name="school_level"]');
+    if (sel) filterGradesByLevel(sel.value);
+});
+</script>
+
+</body>
+</html>

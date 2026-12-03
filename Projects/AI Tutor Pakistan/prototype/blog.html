@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Study Tips, Exam Prep &amp; More | AI Tutor Pakistan</title>
+    <meta name="description" content="Read the latest study tips, exam preparation guides, and educational resources for Pakistani students on AI Tutor Pakistan blog.">
+        <meta property="og:title" content="Blog - Study Tips, Exam Prep &amp; More | AI Tutor Pakistan">
+    <meta property="og:description" content="Read the latest study tips, exam preparation guides, and educational resources for Pakistani students on AI Tutor Pakistan blog.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aitutorpk.com/blog/">
+    <link rel="canonical" href="blog.html">
+        <link rel="icon" type="image/x-icon" href="images/logo.jpg">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Analytics -->
+    
+        <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        :root{--primary:#0891B2;--primary-dark:#0e7490;--primary-light:#ecfeff;--navy:#0f172a;--gray-50:#f8fafc;--gray-100:#f1f5f9;--gray-200:#e2e8f0;--gray-400:#94a3b8;--gray-500:#64748b;--gray-600:#475569;--gray-800:#1e293b;--radius:12px;--radius-lg:16px;--shadow:0 1px 3px rgba(0,0,0,0.06),0 1px 2px rgba(0,0,0,0.04);--shadow-md:0 4px 12px rgba(0,0,0,0.08);--shadow-lg:0 12px 32px rgba(0,0,0,0.1)}
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:var(--gray-50);color:var(--navy);line-height:1.7}
+
+        .blog-nav{background:white;border-bottom:1px solid var(--gray-200);position:sticky;top:0;z-index:100;backdrop-filter:blur(12px)}
+        .blog-nav-inner{max-width:1200px;margin:0 auto;padding:0 1.5rem;display:flex;justify-content:space-between;align-items:center;height:64px}
+        .blog-nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:800;font-size:1.15rem}
+        .blog-nav-logo span{color:var(--primary)}
+        .blog-nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+        .blog-nav-links a{text-decoration:none;color:var(--gray-600);font-weight:500;font-size:0.9rem;transition:color 0.2s}
+        .blog-nav-links a:hover,.blog-nav-links a.active{color:var(--primary)}
+        .nav-home-btn{background:var(--primary);color:white!important;padding:8px 18px;border-radius:8px;font-weight:600}
+        .nav-home-btn:hover{background:var(--primary-dark)!important}
+        .nav-auth-btn{padding:8px 18px;border-radius:8px;font-weight:600;font-size:0.9rem}
+        .nav-login-btn{background:#059669;color:white!important}
+        .nav-login-btn:hover{background:#047857!important}
+        .nav-logout-btn{background:transparent;color:#dc2626!important;border:1.5px solid #fecaca;padding:7px 16px}
+        .nav-logout-btn:hover{background:#fef2f2!important}
+        .nav-user-name{color:var(--gray-500);font-size:0.85rem}
+
+        .blog-hero{background:linear-gradient(135deg,var(--navy) 0%,#1e3a5f 50%,var(--primary-dark) 100%);padding:60px 0 50px;text-align:center;position:relative;overflow:hidden}
+        .blog-hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='30' cy='30' r='1.5' fill='rgba(255,255,255,0.05)'/%3E%3C/svg%3E");pointer-events:none}
+        .blog-hero h1{color:white;font-size:2.4rem;font-weight:800;margin-bottom:10px;position:relative}
+        .blog-hero p{color:rgba(255,255,255,0.7);font-size:1.1rem;max-width:600px;margin:0 auto 24px;position:relative}
+
+        .search-bar{max-width:520px;margin:0 auto;position:relative}
+        .search-bar input{width:100%;padding:14px 50px 14px 20px;border:2px solid rgba(255,255,255,0.15);border-radius:50px;background:rgba(255,255,255,0.1);color:white;font-size:1rem;font-family:inherit;outline:none;transition:all 0.3s}
+        .search-bar input::placeholder{color:rgba(255,255,255,0.5)}
+        .search-bar input:focus{border-color:var(--primary);background:rgba(255,255,255,0.15)}
+        .search-bar button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:var(--primary);border:none;width:40px;height:40px;border-radius:50%;color:white;cursor:pointer;font-size:1rem}
+
+        .categories-strip{background:white;border-bottom:1px solid var(--gray-200);overflow-x:auto;-webkit-overflow-scrolling:touch}
+        .categories-strip::-webkit-scrollbar{display:none}
+        .categories-inner{max-width:1200px;margin:0 auto;padding:0 1.5rem;display:flex;gap:8px;align-items:center;min-height:56px}
+        .cat-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 16px;border-radius:50px;background:var(--gray-100);color:var(--gray-600);text-decoration:none;font-size:0.85rem;font-weight:500;white-space:nowrap;transition:all 0.2s;border:1.5px solid transparent}
+        .cat-chip:hover{background:var(--primary-light);color:var(--primary)}
+        .cat-chip.active{background:var(--primary);color:white;border-color:var(--primary)}
+        .cat-count{background:rgba(0,0,0,0.1);padding:1px 7px;border-radius:10px;font-size:0.75rem}
+        .cat-chip.active .cat-count{background:rgba(255,255,255,0.25)}
+
+        .blog-container{max-width:1200px;margin:0 auto;padding:2rem 1.5rem 4rem}
+        .blog-grid{display:grid;grid-template-columns:1fr 320px;gap:2.5rem}
+        .posts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:1.5rem}
+
+        .post-card{background:white;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);transition:all 0.3s;border:1px solid var(--gray-200)}
+        .post-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+        .post-card-img{width:100%;height:200px;object-fit:cover;display:block}
+        .post-card-img-placeholder{width:100%;height:200px;background:linear-gradient(135deg,var(--primary-light),#dbeafe);display:flex;align-items:center;justify-content:center;font-size:3rem;color:var(--primary)}
+        .post-card-body{padding:20px}
+        .post-card-meta{display:flex;align-items:center;gap:12px;margin-bottom:10px;font-size:0.8rem;color:var(--gray-500)}
+        .post-card-category{padding:3px 10px;border-radius:6px;font-size:0.75rem;font-weight:600;color:white;text-decoration:none}
+        .post-card h2{font-size:1.15rem;font-weight:700;margin-bottom:8px;line-height:1.4}
+        .post-card h2 a{text-decoration:none;color:var(--navy);transition:color 0.2s}
+        .post-card h2 a:hover{color:var(--primary)}
+        .post-card-excerpt{color:var(--gray-600);font-size:0.9rem;margin-bottom:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+        .post-card-footer{display:flex;justify-content:space-between;align-items:center;font-size:0.8rem;color:var(--gray-400)}
+        .post-card-author{display:flex;align-items:center;gap:6px}
+        .author-avatar-sm{width:24px;height:24px;border-radius:50%;background:var(--primary-light);display:flex;align-items:center;justify-content:center;font-size:0.7rem;color:var(--primary);font-weight:700}
+        .featured-badge{position:absolute;top:12px;left:12px;background:linear-gradient(135deg,#f59e0b,#d97706);color:white;padding:4px 10px;border-radius:6px;font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px}
+        .post-card-img-wrap{position:relative}
+
+        .sidebar{display:flex;flex-direction:column;gap:1.5rem}
+        .sidebar-widget{background:white;border-radius:var(--radius);padding:20px;border:1px solid var(--gray-200)}
+        .sidebar-widget h3{font-size:0.95rem;font-weight:700;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--primary-light);color:var(--navy)}
+        .sidebar-widget h3 i{color:var(--primary);margin-right:6px}
+        .tag-cloud{display:flex;flex-wrap:wrap;gap:6px}
+        .tag-cloud a{padding:4px 12px;background:var(--gray-100);border-radius:50px;font-size:0.8rem;color:var(--gray-600);text-decoration:none;transition:all 0.2s}
+        .tag-cloud a:hover{background:var(--primary);color:white}
+        .sidebar-cta{background:linear-gradient(135deg,var(--navy),var(--primary-dark));border:none;color:white;text-align:center}
+        .sidebar-cta h3{color:white;border-color:rgba(255,255,255,0.2)}
+        .sidebar-cta p{color:rgba(255,255,255,0.8);font-size:0.9rem;margin-bottom:15px}
+        .sidebar-cta-btn{display:inline-block;background:white;color:var(--primary);padding:10px 24px;border-radius:8px;font-weight:700;text-decoration:none;transition:all 0.2s}
+        .sidebar-cta-btn:hover{transform:scale(1.03);box-shadow:0 4px 15px rgba(0,0,0,0.2)}
+
+        .pagination{display:flex;justify-content:center;gap:6px;margin-top:2.5rem}
+        .pagination a,.pagination span{padding:8px 14px;border-radius:8px;text-decoration:none;font-size:0.9rem;font-weight:500;transition:all 0.2s}
+        .pagination a{background:white;color:var(--gray-600);border:1px solid var(--gray-200)}
+        .pagination a:hover{background:var(--primary-light);color:var(--primary);border-color:var(--primary)}
+        .pagination .current{background:var(--primary);color:white;border:1px solid var(--primary)}
+
+        .empty-state{text-align:center;padding:60px 20px;color:var(--gray-500)}
+        .empty-state i{font-size:3rem;margin-bottom:15px;color:var(--gray-400)}
+        .empty-state h3{font-size:1.2rem;margin-bottom:8px;color:var(--navy)}
+
+        .blog-footer{background:var(--navy);color:rgba(255,255,255,0.7);text-align:center;padding:24px;font-size:0.85rem}
+        .blog-footer a{color:var(--primary);text-decoration:none}
+
+        @media(max-width:968px){.blog-grid{grid-template-columns:1fr}.sidebar{order:-1}}
+        @media(max-width:640px){.posts-grid{grid-template-columns:1fr}.blog-hero h1{font-size:1.8rem}.blog-hero{padding:40px 20px 35px}.blog-nav-links .hide-mobile{display:none}}
+    </style>
+</head>
+<body>
+
+<nav class="blog-nav">
+    <div class="blog-nav-inner">
+        <a href="blog.html" class="blog-nav-logo">
+                                            <img src="images/logo.jpg" alt="Logo" style="height:32px;">
+                        AI Tutor <span>Blog</span>
+        </a>
+        <ul class="blog-nav-links">
+            <li class="hide-mobile"><a href="blog.html" class="active">Blog</a></li>
+            <li class="hide-mobile"><a href="blog.html">Study Tips</a></li>
+            <li class="hide-mobile"><a href="blog.html">Exam Prep</a></li>
+            <li><a href="index.html" class="nav-home-btn">← Main Site</a></li>
+                            <li><a href="login.html" class="nav-auth-btn nav-login-btn"><i class="fas fa-sign-in-alt"></i> Author Login</a></li>
+                    </ul>
+    </div>
+</nav>
+
+<section class="blog-hero">
+    <div style="max-width:1200px;margin:0 auto;padding:0 1.5rem;">
+        <h1>📚 AI Tutor Blog</h1>
+        <p>Study tips, exam guides, and educational resources for Pakistani students</p>
+        <form class="search-bar" action="index.html" method="GET">
+                        <input type="text" name="q" placeholder="Search articles..." value="">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+    </div>
+</section>
+
+<div class="categories-strip">
+    <div class="categories-inner">
+        <a href="blog.html" class="cat-chip active"><i class="fas fa-th-large"></i> All</a>
+                <a href="blog.html" class="cat-chip ">
+            <i class="fas fa-lightbulb"></i>
+            Study Tips            <span class="cat-count">1</span>
+        </a>
+                <a href="blog.html" class="cat-chip ">
+            <i class="fas fa-file-alt"></i>
+            Exam Preparation            <span class="cat-count">1</span>
+        </a>
+                <a href="blog.html" class="cat-chip ">
+            <i class="fas fa-book"></i>
+            Subject Guides            <span class="cat-count">1</span>
+        </a>
+                <a href="blog.html" class="cat-chip ">
+            <i class="fas fa-robot"></i>
+            Technology &amp; AI            <span class="cat-count">1</span>
+        </a>
+                <a href="blog.html" class="cat-chip ">
+            <i class="fas fa-graduation-cap"></i>
+            Career Guidance            <span class="cat-count">1</span>
+        </a>
+                <a href="blog.html" class="cat-chip ">
+            <i class="fas fa-newspaper"></i>
+            News &amp; Updates            <span class="cat-count">1</span>
+        </a>
+                <a href="blog.html" class="cat-chip ">
+            <i class="fas fa-users"></i>
+            Parent Resources            <span class="cat-count">0</span>
+        </a>
+            </div>
+</div>
+
+<div class="blog-container">
+    
+    <div class="blog-grid">
+        <div>
+                        <div class="posts-grid">
+                                <article class="post-card">
+                    <div class="post-card-img-wrap">
+                                                <div class="post-card-img-placeholder"><i class="fas fa-lightbulb"></i></div>
+                                                <span class="featured-badge">⭐ Featured</span>                    </div>
+                    <div class="post-card-body">
+                        <div class="post-card-meta">
+                                                        <a href="blog.html" class="post-card-category" style="background:#0891B2">Study Tips</a>
+                                                        <span><i class="far fa-clock"></i> 3 min read</span>
+                        </div>
+                        <h2><a href="post-1.html">10 Proven Study Techniques Every Pakistani Student Should Know</a></h2>
+                        <p class="post-card-excerpt">Discover scientifically-backed study methods that top Pakistani board exam achievers use to score 90%+ marks consistently.</p>
+                        <div class="post-card-footer">
+                            <div class="post-card-author">
+                                <div class="author-avatar-sm">A</div>
+                                AI Tutor Team                            </div>
+                            <span>May 09, 2026</span>
+                        </div>
+                    </div>
+                </article>
+                                <article class="post-card">
+                    <div class="post-card-img-wrap">
+                                                <div class="post-card-img-placeholder"><i class="fas fa-file-alt"></i></div>
+                                                <span class="featured-badge">⭐ Featured</span>                    </div>
+                    <div class="post-card-body">
+                        <div class="post-card-meta">
+                                                        <a href="blog.html" class="post-card-category" style="background:#059669">Exam Preparation</a>
+                                                        <span><i class="far fa-clock"></i> 7 min read</span>
+                        </div>
+                        <h2><a href="post-2.html">Board Exam 2026: Complete Preparation Strategy for Matric Students</a></h2>
+                        <p class="post-card-excerpt">A month-by-month preparation plan for matric students appearing in 2026 board exams across all Pakistani boards.</p>
+                        <div class="post-card-footer">
+                            <div class="post-card-author">
+                                <div class="author-avatar-sm">A</div>
+                                AI Tutor Team                            </div>
+                            <span>May 07, 2026</span>
+                        </div>
+                    </div>
+                </article>
+                                <article class="post-card">
+                    <div class="post-card-img-wrap">
+                                                <div class="post-card-img-placeholder"><i class="fas fa-book"></i></div>
+                                                                    </div>
+                    <div class="post-card-body">
+                        <div class="post-card-meta">
+                                                        <a href="blog.html" class="post-card-category" style="background:#7C3AED">Subject Guides</a>
+                                                        <span><i class="far fa-clock"></i> 9 min read</span>
+                        </div>
+                        <h2><a href="post-3.html">9th Class Physics — Chapter 1 to 9 Key Concepts Summary</a></h2>
+                        <p class="post-card-excerpt">Quick revision summaries of all 9 chapters of 9th class Physics covering key concepts, formulas, and important definitions for board exams.</p>
+                        <div class="post-card-footer">
+                            <div class="post-card-author">
+                                <div class="author-avatar-sm">A</div>
+                                AI Tutor Team                            </div>
+                            <span>May 05, 2026</span>
+                        </div>
+                    </div>
+                </article>
+                                <article class="post-card">
+                    <div class="post-card-img-wrap">
+                                                <div class="post-card-img-placeholder"><i class="fas fa-robot"></i></div>
+                                                                    </div>
+                    <div class="post-card-body">
+                        <div class="post-card-meta">
+                                                        <a href="blog.html" class="post-card-category" style="background:#DC2626">Technology &amp; AI</a>
+                                                        <span><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h2><a href="blog.html">How AI Tutoring is Revolutionizing Education in Pakistan</a></h2>
+                        <p class="post-card-excerpt">Discover how artificial intelligence is making quality education accessible to every Pakistani student, regardless of their location or economic background.</p>
+                        <div class="post-card-footer">
+                            <div class="post-card-author">
+                                <div class="author-avatar-sm">A</div>
+                                AI Tutor Team                            </div>
+                            <span>May 03, 2026</span>
+                        </div>
+                    </div>
+                </article>
+                                <article class="post-card">
+                    <div class="post-card-img-wrap">
+                                                <div class="post-card-img-placeholder"><i class="fas fa-graduation-cap"></i></div>
+                                                                    </div>
+                    <div class="post-card-body">
+                        <div class="post-card-meta">
+                                                        <a href="blog.html" class="post-card-category" style="background:#D97706">Career Guidance</a>
+                                                        <span><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <h2><a href="blog.html">Top 10 Career Paths After Matric in Pakistan — 2026 Guide</a></h2>
+                        <p class="post-card-excerpt">Confused about what to do after matric? Explore the top 10 career paths available to Pakistani students with salary ranges and required qualifications.</p>
+                        <div class="post-card-footer">
+                            <div class="post-card-author">
+                                <div class="author-avatar-sm">A</div>
+                                AI Tutor Team                            </div>
+                            <span>May 01, 2026</span>
+                        </div>
+                    </div>
+                </article>
+                                <article class="post-card">
+                    <div class="post-card-img-wrap">
+                                                <div class="post-card-img-placeholder"><i class="fas fa-newspaper"></i></div>
+                                                                    </div>
+                    <div class="post-card-body">
+                        <div class="post-card-meta">
+                                                        <a href="blog.html" class="post-card-category" style="background:#2563EB">News &amp; Updates</a>
+                                                        <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h2><a href="blog.html">AI Tutor Pakistan Launches Free Board Exam Practice Tests</a></h2>
+                        <p class="post-card-excerpt">AI Tutor Pakistan announces free AI-generated practice tests for all major Pakistani boards including FBISE, Punjab, Sindh, KPK, and Balochistan.</p>
+                        <div class="post-card-footer">
+                            <div class="post-card-author">
+                                <div class="author-avatar-sm">A</div>
+                                AI Tutor Team                            </div>
+                            <span>Apr 29, 2026</span>
+                        </div>
+                    </div>
+                </article>
+                            </div>
+
+                                </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3><i class="fas fa-folder"></i> Categories</h3>
+                                <a href="blog.html" style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;text-decoration:none;color:var(--gray-600);font-size:0.9rem;border-bottom:1px solid var(--gray-100);">
+                    <span><i class="fas fa-lightbulb" style="color:#0891B2;width:20px;"></i> Study Tips</span>
+                    <span style="background:var(--gray-100);padding:2px 8px;border-radius:10px;font-size:0.75rem;">1</span>
+                </a>
+                                <a href="blog.html" style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;text-decoration:none;color:var(--gray-600);font-size:0.9rem;border-bottom:1px solid var(--gray-100);">
+                    <span><i class="fas fa-file-alt" style="color:#059669;width:20px;"></i> Exam Preparation</span>
+                    <span style="background:var(--gray-100);padding:2px 8px;border-radius:10px;font-size:0.75rem;">1</span>
+                </a>
+                                <a href="blog.html" style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;text-decoration:none;color:var(--gray-600);font-size:0.9rem;border-bottom:1px solid var(--gray-100);">
+                    <span><i class="fas fa-book" style="color:#7C3AED;width:20px;"></i> Subject Guides</span>
+                    <span style="background:var(--gray-100);padding:2px 8px;border-radius:10px;font-size:0.75rem;">1</span>
+                </a>
+                                <a href="blog.html" style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;text-decoration:none;color:var(--gray-600);font-size:0.9rem;border-bottom:1px solid var(--gray-100);">
+                    <span><i class="fas fa-robot" style="color:#DC2626;width:20px;"></i> Technology &amp; AI</span>
+                    <span style="background:var(--gray-100);padding:2px 8px;border-radius:10px;font-size:0.75rem;">1</span>
+                </a>
+                                <a href="blog.html" style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;text-decoration:none;color:var(--gray-600);font-size:0.9rem;border-bottom:1px solid var(--gray-100);">
+                    <span><i class="fas fa-graduation-cap" style="color:#D97706;width:20px;"></i> Career Guidance</span>
+                    <span style="background:var(--gray-100);padding:2px 8px;border-radius:10px;font-size:0.75rem;">1</span>
+                </a>
+                                <a href="blog.html" style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;text-decoration:none;color:var(--gray-600);font-size:0.9rem;border-bottom:1px solid var(--gray-100);">
+                    <span><i class="fas fa-newspaper" style="color:#2563EB;width:20px;"></i> News &amp; Updates</span>
+                    <span style="background:var(--gray-100);padding:2px 8px;border-radius:10px;font-size:0.75rem;">1</span>
+                </a>
+                                <a href="blog.html" style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;text-decoration:none;color:var(--gray-600);font-size:0.9rem;border-bottom:1px solid var(--gray-100);">
+                    <span><i class="fas fa-users" style="color:#EC4899;width:20px;"></i> Parent Resources</span>
+                    <span style="background:var(--gray-100);padding:2px 8px;border-radius:10px;font-size:0.75rem;">0</span>
+                </a>
+                            </div>
+                        <div class="sidebar-widget sidebar-cta">
+                <h3>🎓 Start Learning Today</h3>
+                <p>Get AI-powered tutoring aligned with your Pakistani board syllabus!</p>
+                <a href="login.html" class="sidebar-cta-btn">Try Free →</a>
+            </div>
+        </aside>
+    </div>
+</div>
+
+<footer class="blog-footer">© 2026 <a href="index.html">AI Tutor Pakistan </a>. All Rights Reserved.</footer>
+
+<script src="assets/db.js"></script><script src="assets/portal.js"></script><script src="assets/bridge.js" data-page="blog"></script>
+</body>
+</html>
