@@ -175,3 +175,6 @@
 ## [2026-12-03] schema | New project: Utube Radar
 - Created `Projects/Utube Radar/` ([[ur-hot]], [[ur-index]], [[ur-log]]) for the UI/UX capture of utuberadar.com: [[ur-ui-ux-report]], [[ur-design-system]], gallery and scripts. Screenshots and videos are git-ignored.
 - Registered in [[msk-vault-map]], `Projects/CLAUDE.md`, [[brain-index]]; hot cache refreshed (also trimmed under the 600-word ceiling).
+
+## [2026-12-03] schema | Utube Radar is the owner's site
+- Owner confirmed ownership of utuberadar.com. Updated the project files, [[msk-vault-map]], `Projects/CLAUDE.md`, [[brain-index]]; hot cache refreshed.

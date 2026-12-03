@@ -28,7 +28,7 @@ Set up 22 Oct 2026. No sources ingested yet; inbox empty.
 - **StudioMirror By Studio404** ([[sm-hot|hot]]): office edition of the owner's InvoMirror Android-mirroring app, rebranded and unlocked; build in `%USERPROFILE%\StudioMirror\`.
 - **Klipr** ([[klipr-hot|hot]]): the owner's Windows desktop app turning long videos and streams into captioned vertical shorts.
 - **Real Estate & Developers** ([[fre-hot|hot]]): audit of Fareed Real Estate's web app done (49 bugs); reports not yet sent.
-- **Utube Radar** ([[ur-hot|hot]]): UI/UX capture of utuberadar.com with design system and 10 issues.
+- **Utube Radar** ([[ur-hot|hot]]): the owner's site utuberadar.com; UI/UX capture, design system and 10 issues (not yet fixed).
 - **AI OS Blueprint** ([[aios-hot|hot]]): Nick Milo's "AI OS"; this vault's AIOS layer came from its [[aios-msk-adoption-plan]].
 - **Hamzi Prompts** ([[Projects/Hamzi Prompts/wiki/hot|hot]]): hamziprompts.com prompt library, memberships, community, academy.
 - **Prompts Website** ([[Projects/Prompts Website/wiki/hot|hot]]): earlier general wiki plus the SoniPrompts / PromptsStudio rebuild.
@@ -38,7 +38,7 @@ Set up 22 Oct 2026. No sources ingested yet; inbox empty.
 - GitHub: Learn Core's product repo pushes on the next `MSK-SYNC-PUSH.cmd`.
 - Five new law files in Pakistan Legal Aid await the user's go-ahead.
 - AI OS adoption: fill the [BRACKETS] in [[msk-me]]; decide on a daily-brief layer and personal-notes area.
-- [[ur-hot|Utube Radar]]: whose site it is is not yet confirmed.
+- [[ur-hot|Utube Radar]]: fix the 10 reported issues.
 
 ## Recently changed
 - 3 Dec 2026: new project **Utube Radar** (UI/UX capture).

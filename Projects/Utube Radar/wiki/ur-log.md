@@ -9,3 +9,6 @@ Append only, newest at the bottom.
 
 ## [2026-12-03] schema | Project created
 - Added `CLAUDE.md`, `raw/`, `wiki/ur-hot.md`, `wiki/ur-index.md`, `wiki/ur-log.md`; capture output git-ignored; registered in the vault map, `Projects/CLAUDE.md`, brain index, hot cache and log.
+
+## [2026-12-03] note | Ownership confirmed
+- The owner confirmed utuberadar.com is their own site. Updated `CLAUDE.md` and [[ur-hot]].

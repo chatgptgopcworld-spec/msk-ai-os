@@ -6,9 +6,8 @@ word_budget: 500
 # Utube Radar: hot cache
 
 ## What this is
-Work on **Utube Radar** (https://utuberadar.com): free, researched YouTube niches plus paid Claude editing
+Work on **Utube Radar** (https://utuberadar.com), the owner's own site (confirmed 3 Dec 2026): free, researched YouTube niches plus paid Claude editing
 templates (PKR 1,500 each) and Premium Membership (PKR 6,500 for 4 months; bank transfer, Easypaisa, JazzCash).
-[Whose site this is is not yet confirmed.]
 
 ## Done so far (3 Dec 2026)
 - Full UI/UX capture of the public pages: 35 pages (14 niche, 11 template and the main pages) plus one filtered
@@ -32,4 +31,4 @@ glass cards, radar motif; evidence labels (Verified, Estimate, Editorial, Pendin
 - Not captured: signed-in screens, payment form, downloads, sign-in code step, `/admin/`.
 - Not tested: speed, screen reader, console errors.
 - No offline source mirror saved.
-- Issues not fixed or sent to anyone.
+- The 10 issues are not fixed yet. [Source code location not yet recorded.]

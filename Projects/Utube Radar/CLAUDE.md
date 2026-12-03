@@ -1,8 +1,8 @@
 # Utube Radar: project schema (inside MSK AI OS)
 
-**What this is:** work on **Utube Radar** (https://utuberadar.com), a site offering free YouTube niche research
+**What this is:** work on **Utube Radar**, the owner's own site (https://utuberadar.com), a site offering free YouTube niche research
 and paid Claude editing templates. The first job (2026-12-03) was a full UI/UX capture of its public pages.
-[Whose site this is (owner's, client's or a reference) is not yet confirmed.]
+The owner confirmed on 2026-12-03 that the site is theirs. [Where its source code lives is not yet recorded.]
 
 Paths are relative to this folder (`Documents\MSK AI OS\Projects\Utube Radar`). Nothing here is written
 outside it, except the registration lines the vault map asks for.
@@ -23,8 +23,8 @@ wiki/ur-log.md            Append-only log: "## [YYYY-MM-DD] op | Title".
 ```
 
 ## Rules
-1. **Read-only on the live site** unless the owner asks otherwise: no sign-in, no form submits, no purchases,
-   no `/admin/`.
+1. **Live site:** read-only unless the owner asks otherwise (no sign-in, form submits, purchases or `/admin/`).
+   Every change needs the owner's approval and a fresh backup first.
 2. **No source mirror** (the site's HTML, CSS, JS, fonts or images saved for offline use) without the owner's yes.
 3. **Don't mix projects:** nothing from other projects goes here, and nothing from here goes there.
 4. Truth first: report only what was captured or measured; unknowns stay in [BRACKETS].

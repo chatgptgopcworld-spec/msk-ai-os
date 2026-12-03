@@ -27,7 +27,7 @@ Catalogue of every wiki page. Updated on every ingest. Format per line: link to 
 - [[s404-hot]] — AI Automation - Studio-404: ICS Research Portal (Netlify site, Apps Script, Chrome extension, design rounds), files versioned from v1.0.0 (`Projects/AI Automation - Studio-404/`; [[s404-index|its index]])
 - [[sm-hot]] — StudioMirror By Studio404: the owner's office edition of InvoMirror (Invotic Android-mirroring app), rebranded and unlocked via a build toolkit (`Projects/StudioMirror By Studio404/`; [[sm-index|its index]])
 - [[fre-hot]] — Real Estate & Developers: client work for Fareed Real Estate & Developers; full audit and bug test of their business web app (`Projects/Real Estate & Developers/`; [[fre-index|its index]])
-- [[ur-hot]] — Utube Radar: UI/UX capture, design system and issue report for utuberadar.com (`Projects/Utube Radar/`; [[ur-index|its index]])
+- [[ur-hot]] — Utube Radar: UI/UX capture, design system and issue report for the owner's site utuberadar.com (`Projects/Utube Radar/`; [[ur-index|its index]])
 - [[klipr-hot]] — Klipr: the owner's own Windows desktop app that clips long videos and live streams into on-device vertical shorts (`Projects/Klipr/`; [[klipr-index|its index]])
 
 ## Topics

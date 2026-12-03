@@ -166,7 +166,7 @@ files refer to "rules 7-9".)
 | `Projects/StudioMirror By Studio404/` | The owner's office / non-commercial edition of InvoMirror (owner's Invotic app for mirroring many Android phones): rebrand + unlock build toolkit (built by reverse-engineering the shipped exe); runnable build lives outside the vault at `%USERPROFILE%\StudioMirror\` | its `CLAUDE.md`, then `wiki/sm-hot.md`, `wiki/sm-index.md` |
 | `Projects/Klipr/` | The owner's own Windows desktop app (brand KLIPR): turns long videos and live streams into on-device captioned vertical clips (Electron + React + Python FastAPI). The record only; app source is its own git repo outside the vault at `%USERPROFILE%\Downloads\Klipr\…\klipr-release` | its `CLAUDE.md`, then `wiki/hot.md`, `wiki/index.md` (own git repo since 2026-11-23, ignored here) |
 | `Projects/Real Estate & Developers/` | Client work for Fareed Real Estate & Developers (Lahore): full audit and bug test of their business web app (demo fareedestate-demo.pages.dev); reports in its `deliverables/audits/` | its `CLAUDE.md`, then `wiki/fre-hot.md`, `wiki/fre-index.md` |
-| `Projects/Utube Radar/` | utuberadar.com (YouTube niche research and Claude editing templates): UI/UX capture, design system and issue report in its `ui-ux/` | its `CLAUDE.md`, then `wiki/ur-hot.md`, `wiki/ur-index.md` |
+| `Projects/Utube Radar/` | The owner's site utuberadar.com (YouTube niche research and Claude editing templates): UI/UX capture, design system and issue report in its `ui-ux/` | its `CLAUDE.md`, then `wiki/ur-hot.md`, `wiki/ur-index.md` |
 | `Projects/AI OS Blueprint/` | Nick Milo's AI OS from 6 videos, starter kit, and the plan this map came from | its `CLAUDE.md`, then `wiki/aios-hot.md`, `wiki/aios-index.md` |
 
 ## 7. Current priorities
