@@ -178,3 +178,7 @@
 
 ## [2026-12-03] schema | Utube Radar is the owner's site
 - Owner confirmed ownership of utuberadar.com. Updated the project files, [[msk-vault-map]], `Projects/CLAUDE.md`, [[brain-index]]; hot cache refreshed.
+
+## [2026-12-04] schema | New project: Crypto Ebook
+- Created `Projects/Crypto Ebook/` ([[cx-hot]], [[cx-index]], [[cx-log]], [[cx-product]]) for the owner's paid ebook: 107-page Premium (black-gold) and Print editions, Excel toolkit, offline Command Center app, Field Manual, Pine indicator, sales kit and ZIP bundles. Generated PDFs and ZIPs are git-ignored.
+- Registered in [[msk-vault-map]] (table and rule 10 list, where Utube Radar was also added), `Projects/CLAUDE.md`, [[brain-index]]; hot cache refreshed.

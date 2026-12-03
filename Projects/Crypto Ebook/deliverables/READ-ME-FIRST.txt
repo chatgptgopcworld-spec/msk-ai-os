@@ -1,0 +1,59 @@
+ADVANCED CRYPTO TRADING: Premium Edition 2026
+SK Holdings
+==============================================
+
+Thank you for your purchase. Start with the Premium Edition PDF, then set up the tools.
+
+WHAT IS IN THIS FOLDER
+----------------------
+1. SK-Advanced-Crypto-Trading-Premium-Edition.pdf
+   The main book: 107 pages, black and gold. Best on a screen. The contents page and the
+   PDF bookmarks are clickable.
+
+2. SK-Advanced-Crypto-Trading-Print-Edition.pdf
+   The same book on white pages, for printing and writing notes.
+
+3. SK-Field-Manual-Printable.pdf
+   11 pages of cheat sheets, the signal scorecard, checklists and routines. Print it and keep
+   it beside your screen.
+
+4. SK-Trading-Toolkit.xlsx  (Excel 2016 or newer)
+   Open it and click "Enable Editing" if Excel asks. Start on the "Start Here" sheet.
+   Only type in the light-yellow input cells; everything else calculates by itself.
+   Sheets: Position Sizer, 3-Entry Planner, Signal Scorecard, Journal (200 rows),
+   Dashboard, Portfolio, Profit Planner. The 3 sample journal rows are hypothetical:
+   delete them when you add your own trades.
+
+5. SK-Command-Center.html
+   An offline app. Double-click it to open in Chrome, Edge, Safari or Firefox, on a computer
+   or a phone. It needs no internet and sends nothing anywhere. Your journal is saved only in
+   that browser on that device; use "Export CSV" to keep a backup.
+
+6. SK-3-Entry-Helper.pine  (TradingView indicator, free account is enough)
+   a) Open any chart on TradingView.
+   b) Open "Pine Editor" at the bottom of the screen and delete the example code.
+   c) Open this .pine file in Notepad (or TextEdit), copy everything, paste it in.
+   d) Click "Save", then "Add to chart".
+   It marks the RSI + Bollinger conditions from Module 11 (L1-L3 for longs, S1-S3 for shorts)
+   and can send alerts. It does not place trades.
+
+SUGGESTED ORDER
+---------------
+Day 1   Read "How to use this book", then Modules 1 and 2.
+Day 2+  One module a day. Answer the checkpoint quiz at the end of each module.
+Week 2  Set up the Excel toolkit or the Command Center and log every trade, even paper trades.
+Day 30  Follow the 30-day plan in the Pro Vault, then review your journal statistics.
+
+IMPORTANT
+---------
+Educational content only. Nothing here is financial advice or a recommendation to buy or sell
+any asset. Charts marked "illustrative" and all worked examples use hypothetical numbers.
+Crypto assets and leveraged derivatives are high risk and can lose all of their value.
+Check the law and tax rules where you live.
+
+Coin symbols and exchange names identify markets only and do not mean any exchange or
+project endorses this product.
+
+LICENCE
+-------
+One purchase licenses one reader. Please do not share, resell or post these files publicly.

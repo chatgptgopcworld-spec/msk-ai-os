@@ -1,6 +1,6 @@
 ---
 type: hot-cache
-updated: 2026-12-03
+updated: 2026-12-04
 word_budget: 500
 ---
 # Hot cache
@@ -29,6 +29,7 @@ Set up 22 Oct 2026. No sources ingested yet; inbox empty.
 - **Klipr** ([[klipr-hot|hot]]): the owner's Windows desktop app turning long videos and streams into captioned vertical shorts.
 - **Real Estate & Developers** ([[fre-hot|hot]]): audit of Fareed Real Estate's web app done (49 bugs); reports not yet sent.
 - **Utube Radar** ([[ur-hot|hot]]): the owner's site utuberadar.com; UI/UX capture, design system and 10 issues (not yet fixed).
+- **Crypto Ebook** ([[cx-hot|hot]]): the owner's paid ebook Advanced Crypto Trading (107 pages, black-gold) with five bonus tools and a sales kit; price and platform not chosen.
 - **AI OS Blueprint** ([[aios-hot|hot]]): Nick Milo's "AI OS"; this vault's AIOS layer came from its [[aios-msk-adoption-plan]].
 - **Hamzi Prompts** ([[Projects/Hamzi Prompts/wiki/hot|hot]]): hamziprompts.com prompt library, memberships, community, academy.
 - **Prompts Website** ([[Projects/Prompts Website/wiki/hot|hot]]): earlier general wiki plus the SoniPrompts / PromptsStudio rebuild.
@@ -39,10 +40,11 @@ Set up 22 Oct 2026. No sources ingested yet; inbox empty.
 - Five new law files in Pakistan Legal Aid await the user's go-ahead.
 - AI OS adoption: fill the [BRACKETS] in [[msk-me]]; decide on a daily-brief layer and personal-notes area.
 - [[ur-hot|Utube Radar]]: fix the 10 reported issues.
+- [[cx-hot|Crypto Ebook]]: compile the Pine indicator in TradingView once; confirm screenshot rights; pick price and platform.
 
 ## Recently changed
+- 4 Dec 2026: new project **Crypto Ebook** (premium ebook, five gifts, sales kit).
 - 3 Dec 2026: new project **Utube Radar** (UI/UX capture).
 - 3 Dec 2026: new project **Real Estate & Developers** (client audit; two reports).
 - 22 Nov 2026: new project **Klipr**.
 - 21 Nov 2026: new project **StudioMirror By Studio404**.
-- 17 Nov 2026: new projects **AI Automation - Studio-404**, **HR ICS (PWD) STUDIO 404**, **Moonshot Media**.

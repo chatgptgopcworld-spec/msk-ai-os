@@ -1,0 +1,6 @@
+__pycache__/
+build/book-*.html
+build/mockup.html
+# generated, large: rebuild with the build scripts (see CLAUDE.md)
+deliverables/*.pdf
+seller-kit/*.zip
