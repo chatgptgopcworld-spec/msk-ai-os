@@ -13,6 +13,10 @@ Rules of the vault apply (`AIOS/msk-vault-map.md`); work log entries are in `wik
   Entry `index.html` = original-style login (email containing admin/school, teacher, board, parent, student opens that portal;
   no password check); `roles.html` = portal picker; `register.html`, `signup.html`, `forgot.html` save to localStorage only.
   These five root pages are hand-made (not built by `build_portal.py`): keep them when rebuilding.
+- Colour themes: in `tools/portal-local.js` (5 schemes + 🎨 switcher, `?atp_theme=<name>` preview; `themes.html` compares them).
+- WordPress: `python tools/build_wp_zip.py portal-site deliverables/aitutor-portal-wordpress-PRIVATE-<date>.zip` makes a plugin
+  (`tools/wp-plugin/atp-portal-copy/`) that serves the copy at /portal-copy/ to logged-in users with `view_atp_portal` only.
+  The engine works from any sub-folder (BASE path). Netlify security headers: `portal-site/_headers`.
 - Captured live pages: `source-mirror/portals/<role>` (+ `-extra`, `-ajax` bundles). Helper lists: `tools/crawl_list.py`, `tools/ajax_list.py`.
 - Local preview: `.claude/launch.json` → `aitutor-prototype` (5199), `aitutor-portal-real` (5200).
 

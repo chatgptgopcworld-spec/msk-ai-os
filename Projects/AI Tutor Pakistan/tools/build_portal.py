@@ -71,6 +71,8 @@ def fix_links(html, page_url, page_site_path):
     # printed staff QR images encode the live link too: encode the private copy's page instead
     html = re.sub(r'https%3A%2F%2F(?:www\.)?aitutorpk\.com%2Fschool%2Fstaff_qr_checkin\.php[^"\'&]*',
                   urllib.parse.quote('https://institute-portal-pk.netlify.app/teacher/school/staff_qr_checkin.html', safe=''), html)
+    # no service worker in the copy: drop the PWA install script and manifest
+    html = re.sub(r'<script src="/pwa/pwa-install\.js"></script>|<link rel="manifest" href="/pwa/manifest\.json">', '', html)
     html = re.sub(r'\b(src|href|action)=(["\'])([^"\']*)\2', sub, html)
     head = (f'<script src="{rel("/_local/variants-" + ROLE + ".js", page_site_path)}"></script>'
             f'<script src="{rel("/_local/portal-local.js", page_site_path)}"></script>')

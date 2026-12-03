@@ -6,12 +6,24 @@
    - save/update/settings forms keep their values
    Server AJAX calls get an empty "ok" reply so pages don't break. */
 (function () {
-  const PAGE = location.pathname;
+  // the copy may live in a sub-folder (e.g. WordPress /portal-copy/): BASE is that folder, '' at a site root
+  const BASE = new URL('..', document.currentScript ? document.currentScript.src : location.href).pathname.replace(/\/$/, '');
+  const strip = p => BASE && p.startsWith(BASE + '/') ? p.slice(BASE.length) : p;
+  window.ATP_BASE = BASE;
+  // root paths in the captured pages (/uploads/..., /pwa/...) -> inside BASE when the copy lives in a sub-folder
+  const fixUrl = u => (BASE && typeof u === 'string' && u[0] === '/' && u[1] !== '/' && !u.startsWith(BASE + '/')) ? BASE + u : u;
+  if (BASE) {
+    const fixEl = el => { for (const at of ['src', 'href', 'action', 'poster']) { const v = el.getAttribute && el.getAttribute(at); if (v && fixUrl(v) !== v) el.setAttribute(at, fixUrl(v)); } };
+    new MutationObserver(ms => ms.forEach(m => { if (m.type === 'attributes') fixEl(m.target); else m.addedNodes.forEach(n => { if (n.nodeType === 1) { fixEl(n); n.querySelectorAll && n.querySelectorAll('[src],[href],[action],[poster]').forEach(fixEl); } }); }))
+      .observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['src', 'href', 'action', 'poster'] });
+    const xo = XMLHttpRequest.prototype.open; XMLHttpRequest.prototype.open = function (m, u, ...r) { return xo.call(this, m, fixUrl(String(u)), ...r); };
+  }
+  const PAGE = strip(location.pathname);
   // a link with a query (e.g. ?child=89) -> the captured page for that query
   if (location.search) {
     const q = [...new URLSearchParams(location.search)].filter(([, v]) => v !== '').sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : (a[1] < b[1] ? -1 : 1));
     const f = ((window.ATP_VARIANTS || {})[PAGE] || {})[new URLSearchParams(q).toString()];
-    if (f && f !== PAGE) { location.replace(f + location.hash); return; }
+    if (f && f !== PAGE) { location.replace(BASE + f + location.hash); return; }
   }
   const KEY = 'atp_portal_ops';
   const all = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
@@ -32,20 +44,21 @@
   // a site URL (/teacher/school/pages/x.html) -> the live URL key (/school/pages/x.php?sorted-query)
   function liveKey(u) {
     const x = new URL(u, location.href);
-    let path = x.pathname;
+    let path = strip(x.pathname);
     if (window.ATP_ROLE && path.startsWith('/' + window.ATP_ROLE + '/')) path = path.slice(window.ATP_ROLE.length + 1);
     path = path.replace(/\.html$/, '.php');
     const q = [...x.searchParams.entries()].filter(([, v]) => v !== '').sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] < b[1] ? -1 : 1);
     return path + '?' + new URLSearchParams(q).toString();
   }
   window.fetch = function (u, o) {
+    if (typeof u === 'string') u = fixUrl(u);
     const s = String(u && u.url || u);
     const method = String((o && o.method) || (u && u.method) || 'GET').toUpperCase();
     const isServer = /\.php(\?|$)|^\?ajax|ajax=|ajax_action=/.test(s) || /aitutorpk\.com/.test(s);
     // any other POST from a page goes to its PHP server (external sites excepted)
     const isPost = method !== 'GET' && !/^https?:\/\/(?!(www\.)?aitutorpk)/.test(s);
     if (isServer || isPost) {
-      const rec = method === 'GET' && (window.ATP_AJAX || {})[liveKey(s.replace(/^https?:\/\/(www\.)?aitutorpk\.com/, location.origin + '/' + (window.ATP_ROLE || '')))];
+      const rec = method === 'GET' && (window.ATP_AJAX || {})[liveKey(s.replace(/^https?:\/\/(www\.)?aitutorpk\.com/, location.origin + BASE + '/' + (window.ATP_ROLE || '')))];
       let rec2 = rec || null;
       if (rec2 == null && method === 'POST' && o && typeof o.body === 'string') {
         const q = [...new URLSearchParams(o.body)].filter(([, v]) => v !== '').sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : (a[1] < b[1] ? -1 : 1));
@@ -161,7 +174,7 @@
   const norm = v => v.toLowerCase().replace(/\s*-\s*/g, '-').replace(/\s+/g, ' ');
   function variantFor(form) {
     const V = window.ATP_VARIANTS || {};
-    const path = new URL(form.getAttribute('action') || location.pathname, location.href).pathname;
+    const path = strip(new URL(form.getAttribute('action') || location.pathname, location.href).pathname);
     const table = V[path]; if (!table) return null;
     const mine = [...new FormData(form).entries()].filter(([, v]) => typeof v === 'string' && v !== '');
     const has = new Set(mine.map(([k, v]) => k + '=' + v));
@@ -175,7 +188,7 @@
   }
   function filter(form) {
     const jump = variantFor(form);
-    if (jump && jump !== location.pathname) { location.href = jump; return; }
+    if (jump && jump !== PAGE) { location.href = BASE + jump; return; }
     const terms = [];
     [...form.elements].forEach(el => {
       if (!el.name || el.type === 'hidden' || el.type === 'submit') return;
@@ -241,4 +254,46 @@
     const a = e.target.closest('a[href]'); if (!a) return;
     if (/logout\.(php|html)/.test(a.getAttribute('href'))) { e.preventDefault(); toast('This is a copy: logout is disabled here'); }
   }, true);
+})();
+
+/* Colour themes: the portal's own teal/blue colours are swapped for the chosen scheme (saved in this browser).
+   A small palette button (bottom-left, top window only) switches between them. */
+(function () {
+  const THEMES = {
+    original: null,
+    indigo:  { name: 'Brand Indigo',  main: '#3741AA', dark: '#2A3290', light: '#6366F1', pale: '#C7D2FE', bg: '#EEF2FF', rgb: '55,65,170' },
+    purple:  { name: 'Royal Purple',  main: '#7C3AED', dark: '#5B21B6', light: '#A78BFA', pale: '#DDD6FE', bg: '#F5F3FF', rgb: '124,58,237' },
+    rose:    { name: 'Rose',          main: '#BE123C', dark: '#9F1239', light: '#F43F5E', pale: '#FECDD3', bg: '#FFF1F2', rgb: '190,18,60' },
+    sunset:  { name: 'Sunset Orange', main: '#C2410C', dark: '#9A3412', light: '#F97316', pale: '#FED7AA', bg: '#FFF7ED', rgb: '194,65,12' },
+    slate:   { name: 'Midnight Slate',main: '#1E293B', dark: '#0F172A', light: '#475569', pale: '#CBD5E1', bg: '#F1F5F9', rgb: '30,41,59' },
+  };
+  const ORIG = { '#0F766E': 'main', '#2563EB': 'main', '#0D5D56': 'dark', '#0B5D56': 'dark', '#115E59': 'dark', '#1D4ED8': 'dark', '#1E40AF': 'dark',
+    '#0D9488': 'light', '#14B8A6': 'light', '#3B82F6': 'light', '#60A5FA': 'light', '#99F6E4': 'pale', '#5EEAD4': 'pale', '#CCFBF1': 'pale', '#DBEAFE': 'pale',
+    '#F0FDFA': 'bg', '#EFF6FF': 'bg' };
+  // preview: ?atp_theme=<name> on this page or any parent frame wins over the saved choice
+  let hk = null; try { for (let w = window; w; w = w === w.parent ? null : w.parent) { const m = w.location.search.match(/atp_theme=(\w+)/); if (m) { hk = m[1]; break; } } } catch (e) {}
+  const key = (hk in THEMES && hk) || localStorage.getItem('atp_theme') || 'original', T = THEMES[key];
+  const RE = new RegExp(Object.keys(ORIG).join('|') + '|15, ?118, ?110|37, ?99, ?235', 'gi');
+  const swap = s => s.replace(RE, m => m[0] === '#' ? T[ORIG[m.toUpperCase()]] : T.rgb);
+  function apply() {
+    if (!T) return;
+    document.querySelectorAll('style').forEach(st => { if (!st.dataset.atpT) { st.textContent = swap(st.textContent); st.dataset.atpT = 1; } });
+    document.querySelectorAll('[style]').forEach(el => { const v = el.getAttribute('style'); if (RE.test(v)) { RE.lastIndex = 0; el.setAttribute('style', swap(v)); } RE.lastIndex = 0; });
+    document.querySelectorAll('link[rel=stylesheet]').forEach(l => {
+      if (l.dataset.atpT || !l.href.startsWith(location.origin)) return; l.dataset.atpT = 1;
+      fetch(l.href).then(r => r.text()).then(c => { const st = document.createElement('style'); st.dataset.atpT = 1; st.textContent = swap(c); l.after(st); l.disabled = true; });
+    });
+  }
+  if (T) { document.addEventListener('DOMContentLoaded', apply); if (document.readyState !== 'loading') apply(); new MutationObserver(() => apply()).observe(document.documentElement, { childList: true, subtree: true }); }
+  if (window.top !== window || /atp_theme=/.test(location.search)) return;
+  document.addEventListener('DOMContentLoaded', () => {
+    const b = document.createElement('div');
+    b.innerHTML = '<button title="Colour theme" style="width:44px;height:44px;border-radius:50%;border:none;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.2);font-size:20px;cursor:pointer">🎨</button>'
+      + '<div style="display:none;position:absolute;bottom:52px;left:0;background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:8px;min-width:190px;font:600 13px sans-serif">'
+      + Object.entries(THEMES).map(([k, t]) => `<div data-k="${k}" style="display:flex;gap:10px;align-items:center;padding:8px;border-radius:8px;cursor:pointer;${k === key ? 'background:#F1F5F9' : ''}"><span style="width:18px;height:18px;border-radius:50%;background:${t ? t.main : 'linear-gradient(135deg,#0F766E 50%,#2563EB 50%)'}"></span>${t ? t.name : 'Original'}</div>`).join('') + '</div>';
+    b.style.cssText = 'position:fixed;left:16px;bottom:16px;z-index:2147483647';
+    b.firstChild.onclick = () => { const m = b.lastChild; m.style.display = m.style.display === 'none' ? 'block' : 'none'; };
+    b.lastChild.onclick = e => { const d = e.target.closest('[data-k]'); if (d) { localStorage.setItem('atp_theme', d.dataset.k); location.reload(); } };
+    document.body.appendChild(b);
+  });
 })();
