@@ -96,9 +96,16 @@
     },
     "hiring-forms/webapp/netlify-site/index.html": {
       "name": "deliverables/netlify-site/ICS-Netlify-Apply-Page.html",
-      "version": "1.0.0",
-      "sha256": "a28e454d74cb9d89a5ee6a25d2e06adf30cb3af5821ae260f9a68b109a348ff0",
-      "updated": "2026-11-17"
+      "version": "1.0.1",
+      "sha256": "89cfd1556fc8cf126d64929b1cc1475c84316e3b52d5b26233daa58856dadb51",
+      "updated": "2026-12-06",
+      "history": [
+        {
+          "version": "1.0.0",
+          "sha256": "a28e454d74cb9d89a5ee6a25d2e06adf30cb3af5821ae260f9a68b109a348ff0",
+          "updated": "2026-11-17"
+        }
+      ]
     },
     "hiring-forms/webapp/netlify-site/eval.html": {
       "name": "deliverables/netlify-site/ICS-Netlify-Eval-Page.html",
