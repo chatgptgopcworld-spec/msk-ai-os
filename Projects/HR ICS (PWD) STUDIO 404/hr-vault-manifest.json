@@ -45,8 +45,8 @@
     },
     "hiring-forms/webapp/Code.gs": {
       "name": "deliverables/apps-script/ICS-Apps-Script-Code.gs",
-      "version": "1.2.0",
-      "sha256": "85ee6e1a91e0332a9c7063c33c3c20d4e7482e6106dee7dba3046194dbd5da40",
+      "version": "1.2.1",
+      "sha256": "6d34ed8e3f525701703d2c420d10c906088c67fc3f654f5c5074550c87145b7b",
       "updated": "2026-12-06",
       "history": [
         {
@@ -63,6 +63,11 @@
           "version": "1.1.1",
           "sha256": "7c2a2d8016d0b9b44ab56e0a78c26d2626a732e167a411538d4da348a44d9ff8",
           "updated": "2026-11-17"
+        },
+        {
+          "version": "1.2.0",
+          "sha256": "85ee6e1a91e0332a9c7063c33c3c20d4e7482e6106dee7dba3046194dbd5da40",
+          "updated": "2026-12-06"
         }
       ]
     },
