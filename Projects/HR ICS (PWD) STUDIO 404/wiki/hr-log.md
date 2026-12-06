@@ -18,3 +18,4 @@ status: active
 - 2026-12-03: Rental deed (blank form) edited for the institute premises: Business ticked, clause 7 "except as allowed in Clause 17", new clause 17 (owner allows "ICS (PWD) Studio 404" training institute + signboard). Original layout kept. File in `private/rental-deed/` (not in git), script `make_deed.py`.
 
 - 2026-12-06: Instant new-applicant alerts added to Apps Script (CallMeBot WhatsApp + ntfy push); memory updated.
+- 2026-12-06: Interview reminder message shortened (confirm link + CNIC line removed) in Code.gs and staff.html; netlify zip rebuilt.
