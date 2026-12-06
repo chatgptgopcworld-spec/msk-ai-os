@@ -16,3 +16,5 @@ status: active
 - 2026-11-17 16:10: Restored yesterday's live Netlify pages (remarks/sections), re-added reminder + RSVP, reason + next-time required. Apps Script v11.
 - 2026-12-02: Staff page v1.1.2: Pending ab alag status (Waiting se alag tab/count); interview date ab Pakistan time ke hisaab se aaj ki date, raat 3 AM par agla din.
 - 2026-12-03: Rental deed (blank form) edited for the institute premises: Business ticked, clause 7 "except as allowed in Clause 17", new clause 17 (owner allows "ICS (PWD) Studio 404" training institute + signboard). Original layout kept. File in `private/rental-deed/` (not in git), script `make_deed.py`.
+
+- 2026-12-06: Instant new-applicant alerts added to Apps Script (CallMeBot WhatsApp + ntfy push); memory updated.
