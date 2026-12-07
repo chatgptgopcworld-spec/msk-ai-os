@@ -134,3 +134,13 @@ Append only, newest at the bottom.
   the real login form. Proof: `source-mirror/hunarmand-courses.jpg`, `hunarmand-login.jpg`.
 - Mirror now 84 files, ~16.6 MB. Static front-end only (login/apply have no live backend). Folder name
   stays `hunarmand-homepage/` though it now serves the whole site.
+
+## [2026-12-08] check | CNIC Student Record Search verified in the copy
+- Owner asked to confirm the `/cnic-search` (Student Record Search) page works the same in the copy.
+  Searched a test CNIC on the local copy: the page renders pixel-identical to production (same Jost/Poppins
+  fonts, sizes, table layout, green/amber/blue status badges) and returned the correct record.
+- **Why it works:** the build's API host is hard-coded to `https://backend.hunarmandpunjab.org.pk`, so the
+  copy's dynamic features call the real backend. Read features (CNIC search) work live from the copy.
+- **Caveat recorded in the copy's README:** write actions (login, apply, register, fee) from the copy also
+  hit the **real production backend/DB** — repoint that URL to staging/mock to make the copy safe/standalone.
+- No personal data saved to the repo (rule 2): the searched record was viewed only, not stored or committed.

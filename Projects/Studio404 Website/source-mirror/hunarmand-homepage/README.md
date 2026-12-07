@@ -40,6 +40,12 @@ directly — inner pages must be reached by clicking, not by typing the URL.)
 - The page content lives inside the React bundle (`main.js`), so editing text means editing
   that build. For an easy-to-edit plain-HTML version instead, see the rebuilds in
   `../../prototypes/`.
-- Every page's bundled images were downloaded, so all public pages render. Pages that need a
-  live backend (login/apply submissions, dynamic candidate data) will not have a working API —
-  this is a static front-end copy.
+- Every page's bundled images were downloaded, so all public pages render.
+- **The copy talks to the site's real backend** at `https://backend.hunarmandpunjab.org.pk`
+  (the API host is hard-coded in `main.js`). So dynamic, read-only features work live from the
+  copy — e.g. the CNIC **Student Record Search** returns the real record, pixel-identical to
+  production (verified 2026-12-08).
+- **Warning:** because of that, **write** actions from this copy — Candidate Login, Apply Now,
+  Register, fee/challan steps — also hit the **real production backend and database**. Do not
+  submit real or test data from this copy unless you intend it to land in production. To make the
+  copy safe/standalone, repoint that backend URL in `main.js` to a staging API or a mock.
