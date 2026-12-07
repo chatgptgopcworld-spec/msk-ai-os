@@ -21,3 +21,15 @@ Append only, newest at the bottom.
   - all other sections are identical
 - Corrected the report: the stats are a 2 s count-up on scroll, not static. While blank they leave the band 72px short, so the page jumps.
 - Added section 12 and problems 12–14 (including the site's Cloudflare 525 outage seen during the study) to [[s4w-hunarmand-homepage-study]]. Saved 6 `hp-out-*` screenshots.
+
+## [2026-12-08] study | Hunarmand Punjab homepage, gap-fill
+- Filled the 7 gaps the owner asked about, logged out in the built-in browser. The owner's Chrome was left untouched. Everything is in section 13 of [[s4w-hunarmand-homepage-study]]:
+  - **13.1:** each of the 5 hero banners, with file size and content. All are 1600×662.
+  - **13.2:** spacing for every section.
+  - **13.3:** scrolling and layering.
+  - **13.4:** keyboard and focus. There are 107 tab stops and no custom focus ring.
+  - **13.5:** layouts at 375, 768, 1024, 1280, 1440, 1920 and 2560 px.
+  - **13.6:** speed. LCP is about 1.0 s. CLS is 0.36 (poor), caused by the hero slider.
+  - **13.7:** automated accessibility. Brand green on white is 3.83:1 and fails AA.
+- The PageSpeed Insights API was rate-limited (429), so the speed figures were measured in the page with PerformanceObserver. No real screen reader was used.
+- Added problems 15–21 to section 10 and pointers in 4.3. Saved 8 more screenshots: `hp-hero-1..5`, `hp-tab-768-top`, `hp-tab-1024-steps` and `hp-wide-2560-top` (28 in all).

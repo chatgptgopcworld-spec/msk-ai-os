@@ -176,6 +176,8 @@ Mostly Bootstrap's (576 / 768 / 992 / 1200 / 1400), plus many one-off custom one
   - UAN 03-111-133-053 and the website URL in a green pill strip
 - Alt texts are just "Hero 1" … "Hero 5".
 - **Banner art style:** soft photo background, white/orange rounded photo frames, green brand block, orange highlight words.
+- The content, file size and faults of each banner are in **section 13.1**. Heights at every screen width are in **13.5**.
+- **Layout jump:** the slider starts 24px tall before the image loads, which causes the page's biggest layout shift (**13.6**).
 
 ### 4.4 About panel (`hp-desk-01/02`)
 - Green #079560 block, 1296×339, **top corners rounded 50px**, 50px top/bottom padding.
@@ -419,6 +421,23 @@ No image has `loading="lazy"` and none uses `srcset`.
 12. **Layout jump from the stats count-up.** The band grows by 72px when the numbers appear. Reserve the space (for example a fixed height, or start the numbers at "0") so nothing moves.
 13. **Confusing logged-out phone menu.** It shows "Candidate Login" (`/login`) and "Candidate Portal" (`/admission-result`) next to each other. They read as the same thing.
 14. **Unreliable hosting.** During the study the site timed out for 20+ s once and returned a Cloudflare **525 error** (SSL handshake failed between Cloudflare and its server) once, before loading on a retry.
+15. **Hero layout shift (CLS 0.36, "poor").** The slider has no reserved height (13.6).
+16. **Low contrast brand green.** White on #079560 and green text on white are both 3.83:1, which fails WCAG AA for normal text (13.7).
+17. **Weak keyboard access.**
+    - No custom focus ring.
+    - Video thumbnails can't be reached by keyboard.
+    - Hidden buttons take focus.
+    - 14 hidden iframe copies sit in the tab order (13.4).
+18. **Weak structure for screen readers.**
+    - No `main`/`footer` landmarks.
+    - The heading outline starts at H4.
+    - 15 icon buttons and links have no name.
+    - Alt texts like "Hero 1" (13.7).
+19. **No reduced-motion support** for the marquee, particles, sliders, reveal and count-up.
+20. **Layout gaps between sizes.**
+    - Tablet: 680px-wide single cards; 3+3+2 tiles; 4+2 steps at 1024.
+    - Large screens: hero 1053px tall at 2560, and a stats row wider than the rest of the content (13.5).
+21. **Banner mistakes.** The wrong domain (.pk instead of .org.pk) and "Scolarship" are baked into the images (13.1).
 
 ---
 
@@ -476,3 +495,177 @@ There are no popups or modals in either state.
 - A **site-wide ticker for logged-out visitors** is a cheap way to show a trust message (an endorsement or an admissions deadline). Keep it slow and pausable, and use live text, not images.
 - **Swap the top bar by state:** a promo for visitors, a personal alert for signed-in users. Show the alert on phones as well, unlike this site.
 - Use **one clear sign-in entry point** in each state, not both "Login" and "Portal".
+
+---
+
+## 13. Gap-fill: every remaining homepage detail
+
+Measured on 2026-12-08 in the Claude app's built-in browser (logged out; the homepage is the same in both states apart from section 12). Desktop measurements use the same 1724×1215 window as sections 1–11.
+
+### 13.1 The 5 hero banners
+
+All banners are JPEGs, **1600×662**, last changed **7 Dec 2026**, cached for 4 hours (`max-age=14400`). Files: `/images/IMG_9821…9825.JPG.jpeg` (the double extension is the site's own).
+
+Screenshots: `hp-hero-1…5`.
+
+| # | File · size | Alt | What it shows |
+|---|---|---|---|
+| 1 | IMG_9821 · 248 KB | "Hero 1" | Orange Urdu headline "ای لرننگ سے پہلی کمائی تک" ("from e-learning to first earning") + "Hunarmand **Punjab Scholarship** Winners". A crowd of about 30 winners, young men on the left and young women on the right, around a green scholarship card, a green e-bike and a solar panel, in front of Minar-e-Pakistan. |
+| 2 | IMG_9822 · 221 KB | "Hero 2" | Orange Urdu headline "ہنر سے کامیابی تک" ("from skill to success") + Urdu sub-line ("every skill learned is a new step towards success"). 11 orange-framed photos from the Brain-a-thon prize ceremony (winners holding bags and scholarship cards). |
+| 3 | IMG_9823 · 201 KB | "Hero 3" | "MEET **NIMRA** CHAUDHRY" (green + orange), an orange "WON E-BIKE" circle, the e-bike on the left, the winner holding a giant green key, and "EMPOWERED **WOMEN**, STRONGER **PAKISTAN**" with a short line about women's opportunities. |
+| 4 | IMG_9824 · 189 KB | "Hero 4" | "MEET **ADEEL AHMAD**": learned penetration testing and web hacking and scored over 90%. Has a roll-number badge, a white "WON E-BIKE" card, an Urdu text box and the e-bike on the right. |
+| 5 | IMG_9825 · 220 KB | "Hero 5" | "MEET **FARAZ AHMAD**": SEO skills helped him close a deal. "DEAL CLOSED · **PKR 90,000**" in an orange pill. "Merit Based **Scolarship** Card (E-Bikes, Laptops, Solar Scheme etc)". Green Urdu box. Card, solar panel and e-bike in front. |
+
+**Shared banner template:**
+- Hunarmand Punjab logo at top-left.
+- Pale sky background with faded Lahore monuments (Minar-e-Pakistan, Badshahi Mosque).
+- Headline split into **green (#079560-like) + orange** words.
+- Winner cut-outs with a white outline.
+- A **bottom-centre green pill** showing "UAN-03-111-133-053 | hunarmandpunjab.pk".
+
+**Banner faults:**
+- They print the web address as **hunarmandpunjab.pk**, but the site lives on **.org.pk**.
+- Banner 5 spells "**Scolarship**".
+- Two banners show students' roll numbers.
+
+**Order:** the slider starts on banner 1 and loops 1→5. It is the same for every visitor.
+
+### 13.2 Spacing inside every section (desktop)
+
+Content column = 1296px (1320 container − 2×12px padding), starting 207px from the left edge.
+
+| Section | Outer spacing | Inside, top → bottom |
+|---|---|---|
+| Top bar (marquee) | 42px tall, 5px top/bottom padding | — |
+| Header | 67px tall | Logo/links/buttons centred vertically (≈11px above, 12px below) |
+| Hero | 0 gap above and below | Image fills the full height |
+| About panel | 48px margin above the panel | 50px top padding → pill (31px tall) → **20px** → paragraph (168px) → 50px bottom padding |
+| Video card | Overlaps the panel by 10px; 20px inside padding | Main video 917×600 · **32px** gap · playlist 229px wide; playlist title → list 16px; thumbnails **12px** apart |
+| Scholarship benefits | 48px top/bottom padding (+48px extra at the bottom from the row) | H2 → **8px** → paragraph → **16px** → cards; card gap **24px** |
+| Build Your Future | 24px above, 48px below | Text column vertically centred against the 636px image. Badge (60px) → **8px** → H1 (120px) → **8px** → paragraph → **16px** → buttons; buttons **24px** apart |
+| Courses Category | 48px top/bottom (grey band) | Pill → **20px** → H2 → **16px** → tiles; tile gap **24px** both ways |
+| Our Courses | ≈85px top/bottom (5% of width) | Pill → **64px** (row padding) → H2 → **8px** → paragraph → **64px** → cards; card gap **20px** both ways |
+| Course card inside | — | Image 238px → 14px → title → **16px** → "By…" → **16px** → stars → **16px** → button (50px) → 20px |
+| Who We Are | 48px top/bottom | Pill → **16px** → H2 → **8px** → paragraph → **16px** → "Our Mission" → **16px** → mission line → **16px** → 2 features (icon 50px → 16 → title → 16 → text). **127px empty space** under the text, which is top-aligned beside the 636px image. |
+| How to Get Started | 0 above, 30px below | H2 → **8px** → paragraph → **16px** → green label → **30px** → step cards; step gap **10px** |
+| Step card inside | 25px padding | Number "01" (45px tall, nudged up) → 8px → icon → **24px** → title → 4px → text |
+| Digital Economy | 48px top/bottom | H2 (115px) → **8px** → paragraph. **216px empty space** under the text (top-aligned beside the image). |
+| Stats band | 137px top, 51px sides and bottom | H1 → **50px** → stats row; number → label 0px; label 16px bottom margin |
+| Winners | 48px above | H1 → **24px** margin (56px to the cards) → carousel; each card 347px wide with 10px side padding (= **20px** between cards) |
+| Partners | 50px top/bottom | H2 → **30px** → logo strip; each logo slot 162px (1296/8); logos max 80px tall; caption 10px below, 14.4px, #666 |
+| Footer | 205px top (12%), 85px bottom (5%) | Logo (123px) → **30px** → tagline → **30px** → social icons (gap 10). Column headings → **20px** → links **15px** apart. Contact lines **30px** apart. |
+| Copyright bar | 57px | Text with 16px top/bottom padding, 1px rule above |
+
+**Rhythm summary:**
+- Spacing comes from a short list of values: **8 / 16 / 20 / 24 / 30 / 48 / 50 / 64px**, mostly Bootstrap's 4px-based scale.
+- Inconsistencies: pill → heading is 20px in one section, 16px in another and 64px in a third. Card gaps vary too (24 / 20 / 10px).
+
+### 13.3 Scrolling and layering
+- **No smooth scrolling:** `scroll-behavior: auto` on html and body.
+- **No sticky or fixed elements** anywhere.
+- **Layering (z-index):**
+  - slick arrows: **10**
+  - Swiper and its wrapper: **1**
+  - green buttons: **1** (`position: relative`, for their overflow effect)
+  - particles layer: **0**
+  - the video card overlaps the green panel using only `translateY(-10px)`
+- No other stacking.
+
+### 13.4 Keyboard and focus
+- **107 tab stops** on the homepage:
+  - 54 links
+  - 27 buttons
+  - 26 iframes, **14 of them hidden slick copies**
+- **Order:**
+  1. 9 header items (logo is skipped as a separate stop)
+  2. the playlist scroll box
+  3. scholarship cards: **2 stops each** (link + button)
+  4. Build buttons, category tiles: 2 stops each, because `<button>` sits inside `<a>` in **21 places**
+  5. and so on down the page
+- **Focus ring:** the site defines **no custom focus style**. Keyboard focus shows only the browser's default thin outline, and `button:focus:not(:focus-visible)` removes the outline after mouse clicks. On green buttons the default ring is hard to see.
+- **Can't reach by keyboard:** the **10 video thumbnails** (clickable `<div>`s with no tabindex), so keyboard users can't change the video. The slick slides are also click-handled `div`s.
+- **Invisible but focusable:** the "Apply Now" buttons on the scholarship cards' hidden back face take focus while invisible (opacity 0).
+- **No skip-to-content link.**
+
+### 13.5 Tablet and large screens
+
+| Width | Nav | Hero height | About panel | Video box | Scholarship cards | Categories | Courses | Steps | Stats | Winners | Logos | H2 / Build H1 | Page height |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 375 (phone) | Menu | 155 | — | stacked | 1/row | — | 1/row | 1/row | stacked | 1 | — | 22 / 27 | 13,930 |
+| 768 (tablet) | Menu | 312 | 363 | stacked, 740 tall | **1/row, 680px wide** | **3/row (3+3+2)** | 2/row | 2/row | stacked | 1 | 2 | 22 / 27 | 11,667 |
+| 1024 (tablet landscape) | **Menu** | 417 | 435 | side by side, 540 | 4/row (216px) | 4/row | 3/row | **4/row (4+2)** | 4/row | 3 | 4 | 32 / 50 | 8,080 |
+| 1280 (laptop) | Full nav | 523 | 387 | 640 | 4/row (261) | 4/row | 3/row (360) | 6/row (178) | 4/row | 3 | 8 | 32 / 50 | 8,004 |
+| 1440 | Full nav | 590 | 339 | 640 | 4/row (306) | 4/row | 3/row (420) | 6/row (208) | 4/row | 3 | 8 | 32 / 50 | 8,298 |
+| 1920 | Full nav | 788 | 339 | 640 | 4/row (306) | 4/row | 3/row (420) | 6/row (208) | 4/row (**385 each**) | 3 | 8 | 32 / 50 | 8,659 |
+| 2560 | Full nav | **1053** | 339 | 640 | 4/row (306) | 4/row | 3/row (420) | 6/row (208) | 4/row (**514 each**) | 3 | 8 | 32 / 50 | 9,167 |
+
+Container widths: 720 (768), 960 (1024), 1140 (1280), 1320 (≥1400). No sideways scrolling at any width.
+Screenshots: `hp-tab-768-top`, `hp-tab-1024-steps`, `hp-wide-2560-top`.
+
+**What the table shows:**
+- **Tablet (768):**
+  - Scholarship cards stretch to 680px wide, one per row: huge green blocks.
+  - 8 category tiles split 3+3+2.
+  - The winners carousel shows 1 video.
+- **1024:** the nav is still collapsed into a menu (the full nav needs ≥1200px). The 6 step cards split **4 + 2**, with the last two stretched wide (`hp-tab-1024-steps`).
+- **Large screens:**
+  - Content stays 1320px wide, but the hero keeps growing with the screen: **1053px tall at 2560**, upscaling the 1600px banner by 1.6×, so it looks soft.
+  - The stats row is 86% of the *screen* width, so at 1920–2560 the 4 numbers spread far wider than everything else on the page.
+
+### 13.6 Speed (measured in the browser)
+
+Google PageSpeed Insights refused the request (HTTP 429, quota for anonymous use), so these figures come from the browser's own timing data.
+- **Conditions:** desktop 1724×1215, this office connection, files partly cached from earlier visits. A first visit will be slower.
+
+| Metric | Value | Google's rating |
+|---|---|---|
+| Server response (TTFB) | 128 ms | Good |
+| First Contentful Paint | 864 ms | Good |
+| Largest Contentful Paint | 1,032 ms (the hero banner image, `Hero 1`) | Good |
+| **Cumulative Layout Shift** | **0.36** | **Poor** (good ≤ 0.1, poor > 0.25) |
+| Total Blocking Time (approx., 4 long tasks) | ≈481 ms | Needs improvement |
+| DOM ready / full load | 474 ms / **12.2 s** | Full load held back by the 26 YouTube iframes |
+| Requests / page elements | 75 / 826 | — |
+
+**Where the 0.36 layout shift comes from:** one jump at ≈0.9 s.
+- The **hero slider starts 24px tall** and grows to 707px when the banner loads, pushing the whole page down about 690px.
+- At the same moment, the about panel and the playlist resize.
+
+The stats count-up adds another 72px jump later, when you scroll to it (section 4.13).
+**Fix for Studio404:** give the hero a fixed `aspect-ratio` (or `width`/`height` attributes on the images) and reserve space for counters.
+
+Earlier full-page figures from Chrome (logged in): ≈2.8 MB own files, full load ≈20.7 s.
+
+### 13.7 Accessibility check (automated, not a real screen reader)
+
+| Check | Result |
+|---|---|
+| Page language | `lang="en"` set ✔. Urdu text inside banners is image-only. |
+| Zoom | Not blocked ✔ |
+| Landmarks | `header` + `nav` only. **No `main`, no `footer`/contentinfo**, 1 `section` |
+| Heading outline | **Starts with an H4** ("Video Playlist") and has no H1 near the top. **3 H1s** mid-page (Build, Why choose, Winners). Scholarship titles are **H4s repeated twice**; category titles are H6. Footer column titles are H2s. |
+| Images | 49 visible, none missing `alt`. **4 have empty alt** (icons, fine). **9 have meaningless alt:** "Hero 1–5", "logo" ×2, "mission", "empowering". |
+| Buttons without a name | **12:** icon-only build/category icon buttons and the 3 social buttons |
+| Links without a name | **3:** Facebook, Instagram, YouTube icons in the footer |
+| Iframes | All titled ✔, but titles are generic ("Video 9", "Hunarmand Punjab Video 1") |
+| Clickable non-buttons | 10 video thumbnails + slick slides are `div`s with click handlers (not keyboard-reachable) |
+| Duplicate IDs | None ✔ |
+| Skip link | None |
+| Reduced motion | No custom `prefers-reduced-motion` rules. The marquee, particles, sliders, text reveal and count-up keep moving for users who ask for less motion. |
+
+**Colour contrast (WCAG AA needs 4.5:1 for normal text, 3:1 for large text):**
+
+| Pair | Ratio | Result |
+|---|---|---|
+| White on brand green #079560 (all green buttons, pills, footer, scholarship cards) | **3.83** | **Fails** for normal text, passes only for large text (≥24px, or ≥18.7px bold) |
+| Brand green text on white (category titles, "By Hunarmand Punjab", labels) | **3.83** | **Fails** for normal text |
+| Body text #3C4852 on white | 9.37 | Pass |
+| Grey #687079 on white | 5.02 | Pass |
+| Step text #747474 on white | 4.67 | Pass (barely) |
+| Logo captions #666 on white | 5.74 | Pass |
+| White on dark #1A1E1D | 16.84 | Pass |
+| White on alert red #DC2626 | 4.83 | Pass |
+| Heading words before the reveal (20% opacity) | 1.4 | Fails while unrevealed |
+| Faint step numbers (green 15%) | 1.2 | Decorative only |
+
+**Lesson for Studio404:** if you use a green like this for text or buttons with white, darken it to about **#06774D or darker** (5.6:1 with white) so it passes for normal-size text.
