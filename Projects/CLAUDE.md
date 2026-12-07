@@ -17,6 +17,7 @@ log. Read the vault map `AIOS/msk-vault-map.md` first (section 6, "Projects"), t
 | `Real Estate & Developers/` | `Real Estate & Developers/CLAUDE.md`, then `wiki/fre-hot.md`, `wiki/fre-index.md` (client work: Fareed Real Estate web app audit; tracked by msk-ai-os) |
 | `Utube Radar/` | `Utube Radar/CLAUDE.md`, then `wiki/ur-hot.md`, `wiki/ur-index.md` (owner's site utuberadar.com: UI/UX capture; tracked by msk-ai-os; screenshots and videos not in git) |
 | `Crypto Ebook/` | `Crypto Ebook/CLAUDE.md`, then `wiki/cx-hot.md`, `wiki/cx-index.md` (owner's paid crypto trading ebook + bonus tools + sales kit; tracked by msk-ai-os; generated PDFs and ZIPs not in git) |
+| `Studio404 Website/` | `Studio404 Website/CLAUDE.md`, then `wiki/s4w-hot.md`, `wiki/s4w-index.md` (Studio404 website; reference studies of other sites, starting with Hunarmand Punjab; tracked by msk-ai-os) |
 | `Klipr/` | `Klipr/CLAUDE.md`, then `wiki/hot.md`, `wiki/index.md` (owner's Klipr desktop clipping app; standard project wiki; own git repo since 2026-11-23; app source is its own repo outside the vault) |
 | `Hamzi Prompts/` | `Hamzi Prompts/CLAUDE.md`, then `wiki/hot.md`, `wiki/index.md` (git repo) |
 | `Prompts Website/` | `Prompts Website/CLAUDE.md`, then `wiki/hot.md`, `wiki/index.md` (git repo; code repo in `projects/soniprompts/`) |

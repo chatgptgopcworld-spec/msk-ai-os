@@ -182,3 +182,7 @@
 ## [2026-12-04] schema | New project: Crypto Ebook
 - Created `Projects/Crypto Ebook/` ([[cx-hot]], [[cx-index]], [[cx-log]], [[cx-product]]) for the owner's paid ebook: 107-page Premium (black-gold) and Print editions, Excel toolkit, offline Command Center app, Field Manual, Pine indicator, sales kit and ZIP bundles. Generated PDFs and ZIPs are git-ignored.
 - Registered in [[msk-vault-map]] (table and rule 10 list, where Utube Radar was also added), `Projects/CLAUDE.md`, [[brain-index]]; hot cache refreshed.
+
+## [2026-12-08] schema | New project: Studio404 Website
+- Created `Projects/Studio404 Website/` ([[s4w-hot]], [[s4w-index]], [[s4w-log]]) for the Studio404 website [purpose to confirm]. First item: [[s4w-hunarmand-homepage-study]], a homepage UI/UX study of hunarmandpunjab.org.pk with 14 screenshots.
+- Registered in [[msk-vault-map]] (table and rule 10 list), `Projects/CLAUDE.md`, [[brain-index]]; hot cache refreshed.

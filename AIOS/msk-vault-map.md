@@ -147,7 +147,7 @@ files refer to "rules 7-9".)
    If a project or code repo ever moves, update these paths and `tools/msk-sync.ps1`.
 10. **MSK AI OS has its own git repo** (GitHub `chatgptgopcworld-spec/msk-ai-os`, private, branch
    `main`). It tracks the OS itself and projects without their own repo (Pakistan Legal Aid, AI OS
-   Blueprint, Learn Core's wiki, Artjenny, Moonshot Media, HR ICS (PWD) STUDIO 404, AI Automation - Studio-404, StudioMirror By Studio404, Real Estate & Developers, Utube Radar, Crypto Ebook). `.gitignore` keeps out the imported projects (their own repos) and
+   Blueprint, Learn Core's wiki, Artjenny, Moonshot Media, HR ICS (PWD) STUDIO 404, AI Automation - Studio-404, StudioMirror By Studio404, Real Estate & Developers, Utube Radar, Crypto Ebook, Studio404 Website). `.gitignore` keeps out the imported projects (their own repos) and
    `Projects/Pakistan Legal Aid/cases/` (personal data; only its README is tracked). Any new
    project with its own repo gets a line in `.gitignore`; any folder holding personal data stays
    ignored. How to commit and push: [[msk-skill-git-sync]].
@@ -168,6 +168,7 @@ files refer to "rules 7-9".)
 | `Projects/Real Estate & Developers/` | Client work for Fareed Real Estate & Developers (Lahore): full audit and bug test of their business web app (demo fareedestate-demo.pages.dev); reports in its `deliverables/audits/` | its `CLAUDE.md`, then `wiki/fre-hot.md`, `wiki/fre-index.md` |
 | `Projects/Utube Radar/` | The owner's site utuberadar.com (YouTube niche research and Claude editing templates): UI/UX capture, design system and issue report in its `ui-ux/` | its `CLAUDE.md`, then `wiki/ur-hot.md`, `wiki/ur-index.md` |
 | `Projects/Crypto Ebook/` | The owner's paid ebook "Advanced Crypto Trading: Premium Edition 2026" (SK Holdings): Python generator, 107-page PDFs, five bonus tools and a sales kit | its `CLAUDE.md`, then `wiki/cx-hot.md`, `wiki/cx-index.md` |
+| `Projects/Studio404 Website/` | The Studio404 website [purpose to confirm]; reference studies of other sites in its `reference/`, starting with the Hunarmand Punjab homepage | its `CLAUDE.md`, then `wiki/s4w-hot.md`, `wiki/s4w-index.md` |
 | `Projects/AI OS Blueprint/` | Nick Milo's AI OS from 6 videos, starter kit, and the plan this map came from | its `CLAUDE.md`, then `wiki/aios-hot.md`, `wiki/aios-index.md` |
 
 ## 7. Current priorities
