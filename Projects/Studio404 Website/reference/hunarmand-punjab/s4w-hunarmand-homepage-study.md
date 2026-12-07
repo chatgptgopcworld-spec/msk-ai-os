@@ -12,9 +12,15 @@ status: active
 Reference study for the **Studio404 Website** project ([[s4w-hot]]). Site: https://hunarmandpunjab.org.pk/ (studied 2026-12-08 in Chrome, desktop window 1740×1400 / page viewport 1709px wide, plus a 500px-wide phone check).
 
 All numbers below were read from the live page (computed CSS, DOM sizes, slider configs), not estimated.
-The page was studied while **logged in** to a candidate account, so two parts are logged-in only: the red fee banner at the top and the account card in the mobile menu.
+The page was studied in **both states**:
+- **Logged in** to a candidate account, in Chrome.
+- **Logged out**, in the Claude app's built-in browser, at the same 1724×1215 window and at a 375px phone width (2026-12-08).
 
-Screenshots: `screens/` folder next to this file (`hp-desk-*` = desktop, `hp-mob-*` = phone).
+Only the top bar, the header login button and the phone menu differ between the two (see **section 12**). Everything else is the same.
+
+Screenshots are in the `screens/` folder next to this file:
+- `hp-desk-*`, `hp-mob-*`: logged in (desktop, phone)
+- `hp-out-*`: logged out
 
 ---
 
@@ -28,7 +34,7 @@ Screenshots: `screens/` folder next to this file (`hp-desk-*` = desktop, `hp-mob
 | CSS framework | Bootstrap 5.3.7 (CDN) + one custom stylesheet `main.*.css` |
 | Icons | Font Awesome 6.5 (loaded twice: CDN + bundled) + React-Icons SVGs in footer |
 | Sliders | Swiper (hero), react-slick (winners videos, partner logos) |
-| Effects | tsParticles (about panel), AOS (fade-up), custom word-by-word text reveal |
+| Effects | tsParticles (about panel), AOS (fade-up), custom word-by-word text reveal, stats count-up, CSS marquee (logged out) |
 | Fonts | **Jost** (headings) + **Poppins** (body/UI) from Google Fonts |
 | Tracking | Facebook Pixel, Cloudflare Web Analytics |
 | Developer | QuantumBases (`meta author`, `link rel=author`) |
@@ -40,7 +46,7 @@ Screenshots: `screens/` folder next to this file (`hp-desk-*` = desktop, `hp-mob
 
 | # | Section | Top (px) | Height | Background | Layout |
 |---|---|---|---|---|---|
-| 1 | Fee alert bar (logged-in only) | 0 | 36 | Red→amber gradient | Centered single line |
+| 1 | Fee alert bar (logged in) **or** marquee bar (logged out) | 0 | 36 / 42 | Red→amber gradient / green | Centred line / scrolling ticker |
 | 2 | Header / navbar | 36 | 67 | White | Logo · 7 links · 2 pill buttons |
 | 3 | Hero slider | 102 | 707 | Full-bleed image banners | Swiper, 5 slides |
 | 4 | About panel ("Hunarmand Punjab") | 857 | 339 | Green #079560, top corners 50px | Centered text + particles |
@@ -144,6 +150,7 @@ Mostly Bootstrap's (576 / 768 / 992 / 1200 / 1400), plus many one-off custom one
 - 36px tall; red→amber gradient; Font Awesome warning icon; white 13px semi-bold text, centred.
 - Message: "Fee Pending: Your challan / PSID has been generated. Please pay your processing fee to confirm your admission."
 - `d-none d-md-block`: **hidden below 768px**, so phone users never see this important notice.
+- Logged out, this slot holds a green scrolling marquee instead (see section 12).
 
 ### 4.2 Header / navbar
 - White, 67px tall, edge to edge (`container-fluid`, 24px side padding). **Not sticky:** it scrolls away.
@@ -156,6 +163,7 @@ Mostly Bootstrap's (576 / 768 / 992 / 1200 / 1400), plus many one-off custom one
   - **Candidate Portal:** outline pill, 146×36
   - **APPLY NOW:** solid green pill, 111×36
   - Both are 12.5px / 600 with 9×18 padding and radius 100px.
+  - Logged out, "Candidate Portal" becomes a plain "CANDIDATE LOGIN" text button with an icon (see section 12).
 - **Below 1200px:** a hamburger opens a Bootstrap **off-canvas menu from the right** (full width on phones). When logged in, it starts with an account card: avatar initial, name, roll-number badge, then Admission Login, My Profile, Fee & Payments, My Progress, Complaints & Help, LMS ↗, and an outlined red Logout button. Below that is a "Site Navigation" list and the two CTA buttons.
 
 ### 4.3 Hero slider (`hp-desk-01`)
@@ -269,7 +277,9 @@ Mostly Bootstrap's (576 / 768 / 992 / 1200 / 1400), plus many one-off custom one
   - **30+** National & International Expert Trainers
   - **50,000** Scholarships
   - **25+** Job Oriented Courses
-- Numbers are 48px 600 with 16px labels. They are **static** (no count-up animation).
+- Numbers are 48px 600 with 16px labels.
+- **Count-up:** the numbers stay blank until the band scrolls into view. Then they count from 0 to the final value in about 2 s, fast at first and slowing at the end. Measured samples: 83,294 → 266,572 → 433,261 → 499,917 → 500,000.
+- While the numbers are blank, the band is **72px shorter** (376px instead of 448px), so the page jumps when they appear.
 
 ### 4.14 Scholarship Card Winners (`hp-desk-08`)
 - H1 40px centred.
@@ -330,10 +340,12 @@ Most buttons are **`<button>` placed inside `<a>`**, which is invalid HTML and c
 | Tint | Category tiles | Mint background tint, icon fades |
 | Border swap | Step cards | Dashed green → dashed dark |
 | Logo auto-scroll | Partners strip | slick autoplay every 3s, pauses on hover |
+| Number count-up | Stats band | Blank → 0 → final value in ≈2 s with ease-out, starts when scrolled into view (React; props `end`, `label`, `suffix`) |
+| Ticker marquee (logged out) | Top bar | CSS `scroll` keyframes: `translateX(0 → -100%)`, **60s linear infinite**, pauses on hover |
 | Colour transitions | Nav links (0.15s), buttons (0.3s) | — |
-| Defined but unused here | — | `scroll` / `scrolls` marquee keyframes (60s linear) and a `shine` stroke-text effect, probably used on other pages |
+| Defined but unused here | — | `scrolls` (reverse marquee) and a `shine` stroke-text effect, probably used on other pages |
 
-There is no count-up on the stats, no parallax and no sticky header. "Reduced motion" settings are respected only by Bootstrap's own parts, not by the custom effects.
+There is no parallax and no sticky header. "Reduced motion" settings are respected only by Bootstrap's own parts, not by the custom effects.
 
 ---
 
@@ -403,7 +415,10 @@ No image has `loading="lazy"` and none uses `srcset`.
 8. **Credibility.** Every course shows the same static 4.9 rating.
 9. **Phone gaps.** The fee alert disappears below 768px. Header CTAs are hidden inside the menu. The header is not sticky on any screen size.
 10. **SEO / social sharing.** Generic description ("Professional Training Platform"), no `og:image`, no structured data.
-11. **Third-party logos hot-linked** from Google's image cache and Shutterstock: they can break, and their licensing is unclear.
+11. **Third-party logos hot-linked** from Google's image cache and Shutterstock: they can break, and their licensing is unclear. The logged-out marquee's parliament icon is also hot-linked (from icons8.com).
+12. **Layout jump from the stats count-up.** The band grows by 72px when the numbers appear. Reserve the space (for example a fixed height, or start the numbers at "0") so nothing moves.
+13. **Confusing logged-out phone menu.** It shows "Candidate Login" (`/login`) and "Candidate Portal" (`/admission-result`) next to each other. They read as the same thing.
+14. **Unreliable hosting.** During the study the site timed out for 20+ s once and returned a Cloudflare **525 error** (SSL handshake failed between Cloudflare and its server) once, before loading on a retry.
 
 ---
 
@@ -418,3 +433,46 @@ From the nav, dropdown and footer:
 - `/terms&policy`, `/privacy-policy`
 - the external `complaint.hunarmandpunjab.org.pk` portal
 - logged-in pages: profile, fee & payments, progress, LMS
+
+---
+
+## 12. Logged out vs logged in
+
+Studied logged out on 2026-12-08 in the Claude app's built-in browser (no account there), at 1724×1215 and at a 375px phone width. Your Chrome session stayed signed in; nothing on the account was touched.
+
+### What changes
+
+| Part | Logged in | Logged out |
+|---|---|---|
+| Top bar | Red→amber **fee alert** (36px), hidden below 768px | Green **scrolling marquee** (42px), shown on every width |
+| Header login button | "Candidate Portal": green outline pill, 146×36 → `/admission-result` | "**CANDIDATE LOGIN**": text-style button with a sign-in icon (`fa-sign-in-alt`), 167×36, dark grey #363636, no fill or border → `/login` |
+| "APPLY NOW" | Green pill 111×36 | Same |
+| Phone menu | Account card (name, roll number, profile, fees, progress, complaints, LMS, Logout) + site links + 2 buttons | Site links + "Candidate Login" text link + **two full-width green pills**: "Candidate Portal" and "APPLY NOW" (342×31) |
+| Page height | 8,569px | 8,504px desktop (the top bar differs, and the stats band was still blank when measured) · 13,930px on a 375px phone |
+
+Everything else is identical:
+- hero (the same 5 banners)
+- about panel, video gallery (10 videos, 26 iframes)
+- scholarship cards, courses, steps, stats, winners, partners and footer
+- all copy text
+
+There are no popups or modals in either state.
+
+### Marquee bar (logged out only), `hp-out-desk-02`
+- Structure: `.marquee-section` → `.mycustom-marque.header-marque` → `.scrolling-wrap` (padding 5px 0) → `.comm`.
+- Green #079560 background, white text, full width, 42px tall. The class says `theme-blue-bg`, but it renders green.
+- **Content:** one message repeated twice: "Appreciated by Rana Sikandar Hayat, Minister for School Education at the time of launching".
+  - Each copy has a 30×30 parliament icon in front, made white with `filter: brightness(0) invert(1)`.
+  - Text is Poppins 16px 500, with CSS `text-transform: capitalize`, so it reads "Appreciated By Rana Sikandar Hayat, Minister For School Education…".
+- **Motion:** `scroll` keyframes, `translateX(0)` → `translateX(-100%)`, **60s linear, endless**; it pauses on hover.
+- Shown on phones too (42px at 375px wide).
+
+### Phone, logged out (375px), `hp-out-mob-01..03`
+- Marquee (42px) → header (59px: hamburger + logo) → hero **155px** tall (smaller than at 500px, so the banner text is even harder to read).
+- Menu: Home, Courses, Laptop Rewards, Solar Rewards, Scholarship Card, About Us, Help Desk ▾, Candidate Login, then the two green pills (see problem 13 in section 10).
+- The video playlist turns into a horizontal row of thumbnails under the player.
+
+### What this means for Studio404
+- A **site-wide ticker for logged-out visitors** is a cheap way to show a trust message (an endorsement or an admissions deadline). Keep it slow and pausable, and use live text, not images.
+- **Swap the top bar by state:** a promo for visitors, a personal alert for signed-in users. Show the alert on phones as well, unlike this site.
+- Use **one clear sign-in entry point** in each state, not both "Login" and "Portal".

@@ -14,7 +14,12 @@ The project started on 8 Dec 2026 by studying a reference site, **Hunarmand Punj
 - Homepage study of Hunarmand Punjab: [[s4w-hunarmand-homepage-study]], plus 14 section screenshots in
   `reference/hunarmand-punjab/screens/`.
 - Measured on the live page: 16 sections over 8,569px, Bootstrap 5.3 + React, Swiper and slick sliders,
-  tsParticles, AOS fade-ups and a word-by-word heading reveal.
+  tsParticles, AOS fade-ups, a word-by-word heading reveal and a 2 s stats count-up.
+- Logged-out view studied too (section 12):
+  - The fee alert is replaced by a green 60 s scrolling marquee.
+  - "Candidate Portal" becomes "Candidate Login".
+  - The phone menu drops the account card.
+  - The rest of the page is identical.
 
 ## Reference site look (Hunarmand Punjab)
 - **Colours:** brand green `#079560`, near-black `#1A1E1D`, body text `#3C4852`.
