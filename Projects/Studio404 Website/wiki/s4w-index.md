@@ -12,6 +12,10 @@
   - other pages: desktop (`pg-*`) and phone (`pg-mob-*`)
 
 ## Prototypes
+- `prototypes/s4w-homepage-replica.html` — complete working rebuild of the Hunarmand Punjab homepage
+  (all 16 blocks, tokens, components and motion), no library, placeholder content only (not a copy),
+  with the study's fixes folded in (live hero text, sticky header, reduced-motion, AA-safe green, one H1,
+  landmarks, reserved stats height). Desktop and phone proof screenshots alongside (2026-12-08)
 - `prototypes/s4w-particle-network.html` — standalone, no-library recreation of the reference site's
   particle-network background (dots, links, cursor grab, mouse parallax, click-to-add), built from the
   measured tsParticles settings, with four faults fixed (canvas fills its section, 14-dot minimum,

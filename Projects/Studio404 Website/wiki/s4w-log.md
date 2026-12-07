@@ -84,3 +84,23 @@ Append only, newest at the bottom.
 - Tested in the browser: dots render and move on both demos, mouse parallax shifts dots toward the
   cursor (measured +30px), grab lines work, 14-dot minimum holds at 375px. Proof:
   `prototypes/s4w-particle-network-desktop.jpg`, `s4w-particle-network-mobile.jpg`.
+
+## [2026-12-08] build | Homepage replica (working HTML)
+- The owner asked for the complete website as a working HTML file; chose "reference replica, homepage
+  first". Built `prototypes/s4w-homepage-replica.html`: a standalone rebuild of the Hunarmand Punjab
+  homepage structure — all 16 blocks in order, the design tokens, components and motion from
+  [[s4w-hunarmand-homepage-study]]. No library (plain HTML/CSS/JS).
+- **Not a copy (rules 3-4):** no reference logos, banners, photos, illustrations or text. All content
+  is placeholder, names invented, media drawn as CSS placeholders; "Studio404" wordmark, not their logo.
+- Sections: marquee bar, sticky header + off-canvas menu, hero slider (3 slides), about panel with the
+  particle network, video gallery + playlist, scholarship flip cards, build-your-future, course
+  categories (8 tiles), our courses (6 cards), who we are, 6-step how-it-works, digital economy,
+  dark stats band with count-up, winners carousel, partner logo strip, green footer.
+- **Study fixes folded in:** live hero text (not baked images) with dots/arrows and 5s autoplay; sticky
+  header; one sign-in entry; light media placeholders (no eager iframes); AA-safe green #06774D for
+  green text on white; `prefers-reduced-motion` respected; main/footer landmarks; one H1; visible focus
+  ring; tel:/mailto: links; stats band reserves height so the count-up doesn't shift the page.
+- Tested in the browser: renders clean (no console errors), particle canvas live, count-up runs
+  (→500,000 / 30+ / 50,000 / 25+), flip/carousel/slider/drawer work, one H1, no overflow at 375px.
+  Proof: `prototypes/s4w-homepage-replica-desktop.jpg`, `s4w-homepage-replica-mobile.jpg`.
+- Next: owner to confirm scope for the other pages (pages study has the shared template and 6 banner types).

@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio404 — homepage (reference replica)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  Studio404 homepage — a working rebuild of the Hunarmand Punjab homepage structure
+  (studied 2026-12-08, see reference/hunarmand-punjab/s4w-hunarmand-homepage-study.md).
+
+  Same 16 blocks, same layout, tokens, components and motion. No library: plain HTML/CSS/JS.
+  Per project rules 3 and 4 this is NOT a copy: the reference site's logos, banners, photos,
+  illustrations and text are not reused. All content here is placeholder, all names invented,
+  and media is drawn as CSS placeholders.
+
+  Study fixes folded in (the "do better in Studio404" list):
+    - hero uses live text over CSS backgrounds, not text baked into images; autoplay 5s with dots+arrows
+    - sticky header; one clear sign-in entry point
+    - media are light placeholders (no 26 eager iframes); click-to-play style
+    - AA-safe green (#06774D) for green text/links on white; brand green #079560 kept for fills
+    - prefers-reduced-motion respected (particles, marquee, slider, reveal, count-up all stop)
+    - proper <main>/<footer> landmarks, one H1, visible focus ring, tel:/mailto: links
+    - stats band reserves its height so the count-up doesn't shift the page
+-->
+<style>
+/* ---------- tokens ---------- */
+:root{
+  --green:#079560;          /* brand green: fills, panels, footer */
+  --green-dark:#06774D;     /* AA-safe green: text/links on white, hover */
+  --ink:#1A1E1D;            /* near-black: stats band, nav text, borders */
+  --text:#3C4852;           /* body text */
+  --neutral:#687079;        /* small grey captions */
+  --grey-band:#F7F7F7;
+  --star:#F0AD4E;
+  --line:#e3e6e8;
+  --radius-pill:100px;
+  --radius-card:10px;
+  --radius-panel:50px;
+  --container:1320px;
+  --shadow-card:0 0 20px rgba(94,94,94,.25);
+  --shadow-video:0 10px 30px rgba(0,0,0,.18);
+  --glow:0 1rem 3rem rgba(7,149,97,.30);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;line-height:1.5;color:var(--text);background:#fff;
+}
+h1,h2,h3{font-family:Jost,Poppins,sans-serif;font-weight:600;color:var(--text);margin:0}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--container);margin:0 auto;padding:0 12px}
+.section{padding:48px 0}
+:focus-visible{outline:3px solid var(--star);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--green-dark);padding:10px 16px;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* pill section label */
+.pill-label{display:inline-block;background:var(--green);color:#fff;font-size:14px;font-weight:600;
+  padding:5px 15px;border-radius:20px;letter-spacing:.2px}
+.lead{font-size:15px;line-height:1.8;color:var(--text)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;
+  font-family:Poppins,sans-serif;font-weight:600;border:0;transition:.2s}
+.btn-green{background:var(--green);color:#fff;border-radius:var(--radius-pill);
+  font-size:16px;padding:12px 30px;min-height:50px}
+.btn-green:hover{background:var(--green-dark)}
+.btn-green-sq{background:var(--green);color:#fff;border-radius:8px;font-size:16px;
+  width:100%;min-height:50px}
+.btn-green-sq:hover{background:var(--green-dark)}
+.btn-outline{background:transparent;color:var(--green-dark);border:1px solid var(--green);
+  border-radius:var(--radius-pill);font-size:12.5px;padding:9px 18px;min-height:36px}
+.btn-outline:hover{background:var(--green);color:#fff}
+.btn-sm{font-size:12.5px;padding:9px 18px;min-height:36px;border-radius:var(--radius-pill)}
+.btn-text{background:none;border:0;color:var(--ink);font-size:13px;font-weight:600;cursor:pointer;padding:9px 12px}
+
+/* ---------- 1. marquee top bar ---------- */
+.marquee{background:var(--green);color:#fff;height:42px;overflow:hidden;display:flex;align-items:center}
+.marquee-track{display:flex;white-space:nowrap;will-change:transform;animation:scroll 60s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{padding:0 40px;font-size:15px;font-weight:500}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- 2. header ---------- */
+.header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:67px;padding:0 24px;max-width:1800px;margin:0 auto}
+.logo{font-family:Jost,sans-serif;font-weight:700;font-size:22px;color:var(--ink);letter-spacing:.5px}
+.logo b{color:var(--green)}
+.nav-links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0}
+.nav-links a{font-size:13px;font-weight:600;text-transform:uppercase;color:var(--ink);
+  padding:7px 10px;border-radius:6px;transition:color .15s}
+.nav-links a:hover,.nav-links a.active{color:var(--green-dark)}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.nav-login{font-size:12.5px;font-weight:600;color:#363636;display:inline-flex;gap:6px;align-items:center;padding:9px 12px}
+.nav-login:hover{color:var(--green-dark)}
+.burger{display:none;background:none;border:0;cursor:pointer;font-size:24px;color:var(--ink);padding:6px 10px}
+
+/* off-canvas */
+.drawer{position:fixed;inset:0 0 0 auto;width:min(360px,100%);background:#fff;transform:translateX(100%);
+  transition:transform .25s;z-index:120;box-shadow:-10px 0 40px rgba(0,0,0,.15);padding:20px;overflow:auto}
+.drawer.open{transform:translateX(0)}
+.drawer .close{float:right;font-size:26px;background:none;border:0;cursor:pointer}
+.drawer h4{font-family:Jost;color:var(--neutral);font-size:13px;text-transform:uppercase;margin:24px 0 8px}
+.drawer a{display:block;padding:10px 4px;font-size:15px;border-bottom:1px solid var(--line)}
+.drawer .btn{width:100%;margin-top:10px}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:110;opacity:0;pointer-events:none;transition:.25s}
+.scrim.open{opacity:1;pointer-events:auto}
+
+/* ---------- 3. hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--ink)}
+.hero-track{display:flex;transition:transform .4s ease}
+.slide{min-width:100%;height:clamp(320px,42vw,707px);position:relative;display:flex;align-items:center;
+  color:#fff;padding:0 6%}
+.slide-1{background:radial-gradient(1200px 500px at 20% 20%,#0b7f57,#064e37),var(--ink)}
+.slide-2{background:radial-gradient(1000px 500px at 80% 30%,#0a6f8a,#06303e),var(--ink)}
+.slide-3{background:radial-gradient(1000px 500px at 50% 80%,#7a4bd0,#2a1a52),var(--ink)}
+.slide::after{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(60deg,rgba(255,255,255,.04) 0 2px,transparent 2px 22px);pointer-events:none}
+.slide-inner{position:relative;max-width:620px;z-index:1}
+.slide .kicker{color:#ffd59a;font-weight:600;letter-spacing:1px;text-transform:uppercase;font-size:14px}
+.slide h2{color:#fff;font-size:clamp(28px,4vw,50px);line-height:1.15;margin:10px 0 14px}
+.slide h2 em{color:#ffb152;font-style:normal}
+.slide p{font-size:clamp(15px,1.4vw,18px);max-width:520px;margin-bottom:22px;color:rgba(255,255,255,.9)}
+.hero-dots{position:absolute;bottom:18px;left:0;right:0;display:flex;gap:8px;justify-content:center;z-index:2}
+.hero-dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.5);cursor:pointer}
+.hero-dots button[aria-current="true"]{background:#fff;width:26px;border-radius:6px}
+.hero-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;background:rgba(0,0,0,.3);
+  color:#fff;border:0;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:20px}
+.hero-arrow.prev{left:14px}.hero-arrow.next{right:14px}
+.hero-arrow:hover{background:rgba(0,0,0,.55)}
+
+/* ---------- 4. about panel + particles ---------- */
+.about{position:relative;overflow:hidden;isolation:isolate;background:var(--green);color:#fff;
+  border-radius:var(--radius-panel) var(--radius-panel) 0 0;margin-top:48px;padding:50px 24px;text-align:center}
+.fx-network>canvas.fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.about>*:not(canvas){position:relative;z-index:1}
+.about .tag{display:inline-block;background:#000;color:#fff;font-size:14px;font-weight:600;padding:5px 15px;border-radius:20px}
+.about p{max-width:720px;margin:16px auto 0;font-size:16px;line-height:1.7}
+.about strong{font-weight:600}
+
+/* ---------- 5. video gallery ---------- */
+.video-wrap{margin-top:-10px}
+.video-card{background:#fff;border-radius:30px;box-shadow:var(--shadow-video);padding:20px;
+  display:grid;grid-template-columns:1fr 260px;gap:32px}
+.video-main{aspect-ratio:16/9;border-radius:20px;background:#0c0c0c;position:relative;display:flex;
+  align-items:center;justify-content:center;overflow:hidden}
+.video-main .bg{position:absolute;inset:0;background:linear-gradient(135deg,#123,#0a2a22);opacity:.9}
+.play{position:relative;width:70px;height:70px;border-radius:50%;background:#FF0000;border:0;cursor:pointer;
+  display:flex;align-items:center;justify-content:center}
+.play::after{content:"";border-left:22px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:5px}
+.video-main .label{position:absolute;left:16px;bottom:14px;color:#fff;font-size:14px;z-index:1;text-shadow:0 1px 4px #000}
+.playlist h3{font-family:Jost;font-size:17.6px;font-weight:600;border-bottom:2px solid var(--green);padding-bottom:8px;margin-bottom:16px}
+.playlist-scroll{max-height:560px;overflow:auto}
+.pl-item{display:flex;gap:10px;align-items:center;padding:6px;border-radius:8px;cursor:pointer;margin-bottom:12px;
+  border:2px solid transparent;transition:.2s}
+.pl-item:hover{transform:translateY(-2px);border-color:var(--green);box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.pl-item.active{border-color:var(--green);background:#F8FBF9}
+.pl-thumb{width:96px;height:56px;border-radius:6px;background:linear-gradient(135deg,#1b3a30,#0e221c);
+  flex:0 0 auto;position:relative}
+.pl-thumb::after{content:"▶";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;opacity:.85}
+.pl-item .t{font-size:13px;font-weight:500;line-height:1.3}
+.pl-item .d{font-size:11px;color:var(--neutral)}
+
+/* ---------- section heading block ---------- */
+.head-center{text-align:center;max-width:760px;margin:0 auto 24px}
+.head-center h2{font-size:32px;margin:8px 0}
+
+/* word reveal */
+.reveal span{opacity:.2;transition:opacity .5s}
+.reveal.in span{opacity:1}
+
+/* ---------- 6. scholarship benefit cards ---------- */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.flip{height:200px;perspective:1000px}
+.flip-inner{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.flip:hover .flip-inner,.flip:focus-within .flip-inner{transform:rotateY(180deg)}
+.flip-face{position:absolute;inset:0;backface-visibility:hidden;border:3px solid #A7A7A7;border-radius:23px;
+  background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:14px;padding:20px;text-align:center}
+.flip-face .ic{font-size:30px}
+.flip-face h3{color:#fff;font-size:24px;font-weight:500}
+.flip-back{transform:rotateY(180deg);background:var(--green-dark)}
+.flip-back .btn{background:transparent;border:2px solid #fff;color:#fff;border-radius:0;padding:10px 30px}
+.flip-back .btn:hover{background:#fff;color:var(--green-dark)}
+
+/* ---------- 7/10/12 two-column ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.illus{aspect-ratio:1/1;border-radius:16px;background:
+  radial-gradient(circle at 30% 30%,rgba(7,149,97,.15),transparent 60%),
+  repeating-linear-gradient(45deg,rgba(7,149,97,.07) 0 10px,transparent 10px 20px),#f3f8f5;
+  border:1px solid #e3efe8;display:flex;align-items:center;justify-content:center;color:var(--green-dark);
+  font-family:Jost;font-weight:600;font-size:18px;text-align:center;padding:24px}
+.badge-row{display:inline-flex;gap:12px;align-items:center;padding:8px;border-radius:12px;transition:.2s;margin-bottom:8px}
+.badge-row:hover{box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.icon-sq{width:45px;height:45px;border-radius:10px;background:var(--green);color:#fff;display:flex;
+  align-items:center;justify-content:center;font-size:20px;flex:0 0 auto}
+.badge-row b{color:var(--green-dark);font-size:20px}
+.two-col h1,.two-col h2{font-size:clamp(28px,3.4vw,50px);line-height:1.15;margin:8px 0}
+.two-col .mission{font-weight:600;font-size:20px;margin-top:16px}
+.feature{display:flex;gap:12px;align-items:flex-start;margin-top:16px}
+.feature .ic{width:35px;height:35px;border-radius:50%;background:var(--green);color:#fff;display:flex;
+  align-items:center;justify-content:center;flex:0 0 auto;font-size:15px}
+.feature b{display:block;color:var(--ink)}
+.cta-row{display:flex;gap:24px;align-items:center;margin-top:16px;flex-wrap:wrap}
+
+/* ---------- 8. category tiles ---------- */
+.band-grey{background:var(--grey-band)}
+.grid-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.tile{border:1px solid var(--ink);border-radius:10px;padding:12px;display:flex;gap:12px;align-items:center;
+  background:#fff;transition:.2s}
+.tile:hover{background:rgba(13,226,173,.06)}
+.tile .ic{width:45px;height:45px;border-radius:10px;background:var(--green);color:#fff;display:flex;
+  align-items:center;justify-content:center;font-size:18px;flex:0 0 auto;transition:.2s}
+.tile:hover .ic{opacity:.5}
+.tile b{color:var(--green-dark);font-weight:500;font-size:16px}
+.tile .d{font-size:12px;color:var(--neutral)}
+
+/* ---------- 9. course cards ---------- */
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:24px;flex-wrap:wrap}
+.head-row h2{font-size:32px;margin:8px 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.course{background:#fff;border-radius:10px;box-shadow:var(--shadow-card);overflow:hidden}
+.course .img{aspect-ratio:16/9;background:linear-gradient(135deg,#0b7f57,#064e37);position:relative;
+  display:flex;align-items:flex-end;padding:14px;color:#fff;font-family:Jost;font-weight:600;font-size:18px}
+.course .img span{position:relative;z-index:1}
+.course .img::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 3px,transparent 3px 16px)}
+.course .body{padding:14px 20px 20px}
+.course h3{font-family:Poppins;font-size:20px;font-weight:600}
+.course .by{font-size:12px;color:var(--green-dark);margin:6px 0}
+.stars{color:var(--star);letter-spacing:2px;font-size:15px}
+.stars small{color:var(--neutral);margin-left:6px}
+.course .btn{margin-top:16px}
+
+/* ---------- 11. steps ---------- */
+.steps{display:flex;gap:10px;flex-wrap:wrap}
+.step{flex:1 1 180px;border:2px dashed var(--green);border-radius:10px;padding:25px;position:relative;transition:.2s}
+.step:hover{border-color:var(--ink)}
+.step .num{position:absolute;top:10px;right:16px;font-family:Jost;font-weight:700;font-size:30px;color:rgba(7,149,97,.15)}
+.step .ic{font-size:26px;color:var(--green);margin-bottom:12px}
+.step h3{font-size:16px;color:var(--green-dark);margin-bottom:6px}
+.step p{font-size:14px;color:#747474}
+
+/* ---------- 13. stats band ---------- */
+.stats{background:var(--ink);color:#fff;text-align:center;padding:90px 3% 60px}
+.stats h2{color:#fff;font-size:40px;margin-bottom:40px}
+.stats-row{display:flex;justify-content:space-between;gap:20px;max-width:1100px;margin:0 auto;flex-wrap:wrap}
+.stat{flex:1 1 180px;min-height:96px}
+.stat .n{font-family:Poppins;font-size:48px;font-weight:600;line-height:1.2}
+.stat .l{font-size:16px;color:rgba(255,255,255,.8)}
+
+/* ---------- 14. winners carousel ---------- */
+.car{position:relative}
+.car-track{display:flex;gap:20px;overflow:hidden;scroll-behavior:smooth}
+.car-item{flex:0 0 calc((100% - 40px)/3);aspect-ratio:16/9;border-radius:12px;box-shadow:var(--shadow-video);
+  background:linear-gradient(135deg,#143a2e,#0a241c);position:relative;display:flex;align-items:center;justify-content:center}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--green);
+  font-size:40px;cursor:pointer;line-height:1}
+.car-btn.prev{left:-40px}.car-btn.next{right:-40px}
+
+/* ---------- 15. partners ---------- */
+.logos{overflow:hidden}
+.logos-track{display:flex;gap:40px;white-space:nowrap;animation:scroll 30s linear infinite;align-items:center}
+.logos:hover .logos-track{animation-play-state:paused}
+.logo-chip{flex:0 0 auto;text-align:center}
+.logo-chip .box{height:60px;min-width:130px;border:1px solid var(--line);border-radius:8px;display:flex;
+  align-items:center;justify-content:center;color:var(--neutral);font-family:Jost;font-weight:600;padding:0 18px}
+.logo-chip .cap{font-size:12px;color:#666;margin-top:6px}
+
+/* ---------- 16. footer ---------- */
+.footer{background:var(--green);color:#fff;padding:72px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:32px}
+.footer h4{font-family:Jost;font-size:18px;font-weight:700;color:#fff;margin-bottom:20px}
+.footer a{display:block;margin-bottom:15px;color:rgba(255,255,255,.92);font-size:15px}
+.footer a:hover{color:#fff;text-decoration:underline}
+.foot-logo{font-family:Jost;font-weight:700;font-size:26px;margin-bottom:16px}
+.foot-tag{color:rgba(255,255,255,.9);margin-bottom:24px;max-width:300px}
+.social{display:flex;gap:10px}
+.social a{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--green);display:flex;
+  align-items:center;justify-content:center;margin:0;font-weight:700}
+.contact-line{display:flex;gap:10px;margin-bottom:16px;align-items:flex-start}
+.copyright{border-top:1px solid rgba(255,255,255,.2);margin-top:48px;padding:18px 0;text-align:center;font-size:14px}
+
+/* ---------- responsive ---------- */
+@media(max-width:1200px){
+  .nav-links,.nav-cta .btn-outline{display:none}
+  .burger{display:inline-block;margin-left:auto}
+  .nav-cta{display:none}
+}
+@media(max-width:992px){
+  .grid-4{grid-template-columns:1fr}
+  .grid-tiles{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .two-col .illus{order:-1}
+  .video-card{grid-template-columns:1fr}
+  .car-item{flex-basis:100%}
+  .car-btn.prev{left:4px}.car-btn.next{right:4px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .head-row h2,.head-center h2{font-size:22px}
+  .stats h2{font-size:28px}
+  .stat .n{font-size:28px}
+}
+@media(max-width:600px){
+  .grid-tiles{grid-template-columns:1fr}
+  .step{flex-basis:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .about{border-radius:30px 30px 0 0}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee-track,.logos-track{animation:none}
+  .reveal span{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- 1. marquee -->
+<div class="marquee" aria-label="Announcement">
+  <div class="marquee-track" id="marquee">
+    <span>★ Placeholder announcement — admissions for the next cohort close soon. Apply early to reserve your seat.</span>
+    <span>★ Placeholder announcement — admissions for the next cohort close soon. Apply early to reserve your seat.</span>
+  </div>
+</div>
+
+<!-- 2. header -->
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#">Studio<b>404</b></a>
+    <ul class="nav-links">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#benefits">Rewards</a></li>
+      <li><a href="#benefits">Scholarship</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#steps">How it works</a></li>
+      <li><a href="#footer">Help desk</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-login" href="#">↪ Sign in</a>
+      <button class="btn btn-green btn-sm" type="button">Apply now</button>
+    </div>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" id="burger">☰</button>
+  </nav>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+  <button class="close" id="drawerClose" aria-label="Close menu">×</button>
+  <h4>Site navigation</h4>
+  <a href="#">Home</a>
+  <a href="#courses">Courses</a>
+  <a href="#benefits">Rewards</a>
+  <a href="#benefits">Scholarship</a>
+  <a href="#about">About</a>
+  <a href="#steps">How it works</a>
+  <a href="#footer">Help desk</a>
+  <a href="#">Sign in</a>
+  <button class="btn btn-green" type="button">Apply now</button>
+</aside>
+
+<main id="main">
+
+<!-- 3. hero -->
+<section class="hero" aria-label="Highlights" aria-roledescription="carousel">
+  <div class="hero-track" id="heroTrack">
+    <div class="slide slide-1" role="group" aria-roledescription="slide" aria-label="1 of 3">
+      <div class="slide-inner">
+        <span class="kicker">From learning to earning</span>
+        <h2>Learn a real skill, <em>earn from it</em></h2>
+        <p>Placeholder headline. Free, job-focused training in tech and digital skills, with a path from the first lesson to the first paycheck.</p>
+        <button class="btn btn-green" type="button">Explore courses</button>
+      </div>
+    </div>
+    <div class="slide slide-2" role="group" aria-roledescription="slide" aria-label="2 of 3">
+      <div class="slide-inner">
+        <span class="kicker">Scholarship winners</span>
+        <h2>Meet a winner — <em>won an e-bike</em></h2>
+        <p>Placeholder story. A graduate who finished the program, passed the assessment, and earned a reward through the scholarship scheme.</p>
+        <button class="btn btn-green" type="button">See the stories</button>
+      </div>
+    </div>
+    <div class="slide slide-3" role="group" aria-roledescription="slide" aria-label="3 of 3">
+      <div class="slide-inner">
+        <span class="kicker">Empowering everyone</span>
+        <h2>Skills for a <em>stronger future</em></h2>
+        <p>Placeholder message. Opportunities open to all, with support for women and first-time learners across every course.</p>
+        <button class="btn btn-green" type="button">Apply now</button>
+      </div>
+    </div>
+  </div>
+  <button class="hero-arrow prev" id="heroPrev" aria-label="Previous slide">‹</button>
+  <button class="hero-arrow next" id="heroNext" aria-label="Next slide">›</button>
+  <div class="hero-dots" id="heroDots" role="tablist" aria-label="Choose slide"></div>
+</section>
+
+<!-- 4. about panel + particles -->
+<div class="container">
+  <section class="about fx-network" id="about" aria-label="About Studio404">
+    <span class="tag">Studio404</span>
+    <p><strong>Placeholder introduction.</strong> Studio404 is a digital-skills academy built to take learners
+    from zero to employable. This panel mirrors the reference site's about block — a green banner with a moving
+    particle network that follows the mouse. The names and copy here are placeholders.</p>
+  </section>
+</div>
+
+<!-- 5. video gallery -->
+<div class="container video-wrap">
+  <div class="video-card">
+    <div class="video-main" id="videoMain">
+      <div class="bg"></div>
+      <button class="play" type="button" aria-label="Play video"></button>
+      <span class="label" id="videoLabel">Now playing — Introduction to Studio404 (placeholder)</span>
+    </div>
+    <div class="playlist">
+      <h3>Video playlist</h3>
+      <div class="playlist-scroll" id="playlist"></div>
+    </div>
+  </div>
+</div>
+
+<!-- 6. scholarship benefit cards -->
+<section class="section" id="benefits">
+  <div class="container">
+    <div class="head-center">
+      <h2 class="reveal">Scholarship card benefits</h2>
+      <p class="lead">Placeholder eligibility line — top performers in the final assessment unlock the benefits below.</p>
+    </div>
+    <div class="grid-4" id="benefitGrid"></div>
+  </div>
+</section>
+
+<!-- 7. build your future -->
+<section class="section">
+  <div class="container two-col">
+    <div>
+      <div class="badge-row"><span class="icon-sq">$</span><b>Earn $1,000–$5,000 through freelancing</b></div>
+      <h1>Build your future with Studio404</h1>
+      <p class="lead">Placeholder paragraph. A short pitch about outcomes: learn a marketable skill, build a portfolio,
+      and start earning — online or on the job.</p>
+      <div class="cta-row">
+        <button class="btn btn-green" type="button">Explore courses</button>
+        <button class="btn btn-text" type="button">Enroll now</button>
+      </div>
+    </div>
+    <div class="illus">Placeholder illustration<br>(green line-art square)</div>
+  </div>
+</section>
+
+<!-- 8. course categories -->
+<section class="section band-grey">
+  <div class="container">
+    <div class="head-center">
+      <span class="pill-label">Course categories</span>
+      <h2 class="reveal">Pick a track that fits you</h2>
+    </div>
+    <div class="grid-tiles" id="tileGrid"></div>
+  </div>
+</section>
+
+<!-- 9. our courses -->
+<section class="section" id="courses">
+  <div class="container">
+    <div class="head-row">
+      <div>
+        <span class="pill-label">Our courses</span>
+        <h2 class="reveal">Learn, grow, succeed</h2>
+        <p class="lead" style="max-width:520px">Placeholder intro to the course catalogue.</p>
+      </div>
+      <button class="btn btn-green" type="button">View all courses</button>
+    </div>
+    <div class="grid-3" id="courseGrid"></div>
+  </div>
+</section>
+
+<!-- 10. who we are -->
+<section class="section">
+  <div class="container two-col">
+    <div class="illus">Placeholder illustration<br>(dashboard line-art)</div>
+    <div>
+      <span class="pill-label">Who we are</span>
+      <h2>A team on a mission to train the next generation</h2>
+      <p class="lead">Placeholder paragraph describing the organisation and its goals.</p>
+      <p class="mission">Our mission</p>
+      <p class="lead">Placeholder mission line — train half a million learners in job-ready digital skills.</p>
+      <div class="feature"><span class="ic">★</span><div><b>Professional instructors</b><span class="lead"> Industry practitioners, not just lecturers.</span></div></div>
+      <div class="feature"><span class="ic">▤</span><div><b>25+ courses</b><span class="lead"> A catalogue that spans beginner to advanced.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. how to get started -->
+<section class="section" id="steps">
+  <div class="container">
+    <div class="head-center">
+      <h2 class="reveal">How to get started</h2>
+      <p class="lead">Placeholder sub-line.</p>
+      <span class="pill-label" style="margin-top:8px">Your steps during the application process</span>
+    </div>
+    <div class="steps" id="stepRow"></div>
+  </div>
+</section>
+
+<!-- 12. digital economy -->
+<section class="section">
+  <div class="container two-col">
+    <div class="illus">Placeholder illustration<br>(building the digital economy)</div>
+    <div>
+      <h2>Building the digital economy, one skill at a time</h2>
+      <p class="lead">Placeholder long paragraph. This block mirrors the reference site's statistics-heavy text
+      column — figures about the sector, jobs created, and the value of the digital economy would go here, as
+      placeholders rather than the reference site's real numbers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 13. stats band -->
+<section class="stats" aria-label="By the numbers">
+  <h2 class="reveal" style="color:#fff">Why choose Studio404</h2>
+  <div class="stats-row" id="statsRow"></div>
+</section>
+
+<!-- 14. winners carousel -->
+<section class="section">
+  <div class="container">
+    <div class="head-center"><h2 class="reveal">Scholarship card winners</h2></div>
+    <div class="car">
+      <button class="car-btn prev" id="carPrev" aria-label="Previous">‹</button>
+      <div class="car-track" id="carTrack"></div>
+      <button class="car-btn next" id="carNext" aria-label="Next">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- 15. partners -->
+<section class="section">
+  <div class="container"><div class="head-center"><h2 class="reveal">Learning ecosystem &amp; industry resources</h2></div></div>
+  <div class="logos"><div class="logos-track" id="logosTrack"></div></div>
+</section>
+
+</main>
+
+<!-- 16. footer -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">Studio<span style="opacity:.85">404</span></div>
+        <p class="foot-tag">Placeholder tagline — a digital-skills academy for the next generation.</p>
+        <div class="social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◉</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <a href="#">Home</a><a href="#courses">Courses</a><a href="#benefits">Scholarship</a>
+        <a href="#">Apply now</a><a href="#">FAQs</a>
+      </div>
+      <div>
+        <h4>About</h4>
+        <a href="#about">About us</a><a href="#">Contact us</a><a href="#">Terms &amp; policy</a>
+        <a href="#">Privacy policy</a><a href="#">Complaint portal</a>
+      </div>
+      <div>
+        <h4>Contact us</h4>
+        <div class="contact-line"><span>📍</span><span>Placeholder address, City</span></div>
+        <div class="contact-line"><span>✆</span><a href="tel:+000000000000" style="margin:0">+00 000 0000000</a></div>
+        <div class="contact-line"><span>✉</span><a href="mailto:hello@example.com" style="margin:0">hello@example.com</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Studio404 (placeholder). All rights reserved.</div>
+</footer>
+
+<script>
+'use strict';
+var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- data (placeholder) ---------- */
+var benefits = [
+  {ic:'➤',t:'Scholarship card'},{ic:'▭',t:'Laptop rewards'},
+  {ic:'☀',t:'Solar rewards'},{ic:'₵',t:'Study finance'}
+];
+var tiles = [
+  ['AI','Artificial Intelligence'],['⛨','Cyber Security'],['▣','E-commerce VA'],['◎','Digital Marketing'],
+  ['▲','Shopify & Stores'],['⟨⟩','Web Development'],['py','Python Programming'],['≋','Full-Stack Dev']
+];
+var courses = [
+  'E-commerce Virtual Assistant','Digital Marketing & AI','Online Store Business',
+  'Graphic Design & AI','UI/UX for Web & App','Website Development'
+];
+var steps = [
+  ['Create account','Sign up with your details.'],['Sign in','Log in to the candidate portal.'],
+  ['Submit application','Fill in and send your form.'],['Entry test','Attempt the online assessment.'],
+  ['Confirm admission','Complete the final step.'],['Scholarship card','Unlock your rewards.']
+];
+var stats = [[500000,'Target learners'],[30,'Expert trainers','+'],[50000,'Scholarships'],[25,'Job-ready courses','+']];
+var playlist = [
+  'Introduction to Studio404','How the scholarship works','A day in the academy',
+  'Winner story — placeholder','Course overview — placeholder','Student support — placeholder'
+];
+var partners = ['Placeholder A','Placeholder B','Placeholder C','Placeholder D','Placeholder E','Placeholder F'];
+
+/* ---------- render ---------- */
+function el(html){var d=document.createElement('div');d.innerHTML=html.trim();return d.firstChild;}
+
+document.getElementById('benefitGrid').append(...benefits.map(function(b){
+  return el('<div class="flip" tabindex="0"><div class="flip-inner">'+
+    '<div class="flip-face"><div class="ic">'+b.ic+'</div><h3>'+b.t+'</h3></div>'+
+    '<div class="flip-face flip-back"><h3>'+b.t+'</h3><button class="btn" type="button">Apply now</button></div>'+
+    '</div></div>');
+}));
+document.getElementById('tileGrid').append(...tiles.map(function(t){
+  return el('<a class="tile" href="#courses"><span class="ic">'+t[0]+'</span><div><b>'+t[1]+'</b><div class="d">View course</div></div></a>');
+}));
+document.getElementById('courseGrid').append(...courses.map(function(c){
+  return el('<article class="course"><div class="img"><span>'+c.toUpperCase()+'</span></div>'+
+    '<div class="body"><h3>'+c+'</h3><div class="by">By Studio404</div>'+
+    '<div class="stars">★★★★★<small>4.9</small></div>'+
+    '<button class="btn btn-green-sq" type="button">View details</button></div></article>');
+}));
+document.getElementById('stepRow').append(...steps.map(function(s,i){
+  return el('<div class="step"><span class="num">0'+(i+1)+'</span><div class="ic">◆</div>'+
+    '<h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>');
+}));
+document.getElementById('statsRow').append(...stats.map(function(s){
+  return el('<div class="stat"><div class="n" data-to="'+s[0]+'" data-suffix="'+(s[2]||'')+'">0'+(s[2]||'')+'</div><div class="l">'+s[1]+'</div></div>');
+}));
+document.getElementById('playlist').append(...playlist.map(function(p,i){
+  return el('<div class="pl-item'+(i===0?' active':'')+'" tabindex="0"><div class="pl-thumb"></div>'+
+    '<div><div class="t">'+p+'</div><div class="d">0'+(i+2)+':'+(10+i)+'</div></div></div>');
+}));
+document.getElementById('carTrack').append(...[0,1,2,3,4,5].map(function(i){
+  return el('<div class="car-item"><button class="play" type="button" aria-label="Play winner video '+(i+1)+'"></button></div>');
+}));
+var logosHtml = partners.concat(partners).map(function(p){
+  return '<div class="logo-chip"><div class="box">'+p+'</div><div class="cap">Partner</div></div>';
+}).join('');
+document.getElementById('logosTrack').innerHTML = logosHtml;
+
+/* playlist select */
+var plItems = [].slice.call(document.querySelectorAll('.pl-item'));
+plItems.forEach(function(it,i){
+  function sel(){plItems.forEach(function(x){x.classList.remove('active')});it.classList.add('active');
+    document.getElementById('videoLabel').textContent='Now playing — '+playlist[i]+' (placeholder)';}
+  it.addEventListener('click',sel);
+  it.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();sel();}});
+});
+
+/* ---------- hero slider ---------- */
+(function(){
+  var track=document.getElementById('heroTrack'),dots=document.getElementById('heroDots');
+  var n=track.children.length,i=0,timer;
+  for(var k=0;k<n;k++){(function(k){
+    var b=document.createElement('button');b.setAttribute('role','tab');b.setAttribute('aria-label','Slide '+(k+1));
+    b.addEventListener('click',function(){go(k);});dots.appendChild(b);
+  })(k);}
+  function go(x){i=(x+n)%n;track.style.transform='translateX(-'+(i*100)+'%)';
+    [].forEach.call(dots.children,function(d,j){d.setAttribute('aria-current',j===i?'true':'false');});}
+  function next(){go(i+1);}
+  document.getElementById('heroNext').addEventListener('click',function(){next();restart();});
+  document.getElementById('heroPrev').addEventListener('click',function(){go(i-1);restart();});
+  function start(){if(!reduce)timer=setInterval(next,5000);}
+  function restart(){clearInterval(timer);start();}
+  var hero=track.closest('.hero');
+  hero.addEventListener('mouseenter',function(){clearInterval(timer);});
+  hero.addEventListener('mouseleave',start);
+  go(0);start();
+})();
+
+/* ---------- winners carousel ---------- */
+(function(){
+  var track=document.getElementById('carTrack');
+  function step(){return track.querySelector('.car-item').offsetWidth+20;}
+  document.getElementById('carNext').addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'});});
+  document.getElementById('carPrev').addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'});});
+})();
+
+/* ---------- drawer ---------- */
+(function(){
+  var d=document.getElementById('drawer'),s=document.getElementById('scrim'),b=document.getElementById('burger');
+  function open(){d.classList.add('open');s.classList.add('open');d.setAttribute('aria-hidden','false');b.setAttribute('aria-expanded','true');}
+  function close(){d.classList.remove('open');s.classList.remove('open');d.setAttribute('aria-hidden','true');b.setAttribute('aria-expanded','false');}
+  b.addEventListener('click',open);s.addEventListener('click',close);
+  document.getElementById('drawerClose').addEventListener('click',close);
+  d.addEventListener('click',function(e){if(e.target.tagName==='A')close();});
+  addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+
+/* ---------- word reveal ---------- */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(h){
+    h.innerHTML=h.textContent.split(' ').map(function(w){return '<span>'+w+'</span>';}).join(' ');
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.3});
+  document.querySelectorAll('.reveal').forEach(function(h){io.observe(h);});
+})();
+
+/* ---------- count-up ---------- */
+(function(){
+  function run(node){
+    var to=+node.dataset.to,suffix=node.dataset.suffix||'',t0=null,dur=1800;
+    if(reduce){node.textContent=to.toLocaleString()+suffix;return;}
+    function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);var e=1-Math.pow(1-p,3);
+      node.textContent=Math.round(to*e).toLocaleString()+suffix;if(p<1)requestAnimationFrame(tick);}
+    requestAnimationFrame(tick);
+  }
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target);io.unobserve(e.target);}});},{threshold:.5});
+  document.querySelectorAll('.stat .n').forEach(function(n){io.observe(n);});
+})();
+
+/* ---------- particle network (about panel) ---------- */
+(function(){
+  var host=document.querySelector('.fx-network');if(!host)return;
+  var canvas=document.createElement('canvas');canvas.className='fx';canvas.setAttribute('aria-hidden','true');
+  host.insertBefore(canvas,host.firstChild);var ctx=canvas.getContext('2d');
+  var W=0,H=0,dpr=1,dots=[],mouse=null,raf=0,last=0,running=false,onScreen=true;
+  var COL='255,255,255',DENS=100,AREA=1920*1080,MIN=14,MAX=160,FORCE=60,SMOOTH=10,LINK=150,GRAB=400;
+  function rnd(a,b){return a+Math.random()*(b-a);}
+  function bz(mn,mx,sp){return {v:rnd(mn,mx),min:mn,max:mx,vel:(sp/100)*Math.random(),dir:Math.random()<.5?1:-1};}
+  function stepv(a,f){a.v+=a.vel*a.dir*f;if(a.v>=a.max){a.v=a.max;a.dir=-1;}else if(a.v<=a.min){a.v=a.min;a.dir=1;}}
+  function mk(x,y){var ang=Math.random()*Math.PI*2;return{x:x==null?Math.random()*W:x,y:y==null?Math.random()*H:y,
+    vx:Math.cos(ang),vy:Math.sin(ang),r:bz(1,10,20),a:bz(.1,.5,3),ox:0,oy:0};}
+  function target(){return Math.max(MIN,Math.min(MAX,Math.floor(DENS*(W*H)/AREA)));}
+  function resize(){var r=host.getBoundingClientRect();var nw=Math.max(1,Math.round(r.width)),nh=Math.max(1,Math.round(r.height));
+    if(W&&H){var sx=nw/W,sy=nh/H;dots.forEach(function(d){d.x*=sx;d.y*=sy;});}
+    W=nw;H=nh;dpr=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);var n=target();while(dots.length<n)dots.push(mk());if(dots.length>n)dots.length=n;draw();}
+  function track(e){var r=canvas.getBoundingClientRect();mouse={x:e.clientX-r.left,y:e.clientY-r.top};}
+  addEventListener('pointermove',track,{passive:true});
+  addEventListener('blur',function(){mouse=null;});
+  host.addEventListener('click',function(e){if(reduce)return;if(e.target.closest('a,button'))return;
+    var r=canvas.getBoundingClientRect();for(var i=0;i<4&&dots.length<MAX;i++)dots.push(mk(e.clientX-r.left,e.clientY-r.top));});
+  function update(f){var dist=f,ease=1-Math.pow(1-1/SMOOTH,f),cx=W/2,cy=H/2;
+    for(var i=0;i<dots.length;i++){var d=dots[i];d.x+=d.vx*dist;d.y+=d.vy*dist;stepv(d.r,f);stepv(d.a,f);var R=d.r.v;
+      if(d.x-R>W){d.x=-R;d.y=Math.random()*H;}else if(d.x+R<0){d.x=W+R;d.y=Math.random()*H;}
+      if(d.y-R>H){d.y=-R;d.x=Math.random()*W;}else if(d.y+R<0){d.y=H+R;d.x=Math.random()*W;}
+      if(mouse){var k=R/FORCE;d.ox+=((mouse.x-cx)*k-d.ox)*ease;d.oy+=((mouse.y-cy)*k-d.oy)*ease;}
+      else{d.ox+=(0-d.ox)*ease;d.oy+=(0-d.oy)*ease;}}}
+  function draw(){ctx.clearRect(0,0,W,H);var i,j;
+    var L2=LINK*LINK;ctx.lineWidth=1;
+    for(i=0;i<dots.length;i++){var a=dots[i],ax=a.x+a.ox,ay=a.y+a.oy;
+      for(j=i+1;j<dots.length;j++){var b=dots[j],bx=b.x+b.ox,by=b.y+b.oy,dx=ax-bx,dy=ay-by,q=dx*dx+dy*dy;
+        if(q>L2)continue;var al=.4*(1-Math.sqrt(q)/LINK);if(al<=0)continue;
+        ctx.strokeStyle='rgba('+COL+','+al.toFixed(3)+')';ctx.beginPath();ctx.moveTo(ax,ay);ctx.lineTo(bx,by);ctx.stroke();}}
+    if(mouse&&!reduce){for(i=0;i<dots.length;i++){var d=dots[i],x=d.x+d.ox,y=d.y+d.oy,
+      gd=Math.sqrt((x-mouse.x)*(x-mouse.x)+(y-mouse.y)*(y-mouse.y));if(gd>GRAB)continue;var ga=1-gd/GRAB;if(ga<=0)continue;
+      ctx.strokeStyle='rgba('+COL+','+ga.toFixed(3)+')';ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(mouse.x,mouse.y);ctx.stroke();}}
+    for(i=0;i<dots.length;i++){var e=dots[i];ctx.fillStyle='rgba('+COL+','+e.a.v.toFixed(3)+')';
+      ctx.beginPath();ctx.arc(e.x+e.ox,e.y+e.oy,Math.max(.1,e.r.v),0,Math.PI*2);ctx.fill();}}
+  function frame(t){if(!running)return;raf=requestAnimationFrame(frame);if(last&&t-last<7)return;
+    var dt=last?t-last:16;last=t;if(dt>100)dt=100;update(dt/16);draw();}
+  function startFx(){if(running)return;if(reduce){draw();return;}running=true;last=0;raf=requestAnimationFrame(frame);}
+  function stopFx(){running=false;cancelAnimationFrame(raf);}
+  function refresh(){stopFx();if(onScreen&&!document.hidden)startFx();else draw();}
+  if('IntersectionObserver'in window)new IntersectionObserver(function(e){onScreen=e[0].isIntersecting;refresh();}).observe(host);
+  document.addEventListener('visibilitychange',refresh);
+  if('ResizeObserver'in window)new ResizeObserver(resize).observe(host);else addEventListener('resize',resize);
+  resize();refresh();
+})();
+</script>
+</body>
+</html>

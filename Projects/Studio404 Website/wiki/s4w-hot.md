@@ -7,8 +7,8 @@ word_budget: 500
 
 ## What this is
 Work on the **Studio404 Website** [owner to confirm: which business, audience, pages and tech stack].
-The project started on 8 Dec 2026 by studying a reference site, **Hunarmand Punjab**
-(https://hunarmandpunjab.org.pk/), a Punjab digital-skills training initiative.
+Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
+(https://hunarmandpunjab.org.pk/), a digital-skills training initiative.
 
 ## Done so far (8 Dec 2026)
 - **The whole public site is studied.**
@@ -21,21 +21,20 @@ The project started on 8 Dec 2026 by studying a reference site, **Hunarmand Punj
   - 60 screenshots in `reference/hunarmand-punjab/screens/`.
 - **Shared page recipe:** green particle banner → white content → dark stats band → green footer.
   The banner comes in 6 types.
-- **Best components to learn from:**
-  - the alternating 10-step timeline (How It Works)
-  - the FAQ accordion whose open item turns green
-  - the course detail page with a meta pill and an 8/4 call-to-action card
-  - full-height login and apply cards
-- **First prototype built:** `prototypes/s4w-particle-network.html` recreates the particle background
-  in plain JS (no library), with the measured settings and four faults fixed (canvas fits, 14-dot
-  floor, 220-dot cap, respects reduced motion). [[s4w-hunarmand-homepage-study]] section 14 has the settings.
+- **Best components to learn from:** the alternating 10-step timeline (How It Works), the FAQ accordion
+  whose open item turns green, the course-detail page (meta pill + 8/4 CTA card), full-height login/apply cards.
+- **Prototypes built** (plain HTML/CSS/JS, no library, placeholder content — not copies):
+  - `prototypes/s4w-homepage-replica.html` — full working rebuild of the reference homepage (all 16
+    blocks, tokens, components, motion), with the study's fixes folded in (live hero text, sticky
+    header, reduced-motion, AA-safe green, one H1, landmarks, reserved stats height).
+  - `prototypes/s4w-particle-network.html` — the particle background on its own, with the measured
+    settings and four faults fixed. [[s4w-hunarmand-homepage-study]] section 14 has the settings.
 
 ## Reference site look (Hunarmand Punjab)
 - **Colours:** brand green `#079560`, near-black `#1A1E1D`, body text `#3C4852`.
   Bootstrap `#198754` slips in on some buttons.
 - **Fonts:** Jost headings (600) with Poppins body text.
-- **Shapes:** pill buttons (radius 100px), cards with radius 10–15px, forms with radius 6px
-  and 58px fields.
+- **Shapes:** pill buttons (radius 100px), cards 10–15px, forms 6px with 58px fields.
 - **Spacing rhythm:** 8 / 16 / 24 / 30 / 48 / 64px.
 
 ## Lessons to carry into Studio404
@@ -57,4 +56,5 @@ The project started on 8 Dec 2026 by studying a reference site, **Hunarmand Punj
 - Optional: study the signed-in candidate pages, layout only, in the owner's Chrome, with no
   personal data recorded. This needs the owner's yes.
 - Optional: run Lighthouse/PageSpeed once the rate limit clears; test with a real screen reader.
-- Next: turn these lessons into a sitemap and design tokens once the purpose is known.
+- Next: homepage replica is built; owner to confirm scope for the other pages (the pages study has the
+  shared template and 6 banner types). Real content awaits the site's confirmed purpose.
