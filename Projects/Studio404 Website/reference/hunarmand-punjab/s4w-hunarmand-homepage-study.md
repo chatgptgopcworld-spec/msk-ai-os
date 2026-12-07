@@ -182,10 +182,12 @@ Mostly Bootstrap's (576 / 768 / 992 / 1200 / 1400), plus many one-off custom one
 ### 4.4 About panel (`hp-desk-01/02`)
 - Green #079560 block, 1296×339, **top corners rounded 50px**, 50px top/bottom padding.
 - **Particles background (tsParticles):**
-  - 100 white circles, size 1–10, opacity 0.1–0.5
+  - white circles: 100 per 1920×1080 area, which comes to about **40 in this panel**; size 1–10, opacity 0.1–0.5
   - joined by white lines (150px reach, 0.4 opacity, 1px)
   - drifting at speed 2
   - **hover = "grab"** (lines reach to the cursor), **click = "push"** (adds particles)
+  - **mouse parallax:** the dots shift towards the mouse, and bigger dots move more
+  - Full settings, measurements and the same effect on other pages: **section 14**. Screenshot: `hp-particles-grab`.
 - **Black pill label** "Hunarmand Punjab": 14px 600 white, padding 5×15, radius 20.
 - Paragraph: white 16px, **60% width (720px), centred**, with bold names.
 
@@ -333,7 +335,7 @@ Most buttons are **`<button>` placed inside `<a>`**, which is invalid HTML and c
 | Effect | Where | Details |
 |---|---|---|
 | Auto slider | Hero | Swiper slide effect, 3s delay, 300ms move, endless loop, no controls |
-| Particle network | About panel | tsParticles: 100 white dots and lines, drift speed 2, cursor "grab", click "push", fps limit 120 |
+| Particle network | About panel | tsParticles 3.8.1: white dots and lines (about 40 at desktop width), drift speed 2, dots that twinkle and pulse in size, cursor **"grab"** lines, **mouse parallax**, click "push". Full settings in **section 14** |
 | Word-by-word reveal | Every `.text-reveal` H2 | Heading split into words; each starts at 0.2 opacity and fades to 1 with a **200ms stagger** per word (1s duration) when scrolled into view |
 | Fade-up on scroll | Scholarship cards, course cards (11 elements) | AOS `fade-up`, 800ms, delays 0 / 200ms |
 | Card face swap | Scholarship cards | Front scales and fades out (0.5s linear), back fades in (0.3s) |
@@ -347,7 +349,7 @@ Most buttons are **`<button>` placed inside `<a>`**, which is invalid HTML and c
 | Colour transitions | Nav links (0.15s), buttons (0.3s) | — |
 | Defined but unused here | — | `scrolls` (reverse marquee) and a `shine` stroke-text effect, probably used on other pages |
 
-There is no parallax and no sticky header. "Reduced motion" settings are respected only by Bootstrap's own parts, not by the custom effects.
+There is no sticky header and no scroll parallax. The only parallax is the **mouse parallax on the particle dots** (section 14). An earlier version of this report said "no parallax", which was wrong; corrected 2026-12-08. "Reduced motion" settings are respected only by Bootstrap's own parts, not by the custom effects.
 
 ---
 
@@ -671,3 +673,108 @@ Earlier full-page figures from Chrome (logged in): ≈2.8 MB own files, full loa
 | Faint step numbers (green 15%) | 1.2 | Decorative only |
 
 **Lesson for Studio404:** if you use a green like this for text or buttons with white, darken it to about **#06774D or darker** (5.6:1 with white) so it passes for normal-size text.
+
+---
+
+## 14. Background animations: every one, in full
+
+Measured on 2026-12-08 in the built-in browser, by reading the live settings from the page (`tsParticles.dom()[n].actualOptions` and `VANTA.current.options`) and by moving the mouse over the panel. Screenshot of the cursor effect: `hp-particles-grab`.
+
+### 14.1 The particle network (the moving dots behind "Hunarmand Punjab")
+
+**One shared component, the same settings everywhere.** The library is **tsParticles 3.8.1** (`window.tsParticles`), drawn on a `<canvas>` inside `#tsparticles`.
+
+| Setting | Value | What you see |
+|---|---|---|
+| Number of dots | 100 per 1920×1080 area (`density` on) | Depends on the canvas size: **≈40** in the homepage panel (1296 wide), **≈62** in a full-width banner (1607 wide), **2–3** on a 375px phone |
+| Colour / shape | `#ffffff`, circle | White dots |
+| Opacity | 0.1–0.5, **animated** (speed 3, random start, not synced) | The dots **twinkle** (fade in and out) |
+| Size | radius 1–10, **animated** (speed 20, random start, not synced) | The dots **pulse**, growing and shrinking quickly |
+| Lines between dots | white, up to **150px** apart, opacity **0.4**, width **1px**, no triangles | The "network" lines appear and vanish as dots move |
+| Movement | speed **2**, any direction, not straight, `outModes: out` | Slow drift; dots leave one edge and come back in |
+| Hover mode | **grab**, reach **400px**, line opacity **1** | Every dot within 400px of the cursor draws a solid line to it (the "fan" of lines in your screenshot) |
+| **Mouse parallax** | **on, force 60, smooth 10** | The dots slide towards the mouse side (details below) |
+| Click mode | **push**, 4 dots per click | Each click adds 4 dots [whether there is a cap was not checked] |
+| Mouse tracked on | `window` | It reacts to the mouse anywhere on the page, not only over the panel |
+| Frame rate | capped at **120 fps**, retina sharpness on | |
+| Pausing | pauses when the tab loses focus and when the canvas is off-screen | Good for battery and speed |
+| Background | transparent | The green comes from the panel or banner behind it |
+| Reduced motion | **no setting** | It keeps moving for users who ask the system for less motion |
+
+**How the mouse parallax works (measured):**
+- Each dot is shifted by roughly `(mouse position − canvas centre) × dot radius ÷ 60`. This is the library's formula, and the measured shifts match its direction and proportions.
+- The shift eases in over several frames (smooth 10, so each frame closes about 1/10 of the remaining gap). The layer glides rather than jumps.
+- **Bigger dots move more**, which gives a sense of depth.
+- Measured shifts for 5 dots:
+
+| Mouse at | Shift |
+|---|---|
+| Top-left corner of the panel | about **−40 to −95px** sideways and **−20 to −46px** up |
+| Far right of the window | **+45 to +121px** |
+
+- The "centre" is the middle of the **canvas**, not of the visible panel (see the sizing fault below). So with the mouse in the middle of the panel, the dots still sit shifted upwards.
+
+**Where it is used:**
+
+| Page | Host | Canvas size (1607px window) | Visible part |
+|---|---|---|---|
+| Homepage | About panel 1296×339 | 1296×648 | top 339px (52%) |
+| Courses, About, FAQs, Laptop, Solar, Scholarship, Course detail | image banner, 379–404px tall | 1607×804 | top ≈400px (50%) |
+| How It Works, News | title band 146px | 1607×804 | **top 146px (18%)** |
+| Apply Now, Login | full-height green, 1268px | 1607×804 | the canvas is **shorter** than the band, so the **bottom 464px has no dots** |
+| Contact, Certificate, CNIC search, Register, Terms, Privacy | — | none | — |
+
+**Sizing fault:** the canvas is always **half as tall as it is wide**, whatever its container's height:
+- On banners about half of the canvas is drawn but never seen.
+- On title bands more than 80% is hidden.
+- On full-height pages the canvas doesn't reach the bottom.
+- On a 375px phone it is 375×188 at the top of a 671–812px-tall green area. Only 2–3 dots show, and the rest of the banner is plain green.
+
+**On phones and tablets:** "grab" and "parallax" need a mouse, so touch users only see the drift, twinkle and pulse. A tap counts as a click and adds 4 dots.
+
+### 14.2 The complaint portal's 3D globe (`complaint.hunarmandpunjab.org.pk`)
+
+- **Library:** **Vanta.js "GLOBE"** effect on **three.js r134**. three.js comes from cdnjs. Vanta loads from jsDelivr as `vanta@latest`, which is **not pinned to a version**, so it could change or break without notice.
+- **Canvas:** full screen, inside a `fixed inset-0 -z-10` layer with background `#064E3B`.
+- **Options read from the page:**
+
+| Option | Value |
+|---|---|
+| `mouseControls` | true: the globe turns and tilts with the mouse |
+| `touchControls` | true: it follows touch drags on phones |
+| `gyroControls` | false |
+| `color` | `#10B981` (lines and dots) |
+| `color2` | `#059669` |
+| `backgroundColor` | `#064E3B` |
+| `size` | 1 |
+| `points` | 10 |
+| `maxDistance` | 20 |
+| `spacing` | 15 |
+| `showDots` | true |
+| `scale` / `scaleMobile` | 1 / 1 |
+| `minWidth` / `minHeight` | 200 / 200 |
+
+- **Other motion on that page:**
+  - the logo block and the login card fade up on load (`fadeIn`, 0.3 s, from 10px below)
+  - a soft white glow behind the logo (120px, blur 24px)
+  - Tailwind's `pulse`, `spin` and `bounce` keyframes are loaded but were not seen in use
+- **No reduced-motion handling here either.**
+
+### 14.3 All other motion on the site
+
+The homepage's moving parts are listed in section 6: hero slider, word reveal, fade-ups, card face swap, count-up, marquee, logo carousel and hover effects. The other pages add only these, from [[s4w-hunarmand-pages-study]]:
+- AOS `fade-left` and `fade-right` on the reward pages and the How It Works timeline
+- AOS `fade-up` on the course cards
+- the About page's logo carousel
+
+No other animated canvas or video background was found on any page.
+
+### 14.4 For Studio404
+
+- A **particle or network background with a light mouse parallax** feels alive at little cost. The settings above are a good starting point. Fix three things:
+  1. **Size the canvas to its container**, so it is never cropped or too short.
+  2. **Keep a minimum number of dots on phones** (or switch density off below 768px). Otherwise the effect disappears.
+  3. **Turn it off for `prefers-reduced-motion`.** tsParticles has a `motion.disable` / `motion.reduce` option for this.
+- **Track the mouse only over the section** (`detectsOn: "canvas"`), not the whole window, unless the whole page should react.
+- Keep it to **one animated background per screen**. This site does that well.
+- For a 3D background like Vanta, **pin the library version** and give phones a lighter fallback.

@@ -57,3 +57,13 @@ Append only, newest at the bottom.
   - The complaint portal is a separate Vite/Tailwind/Vanta app in another style.
   - Cloudflare 525 errors happened twice more.
 - Not covered: signed-in candidate pages (personal data; needs the owner's yes), anything that happens after a form is submitted, and the forgot-password page.
+
+## [2026-12-08] study | Background animations, in full
+- The owner asked about the moving dots behind the "Hunarmand Punjab" panel, which shift when the mouse moves. Read the live settings on every page and measured the mouse effect.
+- **Correction:** the homepage study said "no parallax". It has a **mouse parallax** (tsParticles `parallax`: force 60, smooth 10, so bigger dots move more, up to about 120px), plus a 400px cursor "grab" and dots that twinkle and pulse.
+- The same settings are used on all 12 pages that have particles (the homepage plus 11 others). The canvas is always half as tall as it is wide, so:
+  - it is cropped on banners
+  - it is too short on the Login and Apply pages
+  - only 2–3 dots show on phones
+- Recorded the complaint portal's Vanta.js GLOBE options (three.js r134, unpinned `vanta@latest`, mouse and touch controls).
+- Added section 14 to [[s4w-hunarmand-homepage-study]] and pointers in [[s4w-hunarmand-pages-study]]. Saved the screenshot `hp-particles-grab`.

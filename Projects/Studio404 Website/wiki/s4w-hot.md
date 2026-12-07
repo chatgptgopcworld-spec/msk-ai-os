@@ -16,7 +16,9 @@ The project started on 8 Dec 2026 by studying a reference site, **Hunarmand Punj
     every screen width, keyboard, speed and accessibility.
   - The other 17 pages, plus register, login and the missing 404 page:
     [[s4w-hunarmand-pages-study]].
-  - 59 screenshots in `reference/hunarmand-punjab/screens/`.
+  - Every background animation in full (homepage study, section 14): the tsParticles network with
+    cursor lines and **mouse parallax** (the same on 12 pages), and the complaint portal's Vanta 3D globe.
+  - 60 screenshots in `reference/hunarmand-punjab/screens/`.
 - **Shared page recipe:** green particle banner → white content → dark stats band → green footer.
   The banner comes in 6 types.
 - **Best components to learn from:**

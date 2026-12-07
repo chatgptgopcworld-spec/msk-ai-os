@@ -60,7 +60,7 @@ Most pages are built from one recipe:
 
 | Type | Used on | Look |
 |---|---|---|
-| **A. Image banner** | Courses, Laptop, Solar, Scholarship, About, FAQs, Course detail (no image) | Green #079560 with a tsParticles network canvas. Top and bottom padding of about 71px at 1440 wide, or 80px at 1622, so it scales with width. On the left: H1 (Jost 48/600, white) and a sub-line (Poppins 18/400, white, line-height 1.8, max width ≈856px). On the right: a promo image (1200×681 shown at **416×240**, radius **40px**, white frame) with a **"cube"** accent. The cube is a **70×70 near-black #1A1E1D square**, shifted −30/−50px so it sits at the image's bottom-left corner. Height 307–386px. |
+| **A. Image banner** | Courses, Laptop, Solar, Scholarship, About, FAQs, Course detail (no image) | Green #079560 with the tsParticles network canvas: the same twinkling dots, cursor lines and **mouse parallax** as the homepage panel, with identical settings (full details in section 14 of [[s4w-hunarmand-homepage-study]]). Top and bottom padding of about 71px at 1440 wide, or 80px at 1622, so it scales with width. On the left: H1 (Jost 48/600, white) and a sub-line (Poppins 18/400, white, line-height 1.8, max width ≈856px). On the right: a promo image (1200×681 shown at **416×240**, radius **40px**, white frame) with a **"cube"** accent. The cube is a **70×70 near-black #1A1E1D square**, shifted −30/−50px so it sits at the image's bottom-left corner. Height 307–386px. |
 | **B. Title band** | How It Works, News | Centred white H2 (Jost 32/500) on green with particles. No image and no H1. News uses a shorter 146px version (class `breadcrums`). |
 | **C. Full-height green** | Apply Now, Login | The particle band fills the screen (1,268px), with a white card (radius 10, padding 40) centred on it. |
 | **D. Card on green** | Certificate | A 520px green band holding a white form card. |
@@ -322,7 +322,7 @@ A **separate app with its own look**. It is not part of the React/Bootstrap site
   - the **Outfit** font
   - dark emerald **#065F46** buttons
   - Google Analytics 4
-  - **Vanta.js**, a full-screen WebGL background of an animated 3D globe and network lines in green
+  - **Vanta.js**, a full-screen WebGL background of an animated 3D globe and network lines in green. It turns with the mouse and with touch drags. Full options are in section 14.2 of [[s4w-hunarmand-homepage-study]].
 - **First visit:** a "Student Instructions" popup (`pg-complaint-01`). It has 4 bilingual (English + Urdu) cards with icons: Purpose, Valid Complaints, Clear Documentation (max 5 screenshots) and Track Status. The button "I Understand, Let's Start" is 446×52, radius 16. Once dismissed, the popup does not show again.
 - **Login** (`pg-complaint-02`):
   - The logo in a white circle, "Hunarmand Punjab / Complaint Management System".
