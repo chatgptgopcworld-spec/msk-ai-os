@@ -443,6 +443,8 @@ No image has `loading="lazy"` and none uses `srcset`.
 
 ## 11. Still to study (next pages)
 
+**Done 2026-12-08:** all 17 pages below (plus `/register`, `/login` and the missing 404) are covered in [[s4w-hunarmand-pages-study]]. Only the signed-in pages are still open.
+
 From the nav, dropdown and footer:
 - `/courses`, `/course-detail?course=…`
 - `/free-laptops` (Laptop Rewards), `/free-solarpanels` (Solar Rewards)

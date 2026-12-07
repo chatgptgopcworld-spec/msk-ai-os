@@ -26,7 +26,7 @@ Set up 22 Oct 2026. No sources ingested yet; inbox empty.
 - **HR ICS (PWD) STUDIO 404** ([[hr-hot|hot]]): hiring system; versioned files.
 - **AI Automation - Studio-404** ([[s404-hot|hot]]): ICS Research Portal (Netlify, Apps Script, Chrome extension); versioned.
 - **StudioMirror By Studio404** ([[sm-hot|hot]]): office edition of the owner's InvoMirror Android-mirroring app, rebranded and unlocked; build in `%USERPROFILE%\StudioMirror\`.
-- **Studio404 Website** ([[s4w-hot|hot]]): the Studio404 website [purpose to confirm]; homepage study of hunarmandpunjab.org.pk done as a reference.
+- **Studio404 Website** ([[s4w-hot|hot]]): the Studio404 website [purpose to confirm]; full UI/UX study of the reference site hunarmandpunjab.org.pk done (homepage + 17 pages).
 - **Klipr** ([[klipr-hot|hot]]): the owner's Windows desktop app turning long videos and streams into captioned vertical shorts.
 - **Real Estate & Developers** ([[fre-hot|hot]]): audit of Fareed Real Estate's web app done (49 bugs); reports not yet sent.
 - **Utube Radar** ([[ur-hot|hot]]): the owner's site utuberadar.com; UI/UX capture, design system and 10 issues (not yet fixed).
@@ -42,7 +42,7 @@ Set up 22 Oct 2026. No sources ingested yet; inbox empty.
 - AI OS adoption: fill the [BRACKETS] in [[msk-me]]; decide on a daily-brief layer and personal-notes area.
 - [[ur-hot|Utube Radar]]: fix the 10 reported issues.
 - [[cx-hot|Crypto Ebook]]: compile the Pine indicator in TradingView once; confirm screenshot rights; pick price and platform.
-- [[s4w-hot|Studio404 Website]]: confirm the site's purpose; study the reference site's other 17 pages.
+- [[s4w-hot|Studio404 Website]]: confirm the site's purpose, then turn the reference lessons into a sitemap and design tokens.
 
 ## Recently changed
 - 8 Dec 2026: new project **Studio404 Website** (Hunarmand Punjab homepage study).

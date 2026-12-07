@@ -29,7 +29,7 @@ Catalogue of every wiki page. Updated on every ingest. Format per line: link to 
 - [[fre-hot]] — Real Estate & Developers: client work for Fareed Real Estate & Developers; full audit and bug test of their business web app (`Projects/Real Estate & Developers/`; [[fre-index|its index]])
 - [[ur-hot]] — Utube Radar: UI/UX capture, design system and issue report for the owner's site utuberadar.com (`Projects/Utube Radar/`; [[ur-index|its index]])
 - [[cx-hot]] — Crypto Ebook: the owner's paid ebook Advanced Crypto Trading (Premium Edition 2026) with five bonus tools and a sales kit (`Projects/Crypto Ebook/`; [[cx-index|its index]])
-- [[s4w-hot]] — Studio404 Website: the Studio404 website [purpose to confirm]; reference study of the Hunarmand Punjab homepage (`Projects/Studio404 Website/`; [[s4w-index|its index]])
+- [[s4w-hot]] — Studio404 Website: the Studio404 website [purpose to confirm]; reference study of the Hunarmand Punjab site, homepage and 17 other pages (`Projects/Studio404 Website/`; [[s4w-index|its index]])
 - [[klipr-hot]] — Klipr: the owner's own Windows desktop app that clips long videos and live streams into on-device vertical shorts (`Projects/Klipr/`; [[klipr-index|its index]])
 
 ## Topics

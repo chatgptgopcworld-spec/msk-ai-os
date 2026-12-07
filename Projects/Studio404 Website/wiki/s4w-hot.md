@@ -11,48 +11,51 @@ The project started on 8 Dec 2026 by studying a reference site, **Hunarmand Punj
 (https://hunarmandpunjab.org.pk/), a Punjab digital-skills training initiative.
 
 ## Done so far (8 Dec 2026)
-- **Homepage fully studied:** [[s4w-hunarmand-homepage-study]], plus 28 screenshots in
-  `reference/hunarmand-punjab/screens/`.
-- **Page structure:** 16 sections over 8,569px. Built with Bootstrap 5.3 + React.
-- **Motion:** Swiper and slick sliders, tsParticles, AOS fade-ups, a word-by-word heading reveal
-  and a 2 s stats count-up.
-- **Logged out vs logged in** (section 12):
-  - A green 60 s marquee replaces the fee alert.
-  - "Candidate Login" replaces "Candidate Portal".
-  - The rest of the page is identical.
-- **Gap-fill** (section 13):
-  - the 5 hero banners (1600×662) and what each one says
-  - spacing for every section
-  - layouts from 375 to 2560px
-  - keyboard and focus
-  - speed
-  - automated accessibility
+- **The whole public site is studied.**
+  - Homepage: [[s4w-hunarmand-homepage-study]], covering both logged-in states, banners, spacing,
+    every screen width, keyboard, speed and accessibility.
+  - The other 17 pages, plus register, login and the missing 404 page:
+    [[s4w-hunarmand-pages-study]].
+  - 59 screenshots in `reference/hunarmand-punjab/screens/`.
+- **Shared page recipe:** green particle banner → white content → dark stats band → green footer.
+  The banner comes in 6 types.
+- **Best components to learn from:**
+  - the alternating 10-step timeline (How It Works)
+  - the FAQ accordion whose open item turns green
+  - the course detail page with a meta pill and an 8/4 call-to-action card
+  - full-height login and apply cards
 
 ## Reference site look (Hunarmand Punjab)
 - **Colours:** brand green `#079560`, near-black `#1A1E1D`, body text `#3C4852`.
+  Bootstrap `#198754` slips in on some buttons.
 - **Fonts:** Jost headings (600) with Poppins body text.
-- **Shapes:** pill buttons (radius 100px), rounded cards (radius 10–23px), 2px dashed step cards.
-- **Bands:** a green about panel with particles, a dark stats band and a green footer.
+- **Shapes:** pill buttons (radius 100px), cards with radius 10–15px, forms with radius 6px
+  and 58px fields.
 - **Spacing rhythm:** 8 / 16 / 24 / 30 / 48 / 64px.
 
-## Lessons to carry into Studio404 (see sections 9–10 and 13 of the study)
-1. **Borrow:** one strong brand colour, pill section labels, icon squares, numbered step cards, the card
-   face-swap hover, and a clear funnel towards Apply.
-2. **Avoid: 26 YouTube iframes loaded at once** (≈12–20 s full load). Use click-to-play thumbnails.
-3. **Avoid: hero text baked into images.** It is unreadable on phones, invisible to search, and its
-   mistakes can't be fixed (wrong domain, "Scolarship").
-4. **Reserve space for sliders and counters.** The hero slider alone gives CLS 0.36 (poor).
-5. **Check contrast early.** White on `#079560` is 3.83:1 and fails AA. `#06774D` gives 5.6:1.
-6. **Build accessibility in:**
-   - landmarks and a proper H1→H2 outline
-   - a visible focus ring
-   - keyboard-reachable video thumbnails
-   - reduced-motion support
-7. **Avoid broken HTML basics:** a `<button>` inside an `<a>`, three H1s, `#` phone/email links,
-   hot-linked third-party logos.
+## Lessons to carry into Studio404
+1. **Borrow:** one page recipe, pill section labels, icon squares, numbered steps or timeline,
+   the green-accordion FAQ, clear reward tiers, and a clear path towards Apply.
+2. **Keep the colours, fonts, heading levels and footer the same on every page.** The site has
+   3 greens, 4 web addresses, 6 pages with no footer and no 404 page.
+3. **Phones:** never shrink buttons below 14px text or 44px height. The site uses 10px and 31px.
+4. **Forms:**
+   - highlight the field being filled in
+   - make placeholders lighter than typed text
+   - use the right input types and number masks
+   - keep forms 480–640px wide
+5. **Speed:** reserve image space, since the hero shift scores 0.36 and banners jump. Use
+   click-to-play video, because pages load 17 to 26 YouTube iframes at once.
+6. **Accessibility:** white on `#079560` fails AA at 3.83:1 (`#06774D` reaches 5.6:1).
+   - Use one H1 per page.
+   - Popups need to close with Escape.
+   - Respect visitors who ask for less motion.
+7. **Keep facts in one place.** The site contradicts itself on course counts, fees and score
+   thresholds.
 
 ## Open threads
 - Confirm what the Studio404 site is for (the [BRACKETS] above and in `CLAUDE.md`).
-- Study the reference site's other 17 pages (list in section 11 of [[s4w-hunarmand-homepage-study]]).
-- Optional: run Lighthouse or PageSpeed once its rate limit clears, and test with a real screen reader
-  (NVDA).
+- Optional: study the signed-in candidate pages, layout only, in the owner's Chrome, with no
+  personal data recorded. This needs the owner's yes.
+- Optional: run Lighthouse or PageSpeed once the rate limit clears; test with a real screen reader.
+- Next step for Studio404: turn these lessons into a sitemap and design tokens once the purpose is known.

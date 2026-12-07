@@ -33,3 +33,27 @@ Append only, newest at the bottom.
   - **13.7:** automated accessibility. Brand green on white is 3.83:1 and fails AA.
 - The PageSpeed Insights API was rate-limited (429), so the speed figures were measured in the page with PerformanceObserver. No real screen reader was used.
 - Added problems 15–21 to section 10 and pointers in 4.3. Saved 8 more screenshots: `hp-hero-1..5`, `hp-tab-768-top`, `hp-tab-1024-steps` and `hp-wide-2560-top` (28 in all).
+
+## [2026-12-08] study | Hunarmand Punjab: the other 17 pages
+- Studied every remaining page logged out in the built-in browser, at desktop width and at 375px. Nothing was typed or submitted, and the owner's Chrome was not used. The pages:
+  - courses, course detail, laptop, solar, scholarship card, about
+  - how it works, FAQs, contact, news, certificate, CNIC search
+  - apply now, candidate portal (redirects to login), terms, privacy
+  - the external complaint portal
+  - plus register, login and the missing 404 page
+- Wrote [[s4w-hunarmand-pages-study]]. It covers:
+  - the site map and the shared page template with its 6 banner types
+  - every page's components and sizes
+  - a forms comparison and a phone table
+  - inconsistencies across the site (3 greens, 4 domain spellings, numbers that don't match)
+  - 9 strengths and 18 problems
+- Saved 31 screenshots (`pg-*` desktop, `pg-mob-*` phone, ≈1.2 MB).
+- Key findings:
+  - There is no 404 page.
+  - The footer is missing on 6 pages.
+  - On phones, buttons shrink to 10px text and 31px height.
+  - The forms show no highlight when a field is selected.
+  - The news page loads 17 YouTube iframes.
+  - The complaint portal is a separate Vite/Tailwind/Vanta app in another style.
+  - Cloudflare 525 errors happened twice more.
+- Not covered: signed-in candidate pages (personal data; needs the owner's yes), anything that happens after a form is submitted, and the forgot-password page.
