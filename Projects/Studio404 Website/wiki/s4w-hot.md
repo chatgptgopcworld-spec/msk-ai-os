@@ -25,7 +25,9 @@ Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
   whose open item turns green, the course-detail page (meta pill + 8/4 CTA card), full-height login/apply cards.
 - **Exact site copy (client work):** `source-mirror/hunarmand-homepage/` — the live site's own React
   SPA build saved locally (every page's media included), runs identically on a server (port 5202, via
-  `serve.py`), trackers removed, static front-end only. Owner authorised. ~16.6 MB.
+  `serve.py`), trackers removed. Owner authorised. ~16.6 MB. **Live-data backend disabled by default**
+  (no request reaches production); `set-backend.py live|off|status` toggles it, full guide in
+  `BACKEND-SETUP.md`.
 - **Prototypes built** (plain HTML/JS, no library, placeholder content — editable rebuilds, not copies):
   `prototypes/s4w-homepage-replica.html` (full homepage rebuild with the study's fixes folded in) and
   `prototypes/s4w-particle-network.html` (the particle background alone).

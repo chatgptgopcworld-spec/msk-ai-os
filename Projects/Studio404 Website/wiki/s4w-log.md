@@ -144,3 +144,8 @@ Append only, newest at the bottom.
 - **Caveat recorded in the copy's README:** write actions (login, apply, register, fee) from the copy also
   hit the **real production backend/DB** — repoint that URL to staging/mock to make the copy safe/standalone.
 - No personal data saved to the repo (rule 2): the searched record was viewed only, not stored or committed.
+
+## [2026-12-08] op | Hunarmand copy: live-data backend disabled, toggle saved
+- Decoupled `source-mirror/hunarmand-homepage/` from production: repointed the API host hard-coded in `static/js/main.0acde933.js` from `https://backend.hunarmandpunjab.org.pk` to a dead placeholder (10 occurrences). The copy now reaches no production server.
+- Added `set-backend.py` (toggle: `live` / `off` / `status`) and `BACKEND-SETUP.md` (full re-activation guide), so the real backend can be switched back on in future with one command. Updated README and wiki.
+- Verified in the browser: CNIC search now fails safely ("Something went wrong", `ERR_NAME_NOT_RESOLVED`); every network request stays on localhost, none reaches the real backend. All static pages still render identically.

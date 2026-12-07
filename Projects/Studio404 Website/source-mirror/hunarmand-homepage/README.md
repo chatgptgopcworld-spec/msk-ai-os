@@ -28,6 +28,8 @@ directly — inner pages must be reached by clicking, not by typing the URL.)
   scholarship art, team/news/grow graphics) plus the Font Awesome and slick webfonts.
 - `images/…` — the public images (5 hero banners, illustrations, about/scholarship/solar/FAQ art).
 - `serve.py` — the small SPA-fallback server above.
+- `set-backend.py` — toggles the live-data backend on/off (see below).
+- `BACKEND-SETUP.md` — the full backend/re-activation guide.
 - `3.webp`, `Abstract-Profile-Photo-Instagram-Post-1.webp` — two more illustrations.
 - favicon, manifest, logo192.
 
@@ -41,11 +43,13 @@ directly — inner pages must be reached by clicking, not by typing the URL.)
   that build. For an easy-to-edit plain-HTML version instead, see the rebuilds in
   `../../prototypes/`.
 - Every page's bundled images were downloaded, so all public pages render.
-- **The copy talks to the site's real backend** at `https://backend.hunarmandpunjab.org.pk`
-  (the API host is hard-coded in `main.js`). So dynamic, read-only features work live from the
-  copy — e.g. the CNIC **Student Record Search** returns the real record, pixel-identical to
-  production (verified 2026-12-08).
-- **Warning:** because of that, **write** actions from this copy — Candidate Login, Apply Now,
-  Register, fee/challan steps — also hit the **real production backend and database**. Do not
-  submit real or test data from this copy unless you intend it to land in production. To make the
-  copy safe/standalone, repoint that backend URL in `main.js` to a staging API or a mock.
+- **The live-data backend is DISABLED by default** (set 2026-12-08), so **no request from this
+  copy reaches production**. The API host hard-coded in `main.js` has been repointed from the
+  real server (`https://backend.hunarmandpunjab.org.pk`) to a dead placeholder. While disabled,
+  dynamic features fail safely (e.g. the CNIC **Student Record Search** shows "Something went
+  wrong"); every static page, font, image and animation still renders exactly like production.
+- **To reconnect to the real backend** (so the CNIC search and other live features work again),
+  run `python set-backend.py live`, then reload. `python set-backend.py off` disables it again
+  and `python set-backend.py status` shows the current state. Full details, and the warning that
+  **write** actions (login/apply/register/fees) hit the **real production database** when live,
+  are in `BACKEND-SETUP.md`.
