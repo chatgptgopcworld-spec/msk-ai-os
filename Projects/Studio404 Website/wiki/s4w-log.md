@@ -104,3 +104,20 @@ Append only, newest at the bottom.
   (→500,000 / 30+ / 50,000 / 25+), flip/carousel/slider/drawer work, one H1, no overflow at 375px.
   Proof: `prototypes/s4w-homepage-replica-desktop.jpg`, `s4w-homepage-replica-mobile.jpg`.
 - Next: owner to confirm scope for the other pages (pages study has the shared template and 6 banner types).
+
+## [2026-12-08] mirror | Homepage exact copy (client work)
+- Owner asked for the homepage "same to same" for a client to work on; chose "exact site copy".
+  Saved the live homepage's own built files locally so it runs identically (not a rebuild).
+- Location: `source-mirror/hunarmand-homepage/` (served as `hunarmand-homepage-copy` on port 5202).
+  Files: `index.html` (shell), `static/css/main.c5ea9a63.css`, `static/js/main.0acde933.js` (React +
+  Swiper/slick/tsParticles/AOS bundled), `static/media/` (logos, 6 course thumbs, FA + slick fonts),
+  `images/` (5 hero banners + illustration), 3.webp, Abstract-...webp, favicon/manifest/logo192, README.
+- Done as authorised client work (owner's explicit yes; rule 4 allows a source mirror with that yes).
+  **Removed the trackers** (Facebook Pixel + Cloudflare beacon); nothing else changed.
+- Tested on the local server: boots and renders exactly like the real site — real marquee, real header
+  (Home…Help Desk, CANDIDATE LOGIN, APPLY NOW), real hero banners, green about panel with the live
+  particle network (canvas 1296×648), video gallery, courses, stats, footer; mobile shows the hamburger.
+  Needs internet for the CDN CSS, YouTube and hot-linked partner logos (same as the real site).
+  Proof: `source-mirror/hunarmand-homepage-desktop.jpg`, `hunarmand-homepage-mobile.jpg`.
+- Only the homepage's images were fetched; other pages' images will 404 until fetched. The content lives
+  in the React bundle, so for easy text edits the plain-HTML rebuild in `prototypes/` is the editable one.

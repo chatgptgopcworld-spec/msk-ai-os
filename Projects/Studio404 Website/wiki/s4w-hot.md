@@ -23,12 +23,11 @@ Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
   The banner comes in 6 types.
 - **Best components to learn from:** the alternating 10-step timeline (How It Works), the FAQ accordion
   whose open item turns green, the course-detail page (meta pill + 8/4 CTA card), full-height login/apply cards.
-- **Prototypes built** (plain HTML/CSS/JS, no library, placeholder content — not copies):
-  - `prototypes/s4w-homepage-replica.html` — full working rebuild of the reference homepage (all 16
-    blocks, tokens, components, motion), with the study's fixes folded in (live hero text, sticky
-    header, reduced-motion, AA-safe green, one H1, landmarks, reserved stats height).
-  - `prototypes/s4w-particle-network.html` — the particle background on its own, with the measured
-    settings and four faults fixed. [[s4w-hunarmand-homepage-study]] section 14 has the settings.
+- **Exact homepage copy (client work):** `source-mirror/hunarmand-homepage/` — the live site's own
+  React build saved locally, runs identically on a server (port 5202), trackers removed. Owner authorised.
+- **Prototypes built** (plain HTML/JS, no library, placeholder content — editable rebuilds, not copies):
+  `prototypes/s4w-homepage-replica.html` (full homepage rebuild with the study's fixes folded in) and
+  `prototypes/s4w-particle-network.html` (the particle background alone).
 
 ## Reference site look (Hunarmand Punjab)
 - **Colours:** brand green `#079560`, near-black `#1A1E1D`, body text `#3C4852`.
