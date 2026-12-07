@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Particle network background – Studio404 prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<!--
+  Studio404 prototype: a moving dot-and-line background that follows the mouse.
+
+  Recreates the effect studied on hunarmandpunjab.org.pk (2026-12-08), where it runs on
+  tsParticles 3.8.1. This file uses no library: plain JavaScript and one <canvas> per section,
+  so it works offline. The settings in DEFAULTS are the values read from the live site.
+
+  Differences from the site (fixes for faults found in the study):
+    - the canvas always fills its section (on the site it is half as tall as it is wide,
+      so it gets cut off or stops short)
+    - at least 14 dots on any screen (the site shows 2-3 on phones)
+    - at most 220 dots (on the site, every click adds 4 dots with no limit)
+    - the animation stops when the visitor's system asks for reduced motion
+    - a click adds dots only when it lands inside the section, not on a link or button
+
+  Usage: put class "fx-network" on any section, give it a background colour, and it gets the
+  animation. Per-section settings can go in data-fx='{"grab":{"distance":300}}'.
+-->
+<style>
+  :root {
+    --green: #079560;
+    --ink: #1A1E1D;
+    --text: #3C4852;
+    --radius-panel: 50px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Poppins, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.6;
+  }
+  h1, h2 { font-family: Jost, Poppins, system-ui, sans-serif; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 0 12px; }
+  .intro { padding: 40px 0 24px; }
+  .intro h1 { color: var(--ink); font-size: 32px; font-weight: 600; margin: 0 0 6px; }
+  .intro p { margin: 0; max-width: 760px; }
+
+  /* Any section with the animation */
+  .fx-network {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--green);
+    color: #fff;
+  }
+  .fx-network > canvas.fx {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .fx-network > *:not(canvas) { position: relative; z-index: 1; }
+
+  /* 1. Panel version (like the reference site's homepage panel) */
+  .panel {
+    border-radius: var(--radius-panel) var(--radius-panel) 0 0;
+    padding: 50px 24px;
+    text-align: center;
+  }
+  .pill {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 5px 15px;
+    border-radius: 20px;
+  }
+  .panel p { max-width: 60%; margin: 16px auto 0; font-size: 16px; }
+  .panel strong { font-weight: 600; }
+
+  /* 2. Full-width banner version */
+  .banner { padding: 72px 0; margin-top: 48px; }
+  .banner h2 { font-size: 48px; font-weight: 600; line-height: 1.2; margin: 0 0 12px; }
+  .banner p { font-size: 18px; line-height: 1.8; max-width: 856px; margin: 0; }
+
+  /* Try-it controls */
+  .controls { padding: 40px 0 64px; }
+  .controls h2 { color: var(--ink); font-size: 24px; font-weight: 500; margin: 0 0 12px; }
+  .toggles { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; }
+  .toggles label { display: flex; gap: 8px; align-items: center; cursor: pointer; font-size: 15px; }
+  .toggles input { width: 18px; height: 18px; accent-color: var(--green); }
+  .btn {
+    font: 600 14px/1 Poppins, system-ui, sans-serif;
+    background: var(--green);
+    color: #fff;
+    border: 0;
+    border-radius: 100px;
+    padding: 12px 20px;
+    min-height: 44px;
+    cursor: pointer;
+  }
+  .btn:hover { background: #06774D; }
+  :focus-visible { outline: 3px solid #F0AD4E; outline-offset: 2px; }
+  .count { font-size: 14px; color: #687079; }
+
+  table { border-collapse: collapse; margin-top: 28px; width: 100%; max-width: 860px; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3e6e8; vertical-align: top; }
+  th { color: var(--ink); font-weight: 600; }
+  td:first-child { white-space: nowrap; }
+
+  @media (max-width: 768px) {
+    .panel { padding: 40px 18px; border-radius: 30px 30px 0 0; }
+    .panel p { max-width: 100%; }
+    .banner { padding: 48px 0; }
+    .banner h2 { font-size: 30px; }
+    .banner p { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap intro">
+  <h1>Particle network background</h1>
+  <p>Move your mouse over the green areas: the dots drift towards it and lines reach out to the cursor.
+     Click inside a green area to add 4 dots. Below, you can switch each part on or off.</p>
+</header>
+
+<main>
+  <!-- 1. Panel version -->
+  <div class="wrap">
+    <section class="fx-network panel" aria-label="Demo panel">
+      <span class="pill">Studio404</span>
+      <p><strong>Placeholder text.</strong> A short introduction to Studio404 goes here: who we are,
+         what we build and who it is for. The moving background sits behind the text, follows the
+         mouse with a soft depth effect, and stays light enough to keep the text easy to read.</p>
+    </section>
+  </div>
+
+  <!-- 2. Full-width banner version -->
+  <section class="fx-network banner" aria-label="Demo banner">
+    <div class="wrap">
+      <h2>Page title</h2>
+      <p>The same animation as a full-width page banner. The canvas is sized to the banner, so the
+         dots fill all of it on every screen size.</p>
+    </div>
+  </section>
+
+  <!-- Controls -->
+  <section class="wrap controls" aria-label="Animation settings">
+    <h2>Try each part</h2>
+    <div class="toggles">
+      <label><input type="checkbox" data-toggle="parallax" checked> Mouse parallax</label>
+      <label><input type="checkbox" data-toggle="grab" checked> Cursor lines (400px)</label>
+      <label><input type="checkbox" data-toggle="links" checked> Lines between dots (150px)</label>
+      <label><input type="checkbox" data-toggle="push" checked> Click adds 4 dots</label>
+      <label><input type="checkbox" data-toggle="wholeWindow" checked> React to the mouse anywhere on the page</label>
+      <label><input type="checkbox" data-toggle="reduced"> Pretend "reduce motion" is on</label>
+      <button type="button" class="btn" id="fx-reset">Reset dots</button>
+      <span class="count" id="fx-count" aria-live="polite"></span>
+    </div>
+
+    <table>
+      <caption class="count" style="text-align:left;caption-side:top;padding-bottom:6px">
+        Settings (the values read from the reference site, tsParticles 3.8.1)
+      </caption>
+      <tr><th>Part</th><th>Setting</th></tr>
+      <tr><td>Dots</td><td>White circles, 100 per 1920×1080 area (14 minimum, 220 maximum here)</td></tr>
+      <tr><td>Size</td><td>Radius 1–10px, pulses (speed 20)</td></tr>
+      <tr><td>Opacity</td><td>0.1–0.5, twinkles (speed 3)</td></tr>
+      <tr><td>Movement</td><td>Speed 2 (1px per frame at 60 fps), random direction; dots leaving one edge come back on the other</td></tr>
+      <tr><td>Lines between dots</td><td>Up to 150px apart, opacity 0.4 fading with distance, 1px</td></tr>
+      <tr><td>Cursor lines (grab)</td><td>Every dot within 400px of the mouse joins it with a line, opacity 1 fading with distance</td></tr>
+      <tr><td>Mouse parallax</td><td>Force 60, smooth 10: each dot moves by (mouse − centre) × radius ÷ 60, easing in; bigger dots move more</td></tr>
+      <tr><td>Click</td><td>Adds 4 dots at the click point</td></tr>
+      <tr><td>Frame rate</td><td>Capped at 120 fps; stops when the section is off-screen or the tab is hidden</td></tr>
+    </table>
+  </section>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  // Values read from the reference site (tsParticles 3.8.1, 2026-12-08), plus the fixes listed at the top.
+  var DEFAULTS = {
+    color: '255,255,255',
+    density: 100,              // dots per densityArea
+    densityArea: 1920 * 1080,
+    minDots: 14,               // fix: the site drops to 2-3 dots on phones
+    maxDots: 220,              // fix: the site has no limit on dots added by clicks
+    size:    { min: 1,   max: 10,  speed: 20 },
+    opacity: { min: 0.1, max: 0.5, speed: 3 },
+    moveSpeed: 2,
+    links:    { distance: 150, opacity: 0.4, width: 1 },
+    grab:     { distance: 400, opacity: 1 },
+    parallax: { force: 60, smooth: 10 },
+    pushQuantity: 4,
+    fpsLimit: 120
+  };
+
+  // Switches shared by every animated section (the checkboxes change them).
+  var toggles = { parallax: true, grab: true, links: true, push: true, wholeWindow: true, reduced: false };
+
+  var reduceQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  function motionReduced() { return toggles.reduced || reduceQuery.matches; }
+
+  function rand(a, b) { return a + Math.random() * (b - a); }
+
+  function merge(base, extra) {
+    var out = {};
+    Object.keys(base).forEach(function (k) {
+      var v = base[k];
+      out[k] = (v && typeof v === 'object') ? merge(v, {}) : v;
+    });
+    Object.keys(extra || {}).forEach(function (k) {
+      var v = extra[k];
+      out[k] = (v && typeof v === 'object' && !Array.isArray(v) && out[k] && typeof out[k] === 'object') ? merge(out[k], v) : v;
+    });
+    return out;
+  }
+
+  // A value that bounces between min and max, as tsParticles' size/opacity animation does:
+  // change per 60 fps frame = speed / 100 x a random factor (so each dot has its own pace).
+  function bouncing(min, max, speed) {
+    return { v: rand(min, max), min: min, max: max, vel: (speed / 100) * Math.random(), dir: Math.random() < 0.5 ? 1 : -1 };
+  }
+  function step(a, f) {
+    a.v += a.vel * a.dir * f;
+    if (a.v >= a.max) { a.v = a.max; a.dir = -1; }
+    else if (a.v <= a.min) { a.v = a.min; a.dir = 1; }
+  }
+
+  function makeDot(o, w, h, x, y) {
+    var angle = Math.random() * Math.PI * 2;
+    return {
+      x: x === undefined ? Math.random() * w : x,
+      y: y === undefined ? Math.random() * h : y,
+      vx: Math.cos(angle), vy: Math.sin(angle),
+      r: bouncing(o.size.min, o.size.max, o.size.speed),
+      a: bouncing(o.opacity.min, o.opacity.max, o.opacity.speed),
+      ox: 0, oy: 0                      // parallax offset
+    };
+  }
+
+  function ParticleNetwork(host, options) {
+    var o = merge(DEFAULTS, options);
+    var canvas = document.createElement('canvas');
+    canvas.className = 'fx';
+    canvas.setAttribute('aria-hidden', 'true');
+    host.insertBefore(canvas, host.firstChild);
+    var ctx = canvas.getContext('2d');
+
+    var w = 0, h = 0, dpr = 1, dots = [], mouse = null;
+    var raf = 0, last = 0, running = false, onScreen = true;
+
+    function targetCount() {
+      var n = Math.floor(o.density * (w * h) / o.densityArea);
+      return Math.max(o.minDots, Math.min(o.maxDots, n));
+    }
+
+    function resize() {
+      var r = host.getBoundingClientRect();
+      var nw = Math.max(1, Math.round(r.width)), nh = Math.max(1, Math.round(r.height));
+      if (w && h && (nw !== w || nh !== h)) {
+        var sx = nw / w, sy = nh / h;
+        dots.forEach(function (d) { d.x *= sx; d.y *= sy; });
+      }
+      w = nw; h = nh;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = targetCount();
+      while (dots.length < n) dots.push(makeDot(o, w, h));
+      if (dots.length > n) dots.length = n;
+      draw();
+    }
+
+    function reset() {
+      dots = [];
+      var n = targetCount();
+      while (dots.length < n) dots.push(makeDot(o, w, h));
+      draw();
+    }
+
+    // Mouse / touch position in canvas coordinates.
+    function track(e) {
+      var r = canvas.getBoundingClientRect();
+      var x = e.clientX - r.left, y = e.clientY - r.top;
+      var inside = x >= 0 && y >= 0 && x <= r.width && y <= r.height;
+      mouse = (toggles.wholeWindow || inside) ? { x: x, y: y } : null;
+    }
+    window.addEventListener('pointermove', track, { passive: true });
+    window.addEventListener('pointerdown', track, { passive: true });
+    window.addEventListener('pointerup', function (e) { if (e.pointerType !== 'mouse') mouse = null; });
+    window.addEventListener('pointercancel', function () { mouse = null; });
+    document.documentElement.addEventListener('pointerleave', function () { mouse = null; });
+    window.addEventListener('blur', function () { mouse = null; });
+
+    // Click inside the section adds dots (not when the click is on a link, button or field).
+    host.addEventListener('click', function (e) {
+      if (!toggles.push || motionReduced()) return;
+      if (e.target.closest && e.target.closest('a, button, input, select, textarea, label')) return;
+      var r = canvas.getBoundingClientRect();
+      var x = e.clientX - r.left, y = e.clientY - r.top;
+      for (var i = 0; i < o.pushQuantity && dots.length < o.maxDots; i++) dots.push(makeDot(o, w, h, x, y));
+    });
+
+    function update(f) {
+      var dist = (o.moveSpeed / 2) * f;                         // speed 2 = 1px per 60 fps frame
+      var ease = 1 - Math.pow(1 - 1 / o.parallax.smooth, f);    // smooth 10 = close 1/10 of the gap per frame
+      var cx = w / 2, cy = h / 2;
+      for (var i = 0; i < dots.length; i++) {
+        var d = dots[i];
+        d.x += d.vx * dist;
+        d.y += d.vy * dist;
+        step(d.r, f);
+        step(d.a, f);
+        var R = d.r.v;
+        // Leaving one edge: come back on the opposite edge at a random spot.
+        if (d.x - R > w) { d.x = -R; d.y = Math.random() * h; }
+        else if (d.x + R < 0) { d.x = w + R; d.y = Math.random() * h; }
+        if (d.y - R > h) { d.y = -R; d.x = Math.random() * w; }
+        else if (d.y + R < 0) { d.y = h + R; d.x = Math.random() * w; }
+        // Mouse parallax: shift towards the mouse side, more for bigger dots.
+        if (toggles.parallax) {
+          if (mouse) {
+            var k = R / o.parallax.force;
+            d.ox += ((mouse.x - cx) * k - d.ox) * ease;
+            d.oy += ((mouse.y - cy) * k - d.oy) * ease;
+          }
+        } else {
+          d.ox += (0 - d.ox) * ease;
+          d.oy += (0 - d.oy) * ease;
+        }
+      }
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, w, h);
+      var col = o.color, i, j, d, x, y;
+
+      if (toggles.links) {
+        var L = o.links.distance, L2 = L * L;
+        ctx.lineWidth = o.links.width;
+        for (i = 0; i < dots.length; i++) {
+          var a = dots[i], ax = a.x + a.ox, ay = a.y + a.oy;
+          for (j = i + 1; j < dots.length; j++) {
+            var b = dots[j], bx = b.x + b.ox, by = b.y + b.oy;
+            var dx = ax - bx, dy = ay - by, q = dx * dx + dy * dy;
+            if (q > L2) continue;
+            var alpha = o.links.opacity * (1 - Math.sqrt(q) / L);
+            if (alpha <= 0) continue;
+            ctx.strokeStyle = 'rgba(' + col + ',' + alpha.toFixed(3) + ')';
+            ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke();
+          }
+        }
+      }
+
+      if (toggles.grab && mouse && !motionReduced()) {
+        var G = o.grab.distance;
+        ctx.lineWidth = o.links.width;
+        for (i = 0; i < dots.length; i++) {
+          d = dots[i]; x = d.x + d.ox; y = d.y + d.oy;
+          var gd = Math.sqrt((x - mouse.x) * (x - mouse.x) + (y - mouse.y) * (y - mouse.y));
+          if (gd > G) continue;
+          var ga = o.grab.opacity * (1 - gd / G);
+          if (ga <= 0) continue;
+          ctx.strokeStyle = 'rgba(' + col + ',' + ga.toFixed(3) + ')';
+          ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+        }
+      }
+
+      for (i = 0; i < dots.length; i++) {
+        d = dots[i];
+        ctx.fillStyle = 'rgba(' + col + ',' + d.a.v.toFixed(3) + ')';
+        ctx.beginPath();
+        ctx.arc(d.x + d.ox, d.y + d.oy, Math.max(0.1, d.r.v), 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function frame(t) {
+      if (!running) return;
+      raf = requestAnimationFrame(frame);
+      if (last && t - last < 1000 / o.fpsLimit - 0.5) return;   // 120 fps cap
+      var dt = last ? t - last : 1000 / 60;
+      last = t;
+      if (dt > 100) dt = 100;                                    // after a pause, don't jump
+      update(dt / (1000 / 60));
+      draw();
+    }
+
+    function start() {
+      if (running) return;
+      if (motionReduced()) { draw(); return; }                   // a still picture only
+      running = true; last = 0;
+      raf = requestAnimationFrame(frame);
+    }
+    function stop() { running = false; cancelAnimationFrame(raf); }
+    function refresh() { stop(); if (onScreen && !document.hidden) start(); else draw(); }
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        onScreen = entries[0].isIntersecting;
+        refresh();
+      }).observe(host);
+    }
+    document.addEventListener('visibilitychange', refresh);
+    if (reduceQuery.addEventListener) reduceQuery.addEventListener('change', refresh);
+    if ('ResizeObserver' in window) new ResizeObserver(resize).observe(host);
+    else window.addEventListener('resize', resize);
+
+    resize();
+    refresh();
+
+    return {
+      refresh: refresh,
+      reset: reset,
+      count: function () { return dots.length; },
+      debug: function () { return { w: w, h: h, dots: dots, mouse: mouse, running: running }; }
+    };
+  }
+
+  // Start every section with class "fx-network".
+  var instances = [];
+  document.querySelectorAll('.fx-network').forEach(function (el) {
+    var opts = {};
+    try { opts = JSON.parse(el.getAttribute('data-fx') || '{}'); } catch (e) { opts = {}; }
+    instances.push(ParticleNetwork(el, opts));
+  });
+  window.fxNetworks = instances;                               // for testing in the console
+
+  // Controls
+  document.querySelectorAll('[data-toggle]').forEach(function (box) {
+    box.addEventListener('change', function () {
+      toggles[box.getAttribute('data-toggle')] = box.checked;
+      instances.forEach(function (n) { n.refresh(); });
+    });
+  });
+  var resetBtn = document.getElementById('fx-reset');
+  if (resetBtn) resetBtn.addEventListener('click', function () { instances.forEach(function (n) { n.reset(); }); });
+
+  var counter = document.getElementById('fx-count');
+  function showCount() {
+    if (!counter) return;
+    counter.textContent = 'Dots now: ' + instances.map(function (n) { return n.count(); }).join(' (panel) · ') + ' (banner)' +
+      (motionReduced() ? ' · reduced motion: still picture' : '');
+  }
+  showCount();
+  setInterval(showCount, 1000);
+})();
+</script>
+</body>
+</html>

@@ -10,3 +10,10 @@
 - `reference/hunarmand-punjab/screens/` — 60 screenshots:
   - homepage: logged in (`hp-desk-*`, `hp-mob-*`), logged out (`hp-out-*`), hero banners (`hp-hero-*`), tablet (`hp-tab-*`), 2560px (`hp-wide-*`), the cursor particle effect (`hp-particles-grab`)
   - other pages: desktop (`pg-*`) and phone (`pg-mob-*`)
+
+## Prototypes
+- `prototypes/s4w-particle-network.html` — standalone, no-library recreation of the reference site's
+  particle-network background (dots, links, cursor grab, mouse parallax, click-to-add), built from the
+  measured tsParticles settings, with four faults fixed (canvas fills its section, 14-dot minimum,
+  220-dot cap, respects reduced motion). Drop class `fx-network` on any section. Desktop and phone
+  proof screenshots alongside it (2026-12-08)

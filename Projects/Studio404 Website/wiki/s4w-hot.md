@@ -26,6 +26,9 @@ The project started on 8 Dec 2026 by studying a reference site, **Hunarmand Punj
   - the FAQ accordion whose open item turns green
   - the course detail page with a meta pill and an 8/4 call-to-action card
   - full-height login and apply cards
+- **First prototype built:** `prototypes/s4w-particle-network.html` recreates the particle background
+  in plain JS (no library), with the measured settings and four faults fixed (canvas fits, 14-dot
+  floor, 220-dot cap, respects reduced motion). [[s4w-hunarmand-homepage-study]] section 14 has the settings.
 
 ## Reference site look (Hunarmand Punjab)
 - **Colours:** brand green `#079560`, near-black `#1A1E1D`, body text `#3C4852`.
@@ -41,23 +44,17 @@ The project started on 8 Dec 2026 by studying a reference site, **Hunarmand Punj
 2. **Keep the colours, fonts, heading levels and footer the same on every page.** The site has
    3 greens, 4 web addresses, 6 pages with no footer and no 404 page.
 3. **Phones:** never shrink buttons below 14px text or 44px height. The site uses 10px and 31px.
-4. **Forms:**
-   - highlight the field being filled in
-   - make placeholders lighter than typed text
-   - use the right input types and number masks
-   - keep forms 480–640px wide
-5. **Speed:** reserve image space, since the hero shift scores 0.36 and banners jump. Use
-   click-to-play video, because pages load 17 to 26 YouTube iframes at once.
-6. **Accessibility:** white on `#079560` fails AA at 3.83:1 (`#06774D` reaches 5.6:1).
-   - Use one H1 per page.
-   - Popups need to close with Escape.
-   - Respect visitors who ask for less motion.
-7. **Keep facts in one place.** The site contradicts itself on course counts, fees and score
-   thresholds.
+4. **Forms:** highlight the active field, lighten placeholders, use the right input types and masks,
+   keep width 480–640px.
+5. **Speed:** reserve image space (hero shift scores 0.36); use click-to-play video (pages load 17–26
+   YouTube iframes at once).
+6. **Accessibility:** white on `#079560` fails AA at 3.83:1 (`#06774D` reaches 5.6:1). One H1 per page,
+   popups close with Escape, respect reduced motion.
+7. **Keep facts in one place.** The site contradicts itself on course counts, fees and thresholds.
 
 ## Open threads
 - Confirm what the Studio404 site is for (the [BRACKETS] above and in `CLAUDE.md`).
 - Optional: study the signed-in candidate pages, layout only, in the owner's Chrome, with no
   personal data recorded. This needs the owner's yes.
-- Optional: run Lighthouse or PageSpeed once the rate limit clears; test with a real screen reader.
-- Next step for Studio404: turn these lessons into a sitemap and design tokens once the purpose is known.
+- Optional: run Lighthouse/PageSpeed once the rate limit clears; test with a real screen reader.
+- Next: turn these lessons into a sitemap and design tokens once the purpose is known.

@@ -67,3 +67,20 @@ Append only, newest at the bottom.
   - only 2–3 dots show on phones
 - Recorded the complaint portal's Vanta.js GLOBE options (three.js r134, unpinned `vanta@latest`, mouse and touch controls).
 - Added section 14 to [[s4w-hunarmand-homepage-study]] and pointers in [[s4w-hunarmand-pages-study]]. Saved the screenshot `hp-particles-grab`.
+
+## [2026-12-08] build | Particle-network prototype (HTML)
+- The owner asked for a fully functional HTML file of the particle animation behind the homepage
+  "Hunarmand Punjab" panel.
+- Built `prototypes/s4w-particle-network.html`: standalone, no library, plain JavaScript on `<canvas>`.
+  Uses the settings measured from the reference site (tsParticles 3.8.1): white dots, 100 per
+  1920×1080 area, size 1–10 (pulse), opacity 0.1–0.5 (twinkle), move speed 2, 150px links,
+  400px cursor "grab", mouse parallax force 60 / smooth 10, click adds 4 dots, 120 fps cap.
+- Fixed four faults found in the study: the canvas fills its section (not half as tall as wide),
+  a 14-dot minimum on any screen (the site drops to 2–3 on phones), a 220-dot cap, and it respects
+  `prefers-reduced-motion` (shows a still frame). Click adds dots only inside the section, not on
+  links or buttons.
+- Any section with class `fx-network` gets the effect; demo shows a rounded panel and a full-width
+  banner, with checkboxes to switch each part on or off. Text is placeholder, not the site's (rule 3).
+- Tested in the browser: dots render and move on both demos, mouse parallax shifts dots toward the
+  cursor (measured +30px), grab lines work, 14-dot minimum holds at 375px. Proof:
+  `prototypes/s4w-particle-network-desktop.jpg`, `s4w-particle-network-mobile.jpg`.
