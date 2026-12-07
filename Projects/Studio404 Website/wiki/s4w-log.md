@@ -121,3 +121,16 @@ Append only, newest at the bottom.
   Proof: `source-mirror/hunarmand-homepage-desktop.jpg`, `hunarmand-homepage-mobile.jpg`.
 - Only the homepage's images were fetched; other pages' images will 404 until fetched. The content lives
   in the React bundle, so for easy text edits the plain-HTML rebuild in `prototypes/` is the editable one.
+
+## [2026-12-08] mirror | Homepage copy extended to the whole site
+- Owner asked to copy the other pages too. Since it is a Single Page App, one build already serves
+  every route — only each page's images were missing. Pulled all bundled media from the build's
+  `asset-manifest.json` (53 files: every course image, reward/scholarship/about/news art, fonts) plus
+  all `images/` public files referenced in `main.js` (20 files). 0 failures.
+- Added `serve.py` (SPA-fallback static server) so deep links like `/courses` and `/login` work on a
+  direct open or refresh; pointed the `hunarmand-homepage-copy` preview at it. Updated the README.
+- Verified on the local server: Home, Courses, About Us and Candidate Login all render exactly like the
+  real site with no 404s — real course cards and images, the green particle banner on inner pages, and
+  the real login form. Proof: `source-mirror/hunarmand-courses.jpg`, `hunarmand-login.jpg`.
+- Mirror now 84 files, ~16.6 MB. Static front-end only (login/apply have no live backend). Folder name
+  stays `hunarmand-homepage/` though it now serves the whole site.

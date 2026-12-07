@@ -12,10 +12,12 @@
   - other pages: desktop (`pg-*`) and phone (`pg-mob-*`)
 
 ## Source mirror (exact site copies — client work, owner authorised)
-- `source-mirror/hunarmand-homepage/` — exact local copy of the live Hunarmand Punjab homepage (its own
-  React build: index.html + static/css + static/js + media + images), runs identically on a local server
-  (`hunarmand-homepage-copy`, port 5202). Trackers removed. README inside. Desktop + phone proof
-  screenshots alongside (2026-12-08)
+- `source-mirror/hunarmand-homepage/` — exact local copy of the live Hunarmand Punjab site (its own
+  React SPA build: index.html + static/css + static/js + all page media + images + `serve.py`), runs
+  identically on a local server (`hunarmand-homepage-copy`, port 5202). One build serves every page
+  (Home, Courses, course detail, Rewards, Scholarship, About, FAQs, Contact, News, Apply, Login,
+  Register…). Trackers removed, static front-end only. README inside. Proof screenshots alongside:
+  desktop + mobile home, courses, login (2026-12-08)
 
 ## Prototypes (plain-HTML rebuilds, editable, placeholder content)
 - `prototypes/s4w-homepage-replica.html` — complete working rebuild of the Hunarmand Punjab homepage

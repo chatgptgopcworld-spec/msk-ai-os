@@ -1,27 +1,33 @@
-# Hunarmand Punjab — homepage copy (exact, local)
+# Hunarmand Punjab — site copy (exact, local)
 
-A local, same-to-same copy of the live homepage at https://hunarmandpunjab.org.pk/,
+A local, same-to-same copy of the live site at https://hunarmandpunjab.org.pk/,
 saved 2026-12-08 for client work. It is the site's own built files (React / Create React
-App), so it looks and behaves exactly like the real homepage.
+App), so it looks and behaves exactly like the real site. Because it is a Single Page App,
+one build serves **every page** — Home, Courses, course detail, Laptop/Solar Rewards,
+Scholarship Card, About, How It Works, FAQs, Contact, News, Apply, Login, Register, etc.
 
 ## Run it
 It is a Single Page App that uses absolute paths, so open it through a local web server
-(not by double-clicking `index.html`):
+(not by double-clicking `index.html`). Use the included server — it adds a route fallback so
+deep links like `/courses` and `/login` work on a direct open or refresh:
 
 ```
-python -m http.server 5202 --bind 127.0.0.1 --directory .
+python serve.py           # http://127.0.0.1:5202
 ```
 
-Then open http://localhost:5202/ . (In this vault it is also wired as the
-`hunarmand-homepage-copy` preview in `.claude/launch.json`.)
+(In this vault it is also wired as the `hunarmand-homepage-copy` preview in
+`.claude/launch.json`. A plain `python -m http.server` also works, but then only `/` loads
+directly — inner pages must be reached by clicking, not by typing the URL.)
 
 ## What is included
 - `index.html` — the page shell (trackers removed, see below).
 - `static/css/main.c5ea9a63.css` — the site's full stylesheet.
 - `static/js/main.0acde933.js` — the site's app bundle (React + Swiper, slick, tsParticles,
   AOS, Bootstrap are inside it).
-- `static/media/…` — logos, 6 course thumbnails, the Font Awesome and slick webfonts.
-- `images/…` — the 5 hero banners and the illustration.
+- `static/media/…` — all bundled images for every page (course thumbnails, reward and
+  scholarship art, team/news/grow graphics) plus the Font Awesome and slick webfonts.
+- `images/…` — the public images (5 hero banners, illustrations, about/scholarship/solar/FAQ art).
+- `serve.py` — the small SPA-fallback server above.
 - `3.webp`, `Abstract-Profile-Photo-Instagram-Post-1.webp` — two more illustrations.
 - favicon, manifest, logo192.
 
@@ -34,7 +40,6 @@ Then open http://localhost:5202/ . (In this vault it is also wired as the
 - The page content lives inside the React bundle (`main.js`), so editing text means editing
   that build. For an easy-to-edit plain-HTML version instead, see the rebuilds in
   `../../prototypes/`.
-- Deep links (e.g. `/courses`) need a server that serves `index.html` for every route; the
-  homepage (`/`) works as-is.
-- Only the **homepage**'s images were downloaded. Other pages will show broken images until
-  their assets are fetched too.
+- Every page's bundled images were downloaded, so all public pages render. Pages that need a
+  live backend (login/apply submissions, dynamic candidate data) will not have a working API —
+  this is a static front-end copy.

@@ -23,8 +23,9 @@ Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
   The banner comes in 6 types.
 - **Best components to learn from:** the alternating 10-step timeline (How It Works), the FAQ accordion
   whose open item turns green, the course-detail page (meta pill + 8/4 CTA card), full-height login/apply cards.
-- **Exact homepage copy (client work):** `source-mirror/hunarmand-homepage/` — the live site's own
-  React build saved locally, runs identically on a server (port 5202), trackers removed. Owner authorised.
+- **Exact site copy (client work):** `source-mirror/hunarmand-homepage/` — the live site's own React
+  SPA build saved locally (every page's media included), runs identically on a server (port 5202, via
+  `serve.py`), trackers removed, static front-end only. Owner authorised. ~16.6 MB.
 - **Prototypes built** (plain HTML/JS, no library, placeholder content — editable rebuilds, not copies):
   `prototypes/s4w-homepage-replica.html` (full homepage rebuild with the study's fixes folded in) and
   `prototypes/s4w-particle-network.html` (the particle background alone).
