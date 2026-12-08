@@ -21,6 +21,11 @@ class SpaHandler(SimpleHTTPRequestHandler):
 
     def do_GET(self):
         path = self.translate_path(self.path)
+        # /dev-admin and /dev-admin/ -> the admin panel (dev-admin/index.html)
+        if self.path.split('?')[0].rstrip('/') == '/dev-admin':
+            q = self.path[len(self.path.split('?')[0]):]
+            self.path = '/dev-admin/index.html' + q
+            return super().do_GET()
         if not os.path.exists(path) or os.path.isdir(path):
             # Not a real file: let the SPA's index.html handle the route.
             if not (self.path.startswith('/static/') or self.path.startswith('/images/')):

@@ -149,3 +149,92 @@ Append only, newest at the bottom.
 - Decoupled `source-mirror/hunarmand-homepage/` from production: repointed the API host hard-coded in `static/js/main.0acde933.js` from `https://backend.hunarmandpunjab.org.pk` to a dead placeholder (10 occurrences). The copy now reaches no production server.
 - Added `set-backend.py` (toggle: `live` / `off` / `status`) and `BACKEND-SETUP.md` (full re-activation guide), so the real backend can be switched back on in future with one command. Updated README and wiki.
 - Verified in the browser: CNIC search now fails safely ("Something went wrong", `ERR_NAME_NOT_RESOLVED`); every network request stays on localhost, none reaches the real backend. All static pages still render identically.
+
+## [2026-12-08] study | Signed-in candidate portal added to the Hunarmand reference
+- Owner logged into their own candidate account on hunarmandpunjab.org.pk and asked to capture the
+  authenticated **candidate portal** in the fee-NOT-paid state (red "Fee Pending / challan (PSID)
+  generated" banner). Studied read-only in the owner's Chrome: no form submitted, nothing paid or changed.
+- Covered the shared portal shell (desktop-only red fee-pending bar; sidebar card with avatar, id, amber
+  Fee Pending chip, 6 nav items + Sign Out) and all 5 pages: `/admission-result` (result card + pay fee +
+  PSID), `/profile` (locked verified record + change password), `/payments` (PSID, PKR 3,250 challan,
+  how-to-pay tabs, challan history), `/progress` (4 stat tiles + 5-step milestone tracker), `/complaints`
+  (ticket form + complaint history chat). Plus mobile: red bar hidden, portal nav moves into the hamburger
+  "Menu" drawer.
+- New report `reference/hunarmand-punjab/s4w-hunarmand-portal-study.md` (tokens, components, badges,
+  routes, mobile, lessons). 13 screenshots added (`portal-desk-01..09`, `portal-mob-01..03`); screens
+  folder now 73.
+- **Privacy (rules 1-2):** every candidate name, roll no, CNIC, PSID/challan number, email, phone, parent
+  name, DOB and address masked in both the screenshots and the write-up before saving. One mobile-menu
+  frame that re-rendered the real name was re-masked and the unmasked capture discarded, not saved.
+
+## [2026-12-08] op | Local copy: dummy "after login" candidate portal (demo mode)
+- Owner wanted to see the candidate portal's logged-in state on the local copy. Real login on the
+  copy is not possible inside Claude's browser pane — the pane blocks the copy's cross-origin login
+  to the real production backend (ERR_BLOCKED_BY_CLIENT), and the copy's backend is kept off anyway.
+- Built a safe, reversible **demo mode** instead: new `source-mirror/hunarmand-homepage/s4w-demo.js`
+  (loaded before the app bundle via a tag added to `index.html`). On `?demo=1` it seeds a dummy
+  student + a fake-JWT session and intercepts `fetch`/`XMLHttpRequest` so every `/api/...` call
+  returns **dummy JSON** (profile = Demo Student, fee pending, PKR 3,250 challan; complaints empty).
+  No request reaches any backend; no real PII. The real response shape was learned from the owner's
+  own session but every value was replaced with dummy before use.
+- Verified all 5 portal pages render with dummy data: admission result (Score 82%, Pass), My Profile
+  (dummy CNIC/father/contact/address, 2 courses), Fee & Challans (pending, dummy PSID/challan), My
+  Progress (milestone tracker), Complaints (empty). Proof: `source-mirror/demo-screens/demo-01..04.jpg`.
+- Turn on: `http://localhost:5202/<route>?demo=1`. Off: `localStorage.removeItem('s4w_demo')`, or delete
+  `s4w-demo.js` + its tag in `index.html`. Backend left OFF (safe default). Guide in the copy's README.
+- Note: the local server (serve.py) is started via the device shell and gets killed a few minutes after
+  each turn; the demo runs client-side once loaded, so it survives, but a fresh full reload needs the
+  server restarted.
+
+## [2026-12-08] mirror | LMS login page brought onto the local copy
+- Owner asked to bring the LMS login page onto the local site. The LMS runs on the Graphy/Spayee
+  platform; its login page is `lms.hunarmandpunjab.pk/t/public/login` (served in the "Log in to
+  Hunarmand Punjab" modal via an iframe).
+- Captured the rendered login card and saved a faithful, **display-only** static snapshot:
+  `source-mirror/hunarmand-homepage/lms-login.html` (platform CSS from Graphy's CDN; looks identical
+  online). Real form submit neutralised (`action="#"`) so nothing reaches the LMS backend.
+- Routed the local portal's **LMS** link to it: `s4w-demo.js` now intercepts clicks on the LMS anchor
+  and `window.open` to that host and sends them to `/lms-login.html`. Verified: clicking LMS in the
+  demo portal lands on the local LMS login page. Proof: `source-mirror/demo-screens/demo-05-lms-login.jpg`.
+- Reversible: delete `lms-login.html` and remove the LMS-routing / window.open block from `s4w-demo.js`.
+
+## [2026-12-08] mirror | LMS sign-up page added + cross-linked with login
+- Owner noticed the login snapshot's "Sign up" was not wired. The sign-up is a view-swap in the Graphy
+  login widget (no separate URL; /t/public/signup is 404). Captured the "Create an account" card (Name,
+  Email, Password) from the live widget and saved `source-mirror/hunarmand-homepage/lms-signup.html`
+  (faithful, display-only; real submit neutralised).
+- Cross-linked the two local snapshots: login's "Sign up" -> /lms-signup.html, sign-up's "Log in" ->
+  /lms-login.html (via location.pathname so the page's <base> tag doesn't send them to the real site).
+  Verified both directions in the pane. Proof: `source-mirror/demo-screens/demo-06-lms-signup.jpg`.
+
+## [2026-12-08] note | Main site ↔ LMS architecture recorded
+- Recorded how the two systems relate (in the portal study, section 10): the main candidate portal is a
+  custom app with its own backend/DB; the LMS is a separate Graphy/Spayee platform with its own login
+  and DB; the two are linked by an SSO token (`POST /api/users/lms-sso-token`) that the portal's LMS
+  button uses to auto-log the candidate in, activated after fee verification. A direct LMS sign-up makes
+  a separate, unlinked Graphy account.
+
+
+## [2026-12-08] mirror | /dev-admin backend control panel built + wired to the demo portal
+- Built `source-mirror/hunarmand-homepage/dev-admin.html`: a premium, single-file admin SPA for the
+  local copy. Login gate admin@studio404.dev / admin123 (sessionStorage, display-only). Sections:
+  Dashboard (KPI cards + SVG enrolments bar chart + fee-collection donut + recent candidates),
+  Candidates (search/filter + full CRUD, auto roll-number), Courses (grid + CRUD, 11 real programmes),
+  Fees & Challans (mark Paid/Pending), Complaints (tickets + reply), Settings (site config +
+  export/import/reset + active-candidate selector).
+- DB is client-side only: localStorage `s4w_admin_db`, seeded with 14 dummy candidates + challans +
+  6 complaints. No server, no backend, no real PII. Verified in the pane: login, dashboard, candidates
+  table, add/edit modal (all fields), settings.
+- Wired to the demo portal: extended `s4w-demo.js` to read `s4w_admin_db` and render its ACTIVE
+  candidate in the `?demo=1` portal (falls back to the built-in Demo Student if no admin DB). Proven:
+  with active candidate Fatima Raza (feeStatus Paid) the portal shows her record + the **Fee Verified /
+  LMS active** banner — which also captures the paid/verified portal state that was previously unseen.
+- README updated with a /dev-admin section. Reversible: delete dev-admin.html to remove.
+
+## [2026-12-08] mirror | /dev-admin: two portals, Website CMS, live device preview, custom dropdowns
+- Admin moved to `dev-admin/` (served at /dev-admin/; serve.py routes it). Login asks Student Database vs
+  Website Content; sidebar switcher. Website Content edits header/nav, homepage hero + sections, pages
+  (CRUD + SEO), footer. Live Preview with Desktop/Laptop/Tablet/Mobile/custom width + rotate; editors
+  show a side preview that updates as you type. Custom dropdown component replaces native selects
+  (owner asked for premium dropdowns). Verified in the pane. Preview renders a clean responsive build of
+  the content; it does not rewire the mirrored React site.

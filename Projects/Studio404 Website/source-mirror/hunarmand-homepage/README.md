@@ -53,3 +53,72 @@ directly — inner pages must be reached by clicking, not by typing the URL.)
   and `python set-backend.py status` shows the current state. Full details, and the warning that
   **write** actions (login/apply/register/fees) hit the **real production database** when live,
   are in `BACKEND-SETUP.md`.
+
+## Demo mode (dummy "after login" candidate portal — `s4w-demo.js`)
+A standalone demo that renders the candidate portal in its logged-in state with **purely
+dummy data**, with **no backend and no real candidate info**. Useful for showing the
+post-login portal (profile, fees, progress, complaints) without signing in.
+
+- **Turn on:** open any portal route with `?demo=1`, e.g.
+  `http://localhost:5202/admission-result?demo=1` (also `/profile`, `/payments`,
+  `/progress`, `/complaints`). The flag is remembered in `localStorage` (`s4w_demo=1`)
+  for that browser.
+- **How it works:** `s4w-demo.js` (loaded before the app bundle via a tag in `index.html`)
+  seeds a dummy student + a fake JWT session, then intercepts `fetch` and `XMLHttpRequest`
+  so every `/api/...` call returns dummy JSON (`/users/profile` → a Demo Student record,
+  fee pending, PKR 3,250 challan; complaints → empty). No request reaches any backend.
+- **Turn off / remove:** clear the flag with `localStorage.removeItem('s4w_demo')` (then a
+  normal reload shows the login page), or to remove the feature entirely delete
+  `s4w-demo.js` and its `<script src="/s4w-demo.js">` tag from `index.html`.
+- Dummy identity only: Demo Student, HM-DEMO-2026-0001, demo.student@example.com, CNIC
+  35201-0000000-0, courses "Artificial Intelligence (AI)" + "Graphic Design". No real PII.
+- Proof screenshots: `source-mirror/demo-screens/demo-01..04.jpg`.
+
+## LMS login page (local snapshot — `lms-login.html`)
+The real LMS runs on the **Graphy/Spayee** platform; its login lives at
+`https://lms.hunarmandpunjab.pk/t/public/login` (shown in the "Log in to Hunarmand Punjab"
+modal via an iframe). `lms-login.html` is a **faithful, display-only static snapshot** of that
+login card, served locally at `http://localhost:5202/lms-login.html`. Platform CSS loads from
+Graphy's CDN, so it looks identical when online. The form's real submit is **neutralised**
+(`action="#"`), so nothing reaches the LMS backend — display only. In demo mode (`s4w-demo.js`)
+the portal's **LMS** link (and `window.open`) are routed to this local page. Proof:
+`source-mirror/demo-screens/demo-05-lms-login.jpg`.
+
+`lms-signup.html` is the matching **sign-up page** snapshot ("Create an account": Name, Email,
+Password), display-only. The two cross-link: the login page's **Sign up** goes to `/lms-signup.html`
+and the sign-up page's **Log in** back to `/lms-login.html`. Proof: `demo-06-lms-signup.jpg`.
+
+
+## /dev-admin — local backend control panel (dev-admin.html)
+A premium, self-contained admin panel for the local copy. Open
+`http://localhost:5202/dev-admin/` (file: `dev-admin/index.html`; `dev-admin.html` just redirects there). Demo login: **admin@studio404.dev / admin123**
+(stored in `sessionStorage`, display-only; no real auth).
+
+- **What it controls:** the whole local website + its data — Dashboard (KPIs, enrolments
+  bar chart, fee-collection donut), Candidates (searchable table + full CRUD: add/edit/view/
+  delete, auto roll-number), Courses (card grid + CRUD, 11 real programmes), Fees & Challans
+  (mark Paid/Pending), Complaints (ticket list + reply), Settings (site name, processing fee,
+  due date, UAN, currency).
+- **Database:** lives entirely in the browser, `localStorage` key `s4w_admin_db` (seeded on
+  first load with 14 dummy candidates + challans + 6 complaints). No server, no backend, no
+  real PII. Export / Import (JSON) and Reset-to-seed in Settings.
+- **Linked to the demo portal:** Settings has an **Active demo candidate** selector. The demo
+  shim (`s4w-demo.js`) reads `s4w_admin_db` and renders that candidate in the `?demo=1` portal,
+  so edits here flow straight into the candidate view — e.g. flip a candidate to **Paid** and
+  the portal shows the **Fee Verified / LMS active** state. Without the admin DB the portal
+  falls back to the built-in Demo Student.
+- **Reversible:** delete `dev-admin.html` to remove it; it touches nothing else.
+
+### Two portals + Website CMS (added 2026-12-08)
+- The login screen asks which portal to open: **Student Database** (candidates, courses, fees,
+  complaints, settings) or **Website Content**. A switcher in the sidebar flips between them later.
+- **Website Content** controls the site's content model: Header & Nav (logo, tagline, menu links, top
+  buttons), Homepage (hero + sections: on/off, reorder, edit, add/delete), Pages (CRUD with slug,
+  status, SEO title/description, content) and Footer (about, link columns, contact, socials, copyright).
+  Stored in the same `s4w_admin_db` under `site`.
+- **Live Preview:** device toggles Desktop 1440 / Laptop 1280 / Tablet 768 / Mobile 390, custom width,
+  rotate, page picker, open in a new tab. Every editor has a side-by-side preview that updates as you type.
+  The preview renders a clean responsive build of the content (real breakpoints inside an iframe); the
+  mirrored React site itself is not rewired by these edits.
+- All dropdowns are a custom component (styled menu, keyboard support); no native browser menus.
+- `serve.py` routes `/dev-admin` and `/dev-admin/` to the admin.

@@ -16,9 +16,12 @@ Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
     every screen width, keyboard, speed and accessibility.
   - The other 17 pages, plus register, login and the missing 404 page:
     [[s4w-hunarmand-pages-study]].
+  - The **signed-in candidate portal** (owner's own account, fee-not-paid state):
+    [[s4w-hunarmand-portal-study]] — fee-pending alert bar, sidebar nav, and all 5 portal pages
+    (Admission result, My Profile, Fee & Challans, My Progress, Complaints). All PII masked.
   - Every background animation in full (homepage study, section 14): the tsParticles network with
     cursor lines and **mouse parallax** (the same on 12 pages), and the complaint portal's Vanta 3D globe.
-  - 60 screenshots in `reference/hunarmand-punjab/screens/`.
+  - 73 screenshots in `reference/hunarmand-punjab/screens/` (public site + candidate portal, PII masked).
 - **Shared page recipe:** green particle banner → white content → dark stats band → green footer.
   The banner comes in 6 types.
 - **Best components to learn from:** the alternating 10-step timeline (How It Works), the FAQ accordion
@@ -28,6 +31,17 @@ Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
   `serve.py`), trackers removed. Owner authorised. ~16.6 MB. **Live-data backend disabled by default**
   (no request reaches production); `set-backend.py live|off|status` toggles it, full guide in
   `BACKEND-SETUP.md`.
+- **Demo mode** (`s4w-demo.js`, opt-in via `?demo=1`): renders the candidate portal's logged-in state
+  with **dummy data**, no backend, no real PII (profile/fees/progress/complaints). Real login on the
+  copy is blocked by Claude's browser pane, so this is the way to show the after-login portal. Proof:
+  `source-mirror/demo-screens/`; guide in the copy's README.
+- **LMS login page** mirrored locally: `source-mirror/hunarmand-homepage/lms-login.html` (faithful,
+  display-only snapshot of the Graphy login card). The portal's LMS link routes to it in demo mode.
+- **/dev-admin** (`source-mirror/hunarmand-homepage/dev-admin.html`): a premium, self-contained backend
+  control panel for the local copy (login admin@studio404.dev / admin123). Dashboard + full CRUD for
+  candidates, courses, fees/challans, complaints, settings. DB is client-side only (`localStorage`
+  s4w_admin_db, dummy data). Its **Active demo candidate** drives the `?demo=1` portal via s4w-demo.js,
+  so admin edits flow into the candidate view (incl. the Paid/Fee-Verified state).
 - **Prototypes built** (plain HTML/JS, no library, placeholder content — editable rebuilds, not copies):
   `prototypes/s4w-homepage-replica.html` (full homepage rebuild with the study's fixes folded in) and
   `prototypes/s4w-particle-network.html` (the particle background alone).
@@ -55,8 +69,9 @@ Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
 
 ## Open threads
 - Confirm what the Studio404 site is for (the [BRACKETS] above and in `CLAUDE.md`).
-- Optional: study the signed-in candidate pages, layout only, in the owner's Chrome, with no
-  personal data recorded. This needs the owner's yes.
+- Candidate portal (fee-not-paid state) now studied — [[s4w-hunarmand-portal-study]]. Still unseen:
+  the LMS internals (external lms.hunarmandpunjab.pk). The paid/verified candidate state is now
+  reproducible via /dev-admin (set a candidate to Paid -> portal shows Fee Verified / LMS active).
 - Optional: run Lighthouse/PageSpeed once the rate limit clears; test with a real screen reader.
 - Next: homepage replica is built; owner to confirm scope for the other pages (the pages study has the
   shared template and 6 banner types). Real content awaits the site's confirmed purpose.
