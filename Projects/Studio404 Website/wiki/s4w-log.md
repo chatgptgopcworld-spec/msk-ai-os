@@ -249,3 +249,8 @@ Append only, newest at the bottom.
 - Owner paid the processing fee; re-captured all 5 portal pages in the same `candidate-portal/` files (overwriting the pre-payment set, which stays in git at 428350b).
 - Changes recorded: top banner red "Fee Pending" → green "Fee Verified: LMS Portal now active"; sidebar badge Fee Pending → Fee Verified; profile badge → "Fee: Verified & Paid"; Fee & Challans → "Fee Paid & Verified", status Pending → Paid (overview + challan history); My Progress → Fee Verification Paid, step 3 "Paid & Verified", step 4 LMS "Active" (credentials dispatched). Complaints page unchanged except the shared banner.
 - Same method (localStorage capture → one combined download → split on disk, tokens scrubbed, nav rewired). Verified each renders post-payment from the copy. Updated `index.html` and `README.md` (now post-payment, with a before/after summary).
+
+## [2026-12-10] op | Candidate Portal wired into the copy (after-paid, real routes)
+- Integrated the after-paid portal snapshots into the exact copy so the local site is complete, portal included. `serve.py` now serves the 5 snapshots at the real live routes (`/admission-result`, `/profile`, `/payments`, `/progress`, `/complaints`).
+- Added `s4w-portal-routes.js` (loaded from `index.html`): forces those routes to full-load (the backend is off, so React can't render them), and on the login page sends the Login button straight into the portal. Skipped when demo mode (`s4w-demo.js`) is on. Rewired the snapshots' nav from sibling files back to the real routes.
+- Verified end-to-end in the copy: homepage → Candidate Login → Login → after-paid portal (green "Fee Verified" banner, real data); sidebar moves between pages; direct routes work.

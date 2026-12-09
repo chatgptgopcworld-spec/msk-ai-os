@@ -30,6 +30,9 @@ directly — inner pages must be reached by clicking, not by typing the URL.)
 - `serve.py` — the small SPA-fallback server above.
 - `set-backend.py` — toggles the live-data backend on/off (see below).
 - `BACKEND-SETUP.md` — the full backend/re-activation guide.
+- `candidate-portal/` — the logged-in Candidate Portal saved as static snapshots
+  (after-paid state), wired into the site — see "Logged-in portal" below.
+- `s4w-portal-routes.js` — tiny shim that wires the portal into the site (loaded from `index.html`).
 - `3.webp`, `Abstract-Profile-Photo-Instagram-Post-1.webp` — two more illustrations.
 - favicon, manifest, logo192.
 
@@ -53,6 +56,28 @@ directly — inner pages must be reached by clicking, not by typing the URL.)
   and `python set-backend.py status` shows the current state. Full details, and the warning that
   **write** actions (login/apply/register/fees) hit the **real production database** when live,
   are in `BACKEND-SETUP.md`.
+
+## Logged-in portal — after-paid, real data (`candidate-portal/` + `s4w-portal-routes.js`)
+The real logged-in Candidate Portal, captured from the live account in its **after-paid**
+state (Fee Verified & Paid, LMS active) and wired into this copy so the local site is complete,
+portal included. Because the backend is off, React can't render these live, so `serve.py` serves
+the saved snapshots at the site's **real routes**:
+
+| Route | Page |
+|---|---|
+| `/admission-result` | Admission Details |
+| `/profile` | My Profile |
+| `/payments` | Fee & Challans |
+| `/progress` | My Progress |
+| `/complaints` | Complaints & Help |
+
+**How to reach it:** open the site, click **Candidate Login**, then **Login** (no credentials
+needed — the backend is off) and you land in the after-paid portal; the sidebar moves between the
+pages. You can also open any route above directly. `s4w-portal-routes.js` (loaded from
+`index.html`) forces these links to full-load so the server hands over the snapshot instead of
+React. It is skipped when demo mode is on (below). The snapshots keep the **real candidate data**
+by the owner's instruction; see `candidate-portal/README.md` for the capture details and the
+pre-payment version (git `428350b`).
 
 ## Demo mode (dummy "after login" candidate portal — `s4w-demo.js`)
 A standalone demo that renders the candidate portal in its logged-in state with **purely

@@ -14,6 +14,17 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
+# Logged-in Candidate Portal (after-paid state): serve the saved static snapshots
+# at their real live routes, so the local copy is the complete site incl. the portal.
+# The backend is disabled, so React can't render these live; these snapshots stand in.
+PORTAL_ROUTES = {
+    '/admission-result': '/candidate-portal/admission-details.html',
+    '/profile':          '/candidate-portal/my-profile.html',
+    '/payments':         '/candidate-portal/fee-challans.html',
+    '/progress':         '/candidate-portal/my-progress.html',
+    '/complaints':       '/candidate-portal/complaints-help.html',
+}
+
 
 class SpaHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
@@ -21,6 +32,11 @@ class SpaHandler(SimpleHTTPRequestHandler):
 
     def do_GET(self):
         path = self.translate_path(self.path)
+        clean = self.path.split('?')[0].rstrip('/')
+        # Candidate Portal routes -> the saved after-paid snapshots.
+        if clean in PORTAL_ROUTES:
+            self.path = PORTAL_ROUTES[clean]
+            return super().do_GET()
         # /dev-admin and /dev-admin/ -> the admin panel (dev-admin/index.html)
         if self.path.split('?')[0].rstrip('/') == '/dev-admin':
             q = self.path[len(self.path.split('?')[0]):]

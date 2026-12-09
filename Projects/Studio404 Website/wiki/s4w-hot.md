@@ -35,7 +35,9 @@ Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
   in `candidate-portal/` (Admission Details, My Profile, Fee & Challans, My Progress, Complaints & Help).
   Now the **post-payment** state (Fee Verified & Paid, LMS active); the **pre-payment** version (Fee
   Pending) is in git at commit 428350b (before/after in the diff). Real data kept (owner's instruction),
-  tokens scrubbed. Serves at `/candidate-portal/`.
+  tokens scrubbed. **Wired into the copy** at the real routes (`serve.py` + `s4w-portal-routes.js`):
+  homepage → Candidate Login → Login lands in the after-paid portal; sidebar nav works. Also at
+  `/candidate-portal/`.
 - **Demo mode** (`s4w-demo.js`, opt-in via `?demo=1`): renders the candidate portal's logged-in state
   with **dummy data**, no backend, no real PII (profile/fees/progress/complaints). Real login on the
   copy is blocked by Claude's browser pane, so this is the way to show the after-login portal. Proof:

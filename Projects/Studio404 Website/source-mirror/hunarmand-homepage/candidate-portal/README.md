@@ -53,3 +53,10 @@ cd ..          # source-mirror/hunarmand-homepage
 python serve.py
 ```
 Then open `http://localhost:5202/candidate-portal/`.
+
+## Wired into the site
+These snapshots are also served at the site's **real portal routes** (`/admission-result`,
+`/profile`, `/payments`, `/progress`, `/complaints`) by `serve.py`, so the local copy is the
+complete site including the logged-in portal. From the homepage: **Candidate Login → Login** (no
+credentials — backend is off) lands here. The nav links inside these files point to those real
+routes. See the parent `README.md` ("Logged-in portal") and `../s4w-portal-routes.js`.
