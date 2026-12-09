@@ -27,6 +27,11 @@ class SpaHandler(SimpleHTTPRequestHandler):
             self.path = '/dev-admin/index.html' + q
             return super().do_GET()
         if not os.path.exists(path) or os.path.isdir(path):
+            # A real sub-folder that has its own index.html (e.g. candidate-portal/)
+            # -> serve that, don't fall through to the SPA.
+            if os.path.isdir(path) and os.path.exists(os.path.join(path, 'index.html')):
+                self.path = self.path.split('?')[0].rstrip('/') + '/index.html'
+                return super().do_GET()
             # Not a real file: let the SPA's index.html handle the route.
             if not (self.path.startswith('/static/') or self.path.startswith('/images/')):
                 self.path = '/index.html'

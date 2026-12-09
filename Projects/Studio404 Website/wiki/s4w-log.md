@@ -238,3 +238,9 @@ Append only, newest at the bottom.
   show a side preview that updates as you type. Custom dropdown component replaces native selects
   (owner asked for premium dropdowns). Verified in the pane. Preview renders a clean responsive build of
   the content; it does not rewire the mirrored React site.
+
+## [2026-12-10] op | Candidate Portal captured (pre-payment) into the copy
+- Owner logged into their own candidate account on the live site; captured all 5 portal pages as static HTML snapshots into `source-mirror/hunarmand-homepage/candidate-portal/`: Admission Details (`/admission-result`), My Profile (`/profile`), Fee & Challans (`/payments`), My Progress (`/progress`), Complaints & Help (`/complaints`). Plus `index.html` (landing) and `README.md`.
+- This is the **pre-payment** state (account shows Fee Pending). A second capture is planned **after** the owner pays the processing fee, to record the changes.
+- Capture method: saved each page's rendered DOM via a browser Blob download (bytes never routed through the model), stripped the React/JS bundle so snapshots render standalone, scrubbed session tokens/auth query-strings (`REDACTED_TOKEN`), and rewrote portal nav links to the sibling snapshot files.
+- **Real candidate data is kept** in these files by the owner's explicit instruction (their own record), overriding the project's usual no-PII-in-files rule for this folder. Verified each page renders pixel-faithfully from the copy's server; patched `serve.py` to serve a sub-folder's own `index.html`.

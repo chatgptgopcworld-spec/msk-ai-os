@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunarmand Punjab — Candidate Portal (saved snapshots)</title>
+<style>
+  body{font-family:'Poppins',system-ui,Arial,sans-serif;margin:0;background:#f4f7f6;color:#1A1E1D}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 20px}
+  h1{color:#079560;font-size:24px;margin:0 0 4px}
+  p.sub{color:#3C4852;margin:0 0 24px;font-size:14px}
+  .note{background:#fff8e6;border:1px solid #f0d98a;border-radius:8px;padding:12px 16px;font-size:13px;color:#6b5a1e;margin-bottom:24px}
+  ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  a.card{display:block;background:#fff;border:1px solid #e3e8e6;border-radius:10px;padding:16px 20px;text-decoration:none;color:#1A1E1D;transition:.15s}
+  a.card:hover{border-color:#079560;box-shadow:0 2px 10px rgba(7,149,96,.12)}
+  a.card b{color:#079560;display:block;font-size:16px}
+  a.card span{font-size:13px;color:#3C4852}
+  footer{margin-top:28px;font-size:12px;color:#8a938f}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Candidate Portal — saved snapshots</h1>
+  <p class="sub">Local static copies of the logged-in Candidate Portal (Hunarmand Punjab), captured 10 Dec 2026 — the <b>pre-payment</b> state (Fee Pending).</p>
+  <div class="note">These are static HTML snapshots of the real portal with its real data. React/JS is stripped, so they render exactly as captured but are not interactive. See <code>README.md</code> in this folder.</div>
+  <ul>
+    <li><a class="card" href="admission-details.html"><b>Admission Details</b><span>Admission result, result card, selected programs, PSID / fee prompt</span></a></li>
+    <li><a class="card" href="my-profile.html"><b>My Profile</b><span>Complete candidate record, institutional status, change password</span></a></li>
+    <li><a class="card" href="fee-challans.html"><b>Fee &amp; Challans</b><span>Application processing fee, 1Bill/PSID, challan &amp; transaction history</span></a></li>
+    <li><a class="card" href="my-progress.html"><b>My Progress</b><span>Academic journey &amp; milestone tracker (5 steps)</span></a></li>
+    <li><a class="card" href="complaints-help.html"><b>Complaints &amp; Help</b><span>File a complaint/query form + complaint history</span></a></li>
+  </ul>
+  <footer>Serve from the copy root (<code>python serve.py</code>) so the shared CSS/images resolve: <code>http://localhost:5202/candidate-portal/</code></footer>
+</div>
+</body>
+</html>
