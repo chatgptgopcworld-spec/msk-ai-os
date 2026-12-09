@@ -32,9 +32,10 @@ Started 8 Dec 2026 by studying the reference site **Hunarmand Punjab**
   (no request reaches production); `set-backend.py live|off|status` toggles it, full guide in
   `BACKEND-SETUP.md`.
 - **Candidate Portal captured (10 Dec):** owner's own logged-in portal saved as 5 static HTML snapshots
-  in `candidate-portal/` (Admission Details, My Profile, Fee & Challans, My Progress, Complaints & Help)
-  — **pre-payment** state; post-payment re-capture planned. Real data kept (owner's instruction), tokens
-  scrubbed. Serves at `/candidate-portal/`.
+  in `candidate-portal/` (Admission Details, My Profile, Fee & Challans, My Progress, Complaints & Help).
+  Now the **post-payment** state (Fee Verified & Paid, LMS active); the **pre-payment** version (Fee
+  Pending) is in git at commit 428350b (before/after in the diff). Real data kept (owner's instruction),
+  tokens scrubbed. Serves at `/candidate-portal/`.
 - **Demo mode** (`s4w-demo.js`, opt-in via `?demo=1`): renders the candidate portal's logged-in state
   with **dummy data**, no backend, no real PII (profile/fees/progress/complaints). Real login on the
   copy is blocked by Claude's browser pane, so this is the way to show the after-login portal. Proof:

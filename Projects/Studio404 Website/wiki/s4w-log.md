@@ -244,3 +244,8 @@ Append only, newest at the bottom.
 - This is the **pre-payment** state (account shows Fee Pending). A second capture is planned **after** the owner pays the processing fee, to record the changes.
 - Capture method: saved each page's rendered DOM via a browser Blob download (bytes never routed through the model), stripped the React/JS bundle so snapshots render standalone, scrubbed session tokens/auth query-strings (`REDACTED_TOKEN`), and rewrote portal nav links to the sibling snapshot files.
 - **Real candidate data is kept** in these files by the owner's explicit instruction (their own record), overriding the project's usual no-PII-in-files rule for this folder. Verified each page renders pixel-faithfully from the copy's server; patched `serve.py` to serve a sub-folder's own `index.html`.
+
+## [2026-12-10] op | Candidate Portal re-captured (post-payment)
+- Owner paid the processing fee; re-captured all 5 portal pages in the same `candidate-portal/` files (overwriting the pre-payment set, which stays in git at 428350b).
+- Changes recorded: top banner red "Fee Pending" → green "Fee Verified: LMS Portal now active"; sidebar badge Fee Pending → Fee Verified; profile badge → "Fee: Verified & Paid"; Fee & Challans → "Fee Paid & Verified", status Pending → Paid (overview + challan history); My Progress → Fee Verification Paid, step 3 "Paid & Verified", step 4 LMS "Active" (credentials dispatched). Complaints page unchanged except the shared banner.
+- Same method (localStorage capture → one combined download → split on disk, tokens scrubbed, nav rewired). Verified each renders post-payment from the copy. Updated `index.html` and `README.md` (now post-payment, with a before/after summary).

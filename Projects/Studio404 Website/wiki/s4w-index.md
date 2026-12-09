@@ -23,9 +23,10 @@
   screenshots alongside: desktop + mobile home, courses, login (2026-12-08)
 - `source-mirror/hunarmand-homepage/candidate-portal/` — the **logged-in Candidate Portal** captured as
   5 static HTML snapshots (Admission Details, My Profile, Fee & Challans, My Progress, Complaints & Help)
-  + `index.html` + `README.md`. Pre-payment state (Fee Pending); post-payment capture planned. React/JS
-  stripped, tokens scrubbed, nav rewired to sibling files; **real candidate data kept** by owner's
-  instruction. Renders from the copy's server at `/candidate-portal/` (2026-12-10)
+  + `index.html` + `README.md`. Now the **post-payment** state (Fee Verified & Paid, LMS active); the
+  **pre-payment** version (Fee Pending) is preserved in git at commit 428350b. React/JS stripped, tokens
+  scrubbed, nav rewired to sibling files; **real candidate data kept** by owner's instruction. Renders
+  from the copy's server at `/candidate-portal/` (2026-12-10)
 
 ## Prototypes (plain-HTML rebuilds, editable, placeholder content)
 - `prototypes/s4w-homepage-replica.html` — complete working rebuild of the Hunarmand Punjab homepage
