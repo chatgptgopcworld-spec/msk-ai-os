@@ -1,0 +1,5 @@
+# Local backups of the working copy — not tracked in git.
+# Git history already preserves committed snapshots; this folder is a plain,
+# editable local safety copy so in-progress changes to the live copy can be rolled back.
+*
+!.gitignore

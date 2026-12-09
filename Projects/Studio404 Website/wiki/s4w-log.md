@@ -254,3 +254,7 @@ Append only, newest at the bottom.
 - Integrated the after-paid portal snapshots into the exact copy so the local site is complete, portal included. `serve.py` now serves the 5 snapshots at the real live routes (`/admission-result`, `/profile`, `/payments`, `/progress`, `/complaints`).
 - Added `s4w-portal-routes.js` (loaded from `index.html`): forces those routes to full-load (the backend is off, so React can't render them), and on the login page sends the Login button straight into the portal. Skipped when demo mode (`s4w-demo.js`) is on. Rewired the snapshots' nav from sibling files back to the real routes.
 - Verified end-to-end in the copy: homepage → Candidate Login → Login → after-paid portal (green "Fee Verified" banner, real data); sidebar moves between pages; direct routes work.
+
+## [2026-12-10] op | Backup of the working copy before changes
+- Before making further changes, copied the whole `source-mirror/hunarmand-homepage/` (exact site copy + wired after-paid portal, 99 files / 18 MB) to `_backups/hunarmand-homepage_2026-12-10/` as a plain local safety copy.
+- `_backups/` is git-ignored (`_backups/.gitignore`: ignore all but the ignore file), so the ~18 MB duplicate is not committed/pushed (the owner's sync stages everything). Git history already preserves the committed state; also tagged it `studio404-portal-2026-12-10` (at 46940f5) as a restore point.
