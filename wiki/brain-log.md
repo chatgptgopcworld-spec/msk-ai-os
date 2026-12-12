@@ -186,3 +186,7 @@
 ## [2026-12-08] schema | New project: Studio404 Website
 - Created `Projects/Studio404 Website/` ([[s4w-hot]], [[s4w-index]], [[s4w-log]]) for the Studio404 website [purpose to confirm]. First item: [[s4w-hunarmand-homepage-study]], a homepage UI/UX study of hunarmandpunjab.org.pk with 14 screenshots.
 - Registered in [[msk-vault-map]] (table and rule 10 list), `Projects/CLAUDE.md`, [[brain-index]]; hot cache refreshed.
+
+## [2026-12-12] setup | Account-wide git sync (all repos pushed)
+- Pulled, committed per-repo, and pushed all 8 repos: msk-ai-os (main), ai-brain-vault (Hamzi Prompts), prompts-website-vault, ubaid-automation-vault, hamzipromtps (hamzi-lms, hp-mail-001), soni-prompts, ubaidooautomation, learn-core (first push, upstream set). Progress pushed: Building Plan drawings, Crypto Ebook i18n source + build scripts, POS App web app, Studio404 hunarmand-lite mirror, AIOS codex docs, Hamzi HP plans (device-limit, muse 001/003/004, 1111 sale, SCTUT), hamzi-lms mail fix + paused-members mu-plugin + gta6/redotpay previews.
+- `.gitignore` guardrails tightened: main vault now ignores `Cropped Documents/` (CNIC scans), `Wallpapers/`, and root scratch (`LiveCaps/`, `_review/`, `_deploy/`, `.wrangler/`, loose zip/png); Hamzi vault ignores the three ~200MB `projects/hamzi-lms-*` working copies (each own `.git`); Crypto Ebook ignores `deliverables/**/*.pdf` so generated translation PDFs stay out. PSDA vault exclusion kept.
