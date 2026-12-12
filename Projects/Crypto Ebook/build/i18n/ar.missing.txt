@@ -1,0 +1,1738 @@
+"A trend is your friend, until it ends."
+"Be greedy when others are fearful."
+"Buy in parts. Think in portfolios."
+"Check the health before you take the trade."
+"First read the cycle, then read the candle."
+"Higher time frame first. Always."
+"If a 4H candle closes below ______, the idea is wrong and I exit." Fill in the blank before the first order.
+"Information is only an edge when you know how to read it."
+"Pattern proposes. Volume disposes."
+"Protect the downside; the upside takes care of its turn."
+"Quick in. Quick out. Never without a stop."
+"Strength is relative."
+"We trade between the ranges."
+"Whales defend this level" is a story until price proves it. Every zone trade needs an exit if the zone breaks.
+$1,000 stays
+$1,150 ÷ $12 ≈ 96× · $1,000 → about $96,000
+$10 buys long-term coins; $10 is withdrawn or traded
+$10 to $15
+$10 to $15 a day is 1% to 1.5% daily. Compounded, that would be extraordinary. Treat it as a <b>ceiling that tells you to stop</b>, never as income you are owed.
+$10 · supply
+$10 ÷ 0.0433 ≈ $231
+$100 short-term trade makes 20% ($20)
+$150 → $30 · $30 · $90
+$198 → $40 · $40 · $119
+$2 · demand
+$20 at 100
+$20 at 97
+$5,000 account · 1% risk = $50 · stop 8% away → $50 ÷ 0.08 = $625 position
+$60 at 93
+&lt;1%
+0 · range low
+0, 25, 50 (mid-point), 75 and 100.
+0.5% to 1% of account
+1 R = the amount you planned to lose on the trade
+1-minute to execute; BTC 12H for bias.
+1.5625 BTC
+10 losses in a row
+10 signal cards scored
+10 zone maps
+10.1 · Coinglass.com
+10.2 · Open interest
+10.3 · The premium reading
+10.4 · CoinMarketCal.com
+10.5 · DEXScreener.com
+10.6 · Survival checklist
+100 · range high
+11 May 2020
+11.1 · The setup
+11.2 · Long side
+11.3 · Short side
+11.4 · The mathematics
+11.5 · Confirmation
+11.6 · Secrets of the Bollinger Band
+11.7 · Safety protocol
+12.5 BTC
+12H
+12H bias
+12H structure making higher lows, price returns to a twice-tested demand zone, RSI at 28, falling wedge under way, BTC above its weekly support band. <b>Verdict: full planned risk.</b>
+12H to 1W
+12H, 1D and 1W.
+12H, 1D, 1W
+15m to 4H
+15m, 30m, 1H, 4H
+19-20 April 2024
+1D / 1W
+1H
+1H / 15m
+1W / 1D
+1W and cycle
+1W · BTC
+1m
+1m RSI
+1st
+1st or 2nd test
+2 losses or 2% down: platform closed
+2.1 · The engine
+2.2 · Anatomy of a cycle
+2.3 · Seen on the chart
+2.4 · The bear market
+2.5 · The return on a cycle
+2.6 · Risk management
+2.7 · The daily rulebook
+20 charts marked HH/HL or LH/LL
+20% short term, 20% mid term, 60% long term.
+20%, 20% and 60%.
+20-week SMA
+20-week SMA and 21-week EMA.
+20.3 M (projected)
+2012 cycle
+2013 to 2015
+2016 cycle
+2017 to 2018
+2020 cycle
+2021 to 2022
+2024 cycle
+2025 to date
+21 million.
+21-week EMA
+24/7 spot market kept moving
+25 BTC
+28 November 2012
+2nd
+2× achieved
+2× leverage
+3 entries
+3.1 · Foundations
+3.125 BTC
+3.2 · Bullish structure
+3.3 · Bearish structure
+3.4 · Momentum
+3.5 · The SK RSI rules
+3.6 · QQE MOD
+3.7 · Divergences
+30 trades gives a first hint. 100 or more starts to mean something. The Excel toolkit calculates every metric above automatically.
+34, not an extreme
+3rd
+3rd test
+3× or less while learning
+4.1 · The core law
+4.2 · The players
+4.3 · Ranges
+4.33% of position
+4.4 · Confluence
+4.5 · The flip
+4.6 · Inefficient candles
+4H
+4th
+4th test onward
+5 complete level maps
+5 losses in a row
+5-15% or stop
+5.04% of position
+5.1 · Trend lines
+5.2 · Level to level
+5.3 · The marking workflow
+5.4 · The decision
+50 · mid-point
+5th
+6.1 · Dominance
+6.2 · Trading pairs
+6.25 BTC
+6.3 · CME gap
+6.4 · Macro
+7 losses in a row
+7.1 · Bullish reversal
+7.2 · Bullish pattern
+7.3 · Bullish pattern
+7.4 · Bearish patterns
+7.5 · Bearish pattern
+7.6 · Bearish pattern
+7.7 · Volume
+7.8 · Study cases
+70, 80 and 92-95.
+8.1 · Dollar cost averaging
+8.2 · Volatility
+8.3 · The squeeze
+8.4 · Portfolio management
+8.5 · Compounding
+8H
+9 July 2016
+9.1 · The health check
+9.2 · On the chart
+9.3 · EMA Ribbon
+9.4 · Sentiment analysis
+9.5 · Fundamental analysis
+<b class="dn">Band turns into resistance; bearish trend begins</b>
+<b class="dn">Bearish</b>
+<b class="dn">Down</b>
+<b class="dn">No trade.</b> Log it and watch.
+<b class="dn">Short</b>
+<b class="dn">Tends to be inverse</b>
+<b class="gd">Half size.</b> Take profit sooner.
+<b class="up">Bullish</b>
+<b class="up">Full planned risk.</b> Never more.
+<b class="up">Healthy; a pump tends to follow</b>
+<b class="up">Long</b>
+<b class="up">Tends to move together</b>
+<b class="up">Up</b>
+<b style="color:#0ECB81">Double bottom ▲</b><br>Neckline break, buy the re-test
+<b style="color:#0ECB81">Falling wedge ▲</b><br>Close above upper line
+<b style="color:#0ECB81">Round bottom ▲</b><br>Reclaim the base top
+<b style="color:#F6465D">Double top ▼</b><br>Neckline break, exit or short re-test
+<b style="color:#F6465D">Rising wedge ▼</b><br>Close below lower line
+<b style="color:#F6465D">Rounded top ▼</b><br>Break of the arc base
+<b>A range from 0 to 100</b> divided into quarters. Each line is a possible reaction area and a natural target for the line below it.
+<b>Adverse price move that consumes the margin</b> of an isolated position, approximately 1 ÷ leverage. Real liquidation arrives sooner because of maintenance margin and fees.
+<b>Approximate:</b> $12 to $1,130 · $650 to $19,700 · $8,750 to $69,000 · about $64,000 to $126,200.
+<b>Avoid</b> trading a coin while its bands are squeezed.
+<b>Back on the 12H:</b> add the trend line over the finished level map.
+<b>Bands in action</b> on BTC 4H: a tag of the top band, then the turn.
+<b>Bands pinch, then expand.</b> Volatility contracts before it releases.
+<b>Bearish divergence</b> sketch: price climbing while momentum drops.
+<b>Bearish scenario:</b> support tested again and again, then it gives way.
+<b>Bearish</b> flip: support lost, then sold on the re-test.
+<b>Bitcoin accumulation phase before a halving:</b> sideways action while volume and momentum rebuild.
+<b>Bitcoin bearish market</b> (weekly, Bitstamp): lower highs under a ceiling, relief rallies that fail, then a long flat base.
+<b>Bitcoin bull market after the halving</b> (weekly, Bitstamp): the range gives way to a sequence of expansion legs.
+<b>Bollinger Band squeeze followed by a heavy fall</b> (RUNE/USDT perpetual, 1 minute).
+<b>Bull market:</b> usually about 1 to 1.5 years. <b>Bear market:</b> usually 1 to 2 years. Before each halving the market tends to move sideways: the <b>accumulation phase</b>.
+<b>Bullish S/R flip.</b> Rejected, rejected, broken, re-tested, continued.
+<b>Bullish divergence</b> sketch: price falling while momentum lifts.
+<b>Bullish scenario:</b> support holds, resistance is worked until price breaks.
+<b>Bullish</b> flip and break-out.
+<b>Buy in parts. Never buy at a single price.</b>
+<b>Calculated averages</b> on invented weekly candles.
+<b>Calculated bands</b> (20 periods, 2 standard deviations) on invented candles.
+<b>Channel touches</b> marked on BTC 4H.
+<b>Clean sketch</b> of the shape.
+<b>Combined view:</b> price, RSI near the lower line and QQE turning green on the daily chart.
+<b>Confluence area</b> circled: many past reactions.
+<b>Confluence:</b> price at the outer band while RSI is extreme.
+<b>Course example:</b> CME closes Friday at $5, spot runs to $7 over the weekend. The untraded space between $5 and $7 on the CME chart is the gap. It works in both directions.
+<b>DCA around a level:</b> planning entries as price slips under support.
+<b>Data.</b> Historical figures are approximate, differ between providers and were compiled for the December 2026 edition. Third-party tools, indicators, fees and rules change; verify them before use.
+<b>Divergent participation:</b> price pushes up while volume and RSI slope down.
+<b>Double top</b> on BTC 4H against its neckline.
+<b>Each halving cuts new Bitcoin issuance in half.</b> The 2028 date is an estimate; the exact day depends on block times.
+<b>Educational content only.</b> Nothing in this book or its companion files is an offer, solicitation or recommendation to buy or sell any asset, and none of it is tailored to your circumstances.
+<b>Entry logic</b> at support above the rising line.
+<b>Example 1:</b> the idea sketched, with shrinking volume under the base.
+<b>Example 1</b> · BTC 4H around the neckline.
+<b>Example 2:</b> rounding base on BTC daily, then an advance.
+<b>Example 2</b> · BTC daily with QQE turning.
+<b>Execution</b> (Module 11)
+<b>Expansion phase</b>: when a position runs, the job changes from finding entries to protecting gains.
+<b>Fair value gaps</b> circled on the ETH 12H chart, later revisited.
+<b>Fake-out:</b> a big candle forms, then there is no follow-through volume.
+<b>Fake-out:</b> a spike that is immediately unwound.
+<b>Fear</b> behaves like an <b>oversold zone</b>.
+<b>Follow-through:</b> repeated rejections and a continued slide after the neckline fails.
+<b>Gain required to break even</b> = loss ÷ (1 − loss).
+<b>Greed</b> behaves like an <b>overbought zone</b>.
+<b>HH and HL</b> traced by hand on a 15-minute chart.
+<b>HTF</b> · higher time frame
+<b>Helper indicator:</b> beginners can use a community auto-support/resistance script (the course names <b>Auto-Support jamc</b>) as a guide.
+<b>High risk.</b> Crypto assets can lose most or all of their value. Leveraged derivatives can result in rapid liquidation. Exchanges and protocols can fail, freeze withdrawals or be hacked.
+<b>Holding the band</b> (BTC weekly): price rides above the averages.
+<b>Horizontal levels</b> on ETH 12H: price keeps reacting to the same areas.
+<b>Illustrative 1-minute sequence.</b>
+<b>Illustrative 1-minute sequence.</b> RSI is calculated from the candles shown.
+<b>Illustrative:</b> three fills at 100, 97 and 93 with 20 / 20 / 60 weighting.
+<b>LH and LL</b> sketched on the daily chart.
+<b>LTF</b> · lower time frame
+<b>Law and tax.</b> Crypto trading and derivatives are restricted or prohibited in some jurisdictions. You are responsible for complying with local law and for any tax due.
+<b>Licence.</b> One purchase licenses one reader. Redistribution, resale and public posting of the book or toolkit are not permitted.
+<b>Long only</b> when price is at the <b>bottom</b> band <b>and</b> RSI is oversold.
+<b>Losing the band:</b> the sketched path shows rejection and continuation lower.
+<b>Make your HTF levels first</b>, then take the trade.
+<b>Near the apex</b> the odds favour an upward break. Targets are the higher resistance points to the left.
+<b>No performance claim.</b> SK Holdings makes no representation that any reader will achieve profits or avoid losses. Charts marked illustrative, calculators and worked examples use hypothetical inputs. The scorecard and premium additions have not been backtested.
+<b>Older unfilled gaps</b> remain visible on CME charts. Some traders still watch them as levels.
+<b>Open interest (OI)</b> is the total number of derivative contracts that remain open. It measures how much leveraged money is at the table.
+<b>Oversold zone:</b> RSI touching the 30 line.
+<b>Parallel trend lines</b> framing a rising channel.
+<b>Peak-to-low falls in Bitcoin.</b> Approximate exchange prices. The latest bar runs to the 21 November 2026 low and may not be the final one.
+<b>Price above the ribbon</b> (BTC 1H): bullish.
+<b>Price below the ribbon</b> (BTC 4H): bearish.
+<b>QQE MOD</b> in the lowest panel: the green cluster appears as momentum turns up from a weak RSI.
+<b>RSI calculated from the candles above</b> (14 periods). Readings under 30 and over 70 mark stretched conditions.
+<b>Range between two lines</b>, hand-traced on the ETH 4H chart.
+<b>Reading participation:</b> an advance judged against the volume and momentum underneath it.
+<b>Reading to the left:</b> nearest resistance above, rising floor below (BTC 12H).
+<b>Real example:</b> a distribution top rolling into a downtrend.
+<b>Real example</b> on BTC daily.
+<b>Real example</b> on BTC daily: wedge, break-out, move into resistance.
+<b>Real-time example</b> of bullish structure on the daily chart.
+<b>Repeated tests</b> of both edges inside the range.
+<b>Ribbon of eight EMAs</b> (20 to 55) on invented candles.
+<b>Rounded top</b> at a major BTC high.
+<b>Second example</b> with the target line.
+<b>Short only</b> when price is at the <b>top</b> band <b>and</b> RSI is overbought (88 to 90 or higher is the strongest).
+<b>Squeeze to expansion</b> on BTC 4H.
+<b>Step 1:</b> apply TradingView's <b>Fib Retracement</b> tool from range high to range low on the HTF.
+<b>Step 2:</b> convert the useful fib areas into <b>horizontal levels</b>, then delete the fib tool.
+<b>Step 3:</b> refine on 4H with the auto-support helper, then mark 1H. Switch the helper <b>off</b> when done.
+<b>Sustainable pump:</b> the volume bars after the first strong one stay close to its height.
+<b>The aftermath:</b> a long, stepped decline.
+<b>The classic inverse tendency:</b> a falling dollar has often coincided with a rising crypto market. Invented data, drawn to show the idea.
+<b>The lower band</b> is demand (price bounces). <b>The upper band</b> is supply (price is rejected).
+<b>The model</b> as taught in the course.
+<b>The shape:</b> shock, boredom, curve, recovery.
+<b>The staircase down.</b> Rallies are sold earlier each time.
+<b>The staircase up.</b> Each pullback stops above the previous one, each rally exceeds the previous high.
+<b>Three touch points</b> validate the line. A decisive close beyond it warns that the trend is ending.
+<b>Three-candle view:</b> the gap is the space between the wick of the candle before the big one and the wick of the candle after it.
+<b>Total</b>
+<b>Two tops, one neckline.</b> The second top equals the first or deviates slightly. A neckline break opens the downside.
+<b>Typical sequence:</b> downside break, bearish re-test, continuation lower.
+<b>W versus M</b>, drawn side by side.
+<b>Zoom out</b> first and find the trend.
+A 5-15% move in the coin within minutes is rare on major assets. In futures this range normally refers to return on <b>margin</b> (ROE). Decide which one you mean before the trade.
+A 70% win rate can lose money. A 40% win rate can make it. Expectancy tells you which you have.
+A <b>negative</b> reading has often preceded a recovery, especially when shorts are building and can be squeezed.
+A <b>squeeze</b> means a big move is about to happen.
+A break of the neckline, ideally entered on the re-test.
+A candle <b>close</b> beyond the zone on your trading time frame, ideally with above-average volume. A wick through the line is often a liquidity grab.
+A classic study: buying around the first halving.
+A close beyond a level that previously contained price.
+A coin in the oversold zone is treated as a <b>buy zone</b>, Bitcoin or altcoin.
+A derivatives reading becomes powerful only at a level you had already marked. Positioning explains <b>fuel</b>; your levels explain <b>where it may ignite</b>.
+A divergence is an early warning that the engine under the move is changing.
+A downtrend is questioned when price closes above the last lower high, and the change is far stronger if the next pullback then forms a higher low. One wick is not a reversal.
+A fake-out.
+A falling upper line and a falling lower line that squeeze together. Price plays ping-pong between them.
+A higher time frame reading is more meaningful than a lower one. This applies to RSI and to every other analysis.
+A higher time frame signal carries more weight than a lower one.
+A holder large enough to move a market.
+A horizontal level plus a trend line plus an RSI condition is three reasons. Three momentum oscillators agreeing is one reason repeated three times.
+A huge candle has no follow-through volume. What is it likely to be?
+A large <b>positive</b> OI change on a bigger scale (for example <b>+4% to +7%</b>) raises the chance of a correction.
+A large move is likely; direction needs confirmation.
+A larger possible return in altcoins comes with larger drawdowns, thinner liquidity and a real chance of total loss.
+A major scheduled event lands inside the trade window
+A momentum histogram derived from a smoothed RSI.
+A move down
+A move up
+A moving average with bands set a number of standard deviations above and below.
+A position that gains when price rises / falls.
+A profit target without a loss limit is half a rulebook. Set a <b>daily loss limit</b> (for example 2% of the account, or two losing trades). Hit it and the day is over.
+A prolonged phase of falling prices.
+A prolonged phase of rising prices.
+A ratio by <b>accounts</b> differs from a ratio by <b>position size</b>, and exchanges calculate it differently. Every futures contract has both a long and a short; the ratio describes how they are distributed among traders.
+A rising wedge with <b>RSI at a peak</b> and <b>QQE momentum fading</b> suggests the wedge is likely to break down.
+A sell has been shown to work for ordinary wallets; buy and sell tax understood
+A short has theoretically unlimited loss: price can keep rising while RSI stays pinned above 70. Later entries add exposure exactly when you are most wrong. A hard stop is not optional.
+A sideways phase in which positions are built, typically before a major advance.
+A signal is not a message in a group. It is a checklist that has passed.
+A small slice at support, the rest near the trend line.
+A squeeze forecasts movement, not direction. Let a close outside the band, supported by volume, decide. Expect one false start.
+A strong BTC pair during a crash can still be a losing dollar trade.
+A trend is your friend, until it ends. Here is how to draw it, and how to trade from one level to the next.
+A very large red or green candle moves through prices too quickly for normal two-way trade. The course calls these inefficient candles.
+A violent sell candle, then price moves sideways and slowly curves up.
+A · Spot long at demand
+ACCUMULATION
+ATH
+About $200 to $300.
+About 1 to 3 months.
+About 5%, in practice less.
+Above 0 after costs
+Above 1.3
+Above 70: profit / short zone
+Above the band, look for buyable pullbacks. Below the band, treat rallies into it with suspicion and trade smaller.
+Above the ribbon
+Account lost
+Account risk % and total position
+Accumulate
+Accumulation
+Accumulation (sideways).
+Accumulation, expansion and decline
+Action
+Add the zones that sit inside the 12H structure.
+Advance losing energy; consider taking profit
+Advanced Crypto Trading · Premium Edition 2026
+After a genuine break-out, old resistance becomes new support. In a breakdown, old support becomes new resistance.
+After the April 2024 halving, Bitcoin set a record near <b>$126,200 on 6 October 2025</b>, about 18 months later. By 30 November 2026 it closed near <b>$59,500</b>. This fits the course's rhythm, but nobody can confirm a cycle low except in hindsight. Check live data before acting.
+Alerts set at marked levels
+All-time high.
+Alpha Websites
+Alpha Websites: checkpoint
+Alpha<br>Websites
+Altcoin
+Always
+Always first
+Always use the <b>weekly</b> time frame.
+Always watch the higher time frame first, the lower time frame second.
+An invalidation price is written down, and the size is set so that hitting it costs a planned, small amount.
+An order that exits at your invalidation.
+An untraded area on CME futures charts left by the former weekend closure.
+Answer Key
+Any
+Any crypto asset other than Bitcoin.
+Any major US data release or central bank decision this week?
+Any; HTF stronger
+Approach
+Approx. supply issued
+Apr 2024
+Area
+As the index pushes into greed, start planning exits: everyone feeling bullish is not proof that price keeps pumping.
+Ask
+Asks to manage your funds or for keys
+Assumes every loss is exactly −1 R and fees are ignored. Subtract fees and slippage from your own figure; on short time frames they are large.
+At a zone
+At least 10 paper trades (course minimum); 50 recommended
+At least 30 logged paper trades following one written system
+At least three.
+At support in OSZ the bounce odds rise; in OBZ at 70 and above the odds of a fall rise.
+At target 1 close half and move the stop to the average price.
+At which emotional stage is risk highest?
+Audit any signal yourself
+Average price (all filled)
+Average price if all fill
+Average result per trade, measured in R.
+Average win / loss
+Averages, Sentiment &amp; Fundamentals
+Averages, Sentiment &amp; Fundamentals: checkpoint
+Averages, sentiment, websites
+Avg
+Avoid the coin and wait for the bands to open.
+Avoids thin markets; discloses holdings
+B · Futures short at supply
+BEAR MARKET
+BEARISH DIVERGENCE
+BITCOIN
+BLOCK REWARD, BTC PER BLOCK
+BTC 1D and 12H structure
+BTC Dominance<br>&amp; the Macro Map
+BTC price
+BTC weekly support band checked
+BTC weekly versus the Bull Market Support Band
+BTC.D
+BTC.D = Bitcoin market cap ÷ total crypto market cap × 100
+BTC.D and DXY direction
+BTC.D, DXY and stock indices reviewed
+BULL MARKET
+BULLISH DIVERGENCE
+BUY
+Balanced
+Band respect works best when the bands are <b>wide apart</b> with room between price and the far band.
+Band tag
+Bands squeezing together signal coming volatility: price may wick violently above or below them.
+Bands turning <b>upward</b> favour an upside break; bands turning <b>down</b> with price near the bottom favour a downside break.
+Bear market
+Bear market cycle
+Bearish
+Bearish divergence.
+Bearish family
+Bearish patterns are used mostly by futures traders, but spot holders can use them to <b>book profit and exit</b>.
+Bearish structure: lower highs, lower lows
+Bearish.
+Bearish: double top, rising wedge, rounded top
+Before applying the rule, mark your RSI levels. Entries are placed by plan, not by excitement.
+Before you move on, tick every line
+Beginners should take <b>only longs when the 12H bias is bullish</b> and only shorts when it is bearish. Counter-trend scalps are for later, at half size.
+Beginners: <b>0.5% to 1%</b> of account per trade. Total open risk across all trades: no more than <b>5%</b>.
+Behaviour
+Below 30 and above 70.
+Below 30: buy zone, in parts
+Below the ribbon
+Best entry zones (course)
+Bitcoin dominance and market capitalisation
+Bitcoin protocol schedule for halving rewards and the 21 million supply cap.
+Bitcoin's maximum supply is <b>21 million</b> coins. Supply figures are rounded protocol-schedule values.
+Bitcoin's return per cycle has been shrinking as each halving cuts rewards and the market grows. Many traders then look to <b>altcoins</b> for larger multiples.
+Bitcoin's share of total crypto market capitalisation.
+Bitcoin, as the course frames it
+Bollinger
+Bollinger Bands: top, middle, bottom
+Bollinger location supports the trade
+Bonus Vault
+Bonus module
+Book 5% to 15% and close
+Borrowed exposure that magnifies gains and losses.
+Bottom band
+Break of the arc's base
+Break of the neckline
+Break risk is high
+Break-out
+Build slowly in planned parts
+Build the long-term portfolio in parts
+Bull about 1 to 1.5 years; bear about 1 to 2 years.
+Bull and bear <b>market cycles</b> (Module 2) and bullish or bearish <b>market structure</b> share an idea, but structure exists on every time frame, even inside the opposite cycle.
+Bull and bear market cycles
+Bull market
+Bull market cycle
+Bullish
+Bullish family
+Bullish structure: higher highs, higher lows
+Bullish: double bottom, falling wedge, round bottom
+Buy in parts
+Buy near higher lows. The structure stays valid while the most recent higher low holds on a candle <b>close</b>.
+Buy only after price reclaims the top of the sideways base. Put the invalidation under the base low.
+Buy support or the re-test, never the spike
+Buy support, or buy the re-test of the break-out.
+Buying and owning the asset itself.
+Buying has been intense. Profit taking becomes more likely.
+Buys the big green candle near $10
+C · The trade you do not take
+CME Group moved its cryptocurrency futures and options to <b>24/7 trading on 29 May 2026</b>, with only short maintenance windows. With no weekend closure, new weekend gaps should no longer form the way they used to.
+CME Group press releases on 24/7 cryptocurrency futures and options trading (2025-2026).
+CME gap
+CME is a large regulated derivatives exchange. For years its Bitcoin futures closed for the weekend while the spot market never slept.
+CME traded
+Calm, rested, not chasing, not recovering a loss
+Can I wait for the re-test instead?
+Cancel unfilled orders once the target or invalidation is reached.
+Candle close and volume confirm
+Chance of meeting at least one such streak within <b>100 trades</b>, assuming independent results. A good system with a 50% win rate will very likely hand you five losses in a row. Your size must be able to absorb it.
+Changing strategy every week
+Chart Patterns<br>&amp; Volume
+Chart structure → BTC.D and DXY → Fear &amp; Greed → Coinglass positioning → today's events → levels and alerts → journal.
+Chasing green candles
+Cheat sheet 1
+Cheat sheet 2
+Cheat sheet 3
+Check
+Check it on both lower and higher time frames. It gives you the overall positioning mood of the derivatives market.
+Check that the first target pays at least <b>1.5 times</b> the stop distance. If not, skip the trade.
+Check the chart
+Checkpoint answers
+Choose the stop from structure: beyond the zone that proves you wrong.
+Choose wicks or closes for a line and keep to it. If you need to redraw a line every few candles to keep it alive, it is not a line.
+Clear terms, refund policy, identifiable business
+Close back under the neckline and then under the lows (premium addition)
+Close outside the wedge
+Coin bought at $1 runs 6× to 8×
+CoinGecko and CoinMarketCap historical price data for halving-date, cycle-peak and 2026 figures.
+CoinMarketCal
+CoinMarketCal: events before they happen
+CoinMarketCal: next two weeks
+Coinglass
+Coinglass: long/short ratio
+Coinglass: long/short, OI change, funding
+Common trigger
+Compare the last sell-off
+Compute expectancy
+Compute the average price assuming <b>all three</b> entries fill.
+Concentration
+Condition
+Confidence is not a feeling you talk yourself into. It is evidence: paper trades, a journal and a success rate you have measured on your own entries.
+Confirm every event on the project's official channels, and check token-unlock schedules, which can add heavy supply on a known date.
+Confirm in dollars
+Confirm with Bollinger Bands and QQE
+Confluence
+Consider a short on the neckline re-test, stop above the re-test high
+Context is not against it: dominance, macro, sentiment, funding, calendar
+Contract address verified from the project's official source (never from a reply or direct message)
+Core risk rules: free-roll your capital, paper trade, set a daily goal
+Could you sell your position without moving the price?
+Course reading
+Crowded long side: a drop can force many exits at once
+Crowded short side: a rise can squeeze them
+Crypto moves in cycles. Know the season before you choose the seed.
+Cumulative
+Cycle assessment with reasons
+Cycle phase identified
+Cycle snapshot · early December 2026
+Cycles and risk rules
+DCA
+DCA means Dollar Cost Averaging: instead of investing everything at one price, you buy in parts.
+DCA, Bollinger &amp; Portfolio
+DCA, Bollinger &amp; Portfolio: checkpoint
+DCA, Bollinger<br>&amp; Portfolio
+DCA, bands, portfolio
+DEMAND ZONE · SUPPORT
+DEX
+DEX Screener
+DEX Screener: trending tokens, handled with care
+DXY
+DXY daily trend: up / down / range
+DXY · US DOLLAR INDEX
+Daily
+Daily goal
+Daily goal and daily loss limit written
+Daily loss limit already reached
+Daily loss limit, then close the platform
+Daily routine, 30-day plan and journal
+Daily stop
+Daily · 20 minutes
+Data Determines Everything
+Data Determines Everything: checkpoint
+Data Determines<br>Everything
+Date
+Date and time
+Days
+Decentralised exchange.
+Define a bullish market structure.
+Define invalidation, reward-to-risk and re-check the setup; wait for support or a re-test.
+Delete fib
+Deliverable
+Demand zone = support
+Derivative contracts that remain open.
+Describe the last decision you made with money because of excitement or fear. What rule would have stopped it?
+Did I respect every stop?
+Did it fall less, and recover faster?
+Did the candle <b>close</b> beyond the level on my trading time frame?
+Difference between expected and actual fill price.
+Diminishing returns
+Direction and time frames
+Direction, major levels, trend lines
+Discipline
+Distribute
+Divergence
+Divergences can repeat several times before price turns. Act only after structure confirms: a break of the last lower high for longs, or of the last higher low for shorts.
+Do the next one or two candles hold outside the level?
+Do your own research and never fully believe the media; learn before entering; beware PSYOPS, exchange manipulation and false social media.
+Does the higher time frame allow this direction?
+Does the macro picture support my planned direction?
+Dollar cost averaging the SK way
+Dollar cost averaging: buying in parts.
+Dominance &amp; Macro
+Dominance &amp; Macro: checkpoint
+Dominance and macro
+Don't confuse the two
+Double bottom
+Double top
+Doubling size after a loss
+Doubt
+Down
+Draw on a <b>higher time frame</b> whenever possible.
+Draw only the levels that are obvious from a distance.
+Drawdown
+Drawdown, losing streaks and expectancy
+Drawing valid trend lines
+Drop
+Drop to the 4H
+Dropping the process after a streak
+E1
+E1 · 20%
+E2
+E2 · 20%
+E3
+E3 · 60%
+EMA / SMA
+EMA Ribbon
+EMA Ribbon on any time frame
+Each candle represents the time frame you select. On a weekly chart one candle is one week of open, high, low and close; on a monthly chart it is one month. The same history looks calm on one setting and chaotic on another, which is why the time frame is part of the analysis.
+Either <b>wait to buy support</b>, or <b>wait and buy the break-out on the re-test</b>. Chasing the break-out candle is not on the list.
+Element
+Enter at one level, take profit into the next. If price accepts above the mid-point, the upper half is in play; if it loses the mid-point, respect the lower half.
+Entries 20/20/60
+Entry 1 (20%)
+Entry 2 (20%)
+Entry 3 (60%)
+Entry frame
+Entry refinement, short-term structure
+Euphoria.
+Every signal has entry, invalidation and targets
+Every trade had a stop before entry
+Everything above finds trades. This section keeps you in the game long enough for them to matter.
+Example from the course: today is 29 October.
+Example plan
+Exit
+Expectancy
+Expectancy (R) = Win% × Average win (R) − Loss% × Average loss (R)
+Exponential and simple moving averages.
+Extreme Fear
+Extreme Greed
+Extreme fear
+Extreme fear: research buys
+Extreme greed
+Extreme greed: take profit
+Extreme readings can persist for weeks. Let sentiment adjust your <b>size and profit-taking speed</b>; let price structure give the entry.
+FAIR VALUE GAP
+Fact check
+Fact check · important update
+Fact check · what "5-15%" refers to
+Fact check · what QQE MOD measures
+Fair value gap
+Falling
+Falling with BTC firm: alts
+Favour longs and buy pullbacks
+Fear & Greed
+Fear & Greed and social sentiment
+Fear &amp; Greed
+Fear &amp; Greed value logged
+Fear and greed are amplified by media and personalities. The course's example is <b>Dogecoin and Elon Musk</b>: attention moved the mood, and the mood moved the price.
+Fear of missing out.
+Fee levels differ by exchange and account; check yours. Add funding and slippage, which grows in exactly the fast markets scalpers like.
+Fees decide whether a scalp is real
+Fib Retracement.
+Field
+Field Manual
+Fills (20 / 20 / 60)
+Final word
+Find the bottom
+Find the confluence
+Find the top
+Finding upcoming coin events early.
+Fine-tune the entry area. Delete anything that adds noise.
+Finish on the 1H
+Finish the 30-day plan, then repeat the modules where your journal shows the most mistakes. Your data is now the best teacher you have.
+First target pays less than 1.5 times the risk
+Five gifts that ship with this book
+Flight to relative safety; alts usually fall harder
+Flush; a base may follow
+Focus
+Follow 50 signals on paper
+Follow them for 30 trades
+For weekend context, watch Friday's high and low, the weekend range, and how Monday's session accepts or rejects that range.
+Forced closure of a leveraged position when margin is exhausted.
+Four completed halvings is a tiny sample. Spot ETFs, institutions and macro conditions can stretch, shrink or break the rhythm. Use the cycle to set your <b>aggression level</b>, and use price structure to confirm it.
+Free tools that show positioning, upcoming events and fresh on-chain action.
+Friday close $5
+Fuel for a short squeeze if price turns
+Full time-stamped history, including stops
+Fundamental analysis and narratives
+Funding
+Funding negative
+Funding rate
+Funding rate in two lines
+Futures add liquidation risk and funding costs. At 10× leverage, an adverse move of less than 10% can wipe out the margin on a position. Module 11 shows the full table.
+Futures trader
+Futures traders: wait for the base of the arc to break, then judge the re-test.
+Gain needed to recover
+Genesis 2009
+Give the long entry RSI levels and sizes.
+Give the short entry RSI levels.
+Give them <b>less weight each month</b> and never enter on a gap alone.
+Gives risk per trade, not just leverage
+Glossary · A to H
+Glossary · I to W
+Green bars
+Green building
+Green fading
+Green growing
+Group
+Guaranteed returns or "99% accuracy"
+HALVING
+HALVING-DAY PRICE TO CYCLE PEAK, MULTIPLE
+HH
+HH / HL
+HH and HL
+HL
+HTF / LTF
+HTF fib
+HTF first
+HTF preferred
+HTF trend
+HTF zones and levels marked
+Half of profit
+Halving
+Hard vetoes: any one cancels the signal
+Has price already run? If so, the news may be priced in.
+Has the invalidation just below demand
+Healthy sign
+Healthy: support is checked, then price moves up
+Hedge
+Helper off
+Higher / lower time frame.
+Higher and lower time frames
+Higher high
+Higher high (bullish structure continues)
+Higher high / higher low.
+Higher highs and higher lows.
+Higher highs, rising participation
+Higher low
+Higher low (rising)
+Higher time frame momentum stays positive.
+Higher-time-frame trend agrees (BTC 12H/1D, support band)
+Hit the goal
+Honest note
+Honeypot contracts you cannot sell, liquidity pulls, huge taxes, copycat tokens and wallet-draining links are common.
+How
+How is leverage positioned?
+How long do mid-term trades last?
+How long have bull and bear phases usually lasted?
+How many touch points validate a trend line?
+How much do the top wallets hold?
+How to apply it
+How to use it
+How to use it now
+How whales and market makers cycle a range
+How you enter, how you read volatility, and how you divide your capital.
+Hypothetical
+I accept that this position can go to zero
+I buy support or the re-test, not the spike.
+I can build a quarter map in five minutes.
+I can compute the average price of three entries.
+I can draw all six patterns from memory.
+I can name the five stages of the narrative trap.
+I can place the current market in a cycle phase and give two reasons.
+I can read OSZ and OBZ without hesitation.
+I can read a squeeze without guessing direction.
+I can spot both divergence types.
+I cannot explain the trade in two sentences
+I check 12H BTC bias before the 1-minute chart.
+I check BTC against the weekly support band every Sunday.
+I check BTC.D before buying an altcoin.
+I check events two weeks ahead.
+I check volume on every break.
+I compare coins on their BTC pair.
+I count how many times a level has been tested.
+I delete helper tools once levels are marked.
+I draw zones as bands from the HTF down.
+I have a plan for withdrawing initial capital.
+I have a rule for moving profits into long-term holdings.
+I have a rule for what I do after a loss.
+I have a written daily loss limit.
+I have a written thesis for each long-term coin.
+I know the four halving dates and rewards.
+I know what the ribbon says on my trading time frame.
+I know where my zone idea is wrong.
+I know where to find long/short ratio, OI and funding.
+I know which emotion costs me the most.
+I know why CME gaps matter less since May 2026.
+I mark HH/HL or LH/LL on 1D before anything else.
+I never buy in a single order.
+I never connect my main wallet to unknown tokens.
+I plan all entry parts and the invalidation before the first fill.
+I read OI together with price.
+I record the Fear &amp; Greed value in my journal.
+I review DXY, NDX and SPX weekly.
+I scale in more slowly when confluence is weak.
+I set the stop before the first fill.
+I stop after my daily loss limit.
+I use bearish patterns to protect spot profit.
+I wait for a close, not a wick.
+I will not chase. I will not average a trade that has hit its invalidation. I will stop when my day is done. <b>I protect capital first.</b>
+I will paper trade before futures.
+ILLUSTRATIVE
+If Bitcoin can lose three quarters of its value, many altcoins lose 90% or more, and some never recover.
+If HTF and LTF disagree, you are trading a pullback, not a trend. Either cut size and targets, or wait until the lower frame turns back in the direction of the higher one.
+If a group coordinates buying of a small coin, late members are the exit liquidity. Such schemes are illegal in many places.
+If it is not clearly positive, stop paying.
+If support or resistance is tested <b>more than 3 times</b>, it is getting weak: chances rise that price <b>breaks up or down</b> and builds a new range. With <b>fewer than 3 tests</b>, the level is still considered strong.
+If there is little confluence to the left (near the all-time high, for example), treat the support as <b>weak</b>: take only a slice at support, and invest the rest nearer the trend line.
+If you made $20, use only $10 for the next trade. Even if it fails completely, you finish the day in profit.
+If you study historical data, remember gaps often filled, but not always and not on schedule.
+Imagine a trade: enter at $1, take profit at $1.20 (+20%). You take it, then price falls back to $1.00. If your short-term bucket is <b>60%</b>, FOMO and weak risk control can pull you back in with that whole bucket. If the coin then crashes another <b>30 to 40%</b>, 60% of your money is stuck in one short-term trade and you cannot act on anything else.
+Implication
+Important
+In a bearish market structure, on any time frame and any coin, price keeps printing <b class="dn">lower highs (LH)</b> and <b class="dn">lower lows (LL)</b>.
+In a bullish market structure, whether the coin is Bitcoin or an altcoin, on higher or lower time frames, price keeps printing <b class="up">higher highs (HH)</b> and <b class="up">higher lows (HL)</b>.
+In a strong downtrend RSI can sit under 30 while price keeps collapsing. "Oversold" is a condition, not a guarantee.
+In good conditions the <b>bottom band</b> is respected too: price turns up.
+In the course, the trading that happens between the range areas, where levels and activity cluster, is called confluence.
+In the example above, the trading range is $2 to $10.
+In the long-term portfolio, focus on accumulating coins of your chosen projects rather than watching price.
+Include fees and realistic fill prices.
+Index 0 - 100
+Indicator rules on one page
+Inside each bucket, unused money may stay in cash or stablecoins. Percentages are ceilings, not an order to be fully invested. Money for rent, fees or emergencies belongs in none of them.
+Inside the ribbon
+Invalid
+Invalidation
+Invalidation / stop
+Invalidation price written
+Invented coins and prices, for arithmetic practice only. These are not live signals and have no performance history.
+Invest $1,000
+Is a fair value gap always filled?
+Is break-out volume clearly above the recent average?
+Is price above it, below it, or testing it?
+Is the structure making higher lows against Bitcoin?
+Isolated, never your whole balance
+It becomes support (S/R flip).
+It can be used on any coin and time frame, but readings are <b>better on higher time frames</b>.
+It does not make you profitable. Stay on paper until the Module 2 pass mark is met, then start with the smallest size your exchange allows.
+It lists upcoming news and events for individual coins: roadmap releases, main-net launches and more.
+Item
+Journal prompt
+Judge the band on weekly <b>closes</b>. Mid-week piercings happen often and reverse.
+Judge the system after 30+ logged trades
+Judging a coin against its BTC and ETH pairs
+Jul 2016
+Keep compounding the count before the bull market starts
+Keep one eye on <b>RSI</b> at both bands.
+Keep the short-term bucket small
+Keep trading with 1×; use the other 1× to buy your long-term coins
+Keep what the data supports. Change one thing at a time.
+L/S
+LH
+LH / LL
+LH and LL
+LL
+Large participants need liquidity. A range gives it to them, again and again.
+Largest paper drawdown is one you could accept with real money
+Late retail habit
+Level likely to hold
+Level-to-level logic
+Level-to-level trading
+Leverage
+Leverage changes how much margin the exchange locks. Your loss at the stop depends on position size and stop distance. Using leverage to take a <b>bigger position</b> is what multiplies risk.
+Leverage does not change the risk formula
+Liquidation
+Liquidity
+Liquidity is meaningful relative to your trade, and locked or burned
+Locate the bottom of the range and mark it blue.
+Location
+Location and momentum must agree.
+Lock it in
+Logged evidence: paper trades, a journal and a measured success rate.
+Long / Short
+Long 1
+Long 2
+Long 3
+Long example
+Long for a quick in-and-out scalp
+Long from oversold, short from overbought
+Long term
+Long term (L)
+Long with the 3-entry rule
+Longs closing or being liquidated
+Longs pay shorts. The long side is crowded.
+Look at a coin against <b>BTC</b> or <b>ETH</b> as well as against the dollar. If it holds up or recovers better than Bitcoin, it is showing genuine strength, and the course expects such coins to perform well in a bull market.
+Look for red momentum fading as RSI reaches the extreme.
+Look for roadmap announcements, main-net launches, listings.
+Look for the <b>most volatile coins of the day</b>.
+Look left for the highest resistance
+Lose 10%
+Lose 20%
+Lose 30%
+Lose 50%
+Lose 70%
+Lose 90%
+Losing streaks are normal
+Loss if stopped
+Low-cap coin called just before a spike
+Lower band + oversold
+Lower high
+Lower high (dropping)
+Lower high / lower low.
+Lower highs, failed bounces
+Lower low
+Lower low (price still falling)
+Made $20?
+Make rules, then stick to them
+Make the US Dollar Index part of your routine. It measures the dollar against a basket of six major currencies.
+Management plan (premium default)
+Many altcoins never return to their highs. Diversify, set a thesis that can be proven wrong, and take profit on the way up instead of waiting for the perfect top.
+Many coins sell off once the announcement is live.
+Many people jump into futures trading the day they discover crypto. <b>Don't.</b> Learn the market first, then paper trade on Binance or Bybit test environments. Record every trade, spot or futures, and study your success rate.
+Many people lose more to signal sellers than to the market. Ask for proof the way an auditor would.
+Margin mode
+Margin needed at 3×
+Mark 25, 50 (mid-point) and 75 between them.
+Mark each level as a band that covers the wicks and closes of the turning points. Price rarely turns on one exact number.
+Mark the levels
+Mark the levels first
+Market
+Market Structure
+Market Structure: checkpoint
+Market cap
+Market cap = price × circulating supply: how much value the market assigns to an asset
+Market<br>Structure
+Markets will offer a thousand more trades. You only need to be solvent, calm and prepared when the good ones arrive.<br><br><b>— SK Holdings</b>
+Maximum drawdown
+Maximum total position
+May 2020
+Measure it from your journal
+Meme coins often trend here, and many of the tokens you are looking for sit on <b>Ethereum</b> (and other chains). The course approach: quick in-and-out trades for <b>5% to 15%</b>.
+Messaging designed to steer crowd behaviour.
+Metric
+Mid band
+Mid term
+Mid term (M)
+Mid-term trade reaches 2×
+Middle of range
+Minimum 10 logged trades
+Minimum standard (premium edition)
+Module
+Module 02 · Data Determines Everything
+Module 03 · Market Structure
+Module 04 · Supply &amp; Demand
+Module 05 · Trend Lines &amp; Levels
+Module 06 · Dominance, Pairs &amp; Macro
+Module 07 · Chart Patterns &amp; Volume
+Module 08 · DCA, Bollinger &amp; Portfolio
+Module 09 · Moving Averages &amp; Sentiment
+Module 11 · Bonus: Secret Scalping
+Module eight
+Module five
+Module four (VVIP) · Technical analysis, part 2
+Module nine
+Module seven
+Module six
+Module ten
+Module three · Technical analysis, part 1
+Module two · DDE
+Momentum derived from a smoothed RSI, not traded volume.
+Momentum favours buyers. In course language: buying pressure.
+Momentum favours sellers. In course language: selling pressure.
+Money leaving BTC; check whether it goes to alts or stablecoins
+Money prefers Bitcoin; many alts lag
+Monthly
+Monthly · 90 minutes
+Morning routine running
+Move has support
+Move planned profits to long-term holdings or the bank
+My capital is split into S, M and L buckets.
+My daily goal is: ______ and I stop when I reach it
+My daily loss limit is: ______
+My free-roll plan
+My maximum number of trades per day is: ______
+My notes
+My portfolio size for trading is: ______
+My start date and commitments
+My trend lines have at least three touches.
+NDX
+NDX and SPX daily trend: up / down / range
+NDX and SPX trend
+Name the five marks in the quarter method.
+Name the three media rules.
+Name two warning signs inside a rising wedge.
+Narrative
+Nasdaq 100
+Neckline
+Neckline close and re-test
+Neckline now acts as support: buy the re-test
+Negative at demand
+Negative funding
+Neutral
+Never touches your money or credentials
+Never use the initial investment after the goal
+New positions, longs pressing
+New positions, shorts pressing
+New shorts are pressing; potential squeeze fuel.
+News
+No broken stop-loss in the last 20 trades
+No coin trades alone. Check where the money is, and what the wider world is doing.
+No edits in the middle of a sample.
+No invalidation price defined
+No major event inside my window
+No need for new entries; take profit gradually as the market tops
+No positioning edge; rely on structure
+No scalps into major scheduled releases
+No stop-loss on the signal
+No target
+No. It often is, but there is no guarantee.
+None
+Normal
+Note
+Note today's date
+Nov 2012
+Number of derivative contracts currently open.
+OBZ / OSZ
+OI flushed
+OI is not simply "inverse to the market". A falling OI means positions are being <b>closed</b>. To see whether <b>shorts</b> are building, read OI together with price and the <b>funding rate</b>.
+OSZ / OBZ
+Observation
+Observe the trend line
+Of a $100 plan
+Often the friendliest backdrop for selected alts
+On $10,000
+On $100
+On the HTF, look to the left for the closest meaningful resistance. Mark it with a red line.
+On which time frame is it read?
+One line of the original notes pairs the top band with an <b>oversold</b> RSI for a short. The intended pairing, used everywhere else in the course, is <b>top band + overbought</b>.
+One strong green candle
+One-minute execution with higher-time-frame permission, the 3-entry rule and a hard exit.
+One-page trading constitution
+Only part of the profit, for example $15.
+Only screenshots of winners
+Only with a plan
+Open BTC/USD (Binance) on the 12H and decide: bullish or bearish. This applies to altcoins and majors.
+Open COIN/BTC
+Open in any browser, works offline: calculators, scorecard, checklist and a quick quiz.
+Open interest
+Open interest and funding
+Optional TradingView indicator marking RSI and Bollinger conditions from Module 11. A study aid, not an auto-trader.
+Orders (20 / 20 / 60)
+Orders being used up
+Other half
+Over-confidence
+Overbought
+Overbought zone (OBZ) · above 70
+Oversold
+Oversold starts at 30. Overbought starts at 70. You will take three entries.
+Oversold zone (OSZ) · below 30
+Oversold.
+Ownership and mint permissions checked with a contract scanner
+P1 · Position sizing
+P10 · Journal
+P2 · The asymmetry of loss
+P3 · Expectancy
+P4 · Signals
+P5 · The signal card
+P6 · Worked examples
+P7 · Protect yourself
+P8 · The operating routine
+P9 · Execution
+PRICE
+PRICE LADDER
+PSYOP
+PV
+Pair
+Pair and market (spot / futures)
+Paper trading
+Paper-trade pass mark
+Part
+Pattern scrapbook: 30 examples
+Pattern, RSI or divergence condition present
+Patterns &amp; Volume
+Patterns &amp; Volume: checkpoint
+Patterns and volume
+Patterns are the footprints of a fight between buyers and sellers. Volume tells you who is winning.
+Payment to personal wallets with no terms
+Periodic payment between longs and shorts on perpetual futures.
+Phase
+Placed with the first order, never moved further away
+Plan
+Plan the exit before the event
+Planned parts with a fixed invalidation are risk control. Adding more and more to a losing trade with no exit is how accounts disappear.
+Points
+Portfolio
+Portfolio split written
+Position
+Position ($1,000, 1%)
+Position for $50 risk
+Position size = (Account × Risk %) ÷ Stop distance %
+Position sized from the formula
+Position sizer, 3-entry planner (long and short), signal scorecard, 200-row trade journal with automatic statistics, portfolio rebalancer, free-roll and profit-split planner.
+Position sizing mathematics
+Positive after estimated fees
+Positive result after fees and slippage
+Practising with simulated money.
+Premium default
+Premium edition exclusive
+Premium standard
+Preserve cash, trade small or not at all
+Pressure to use high leverage
+Price
+Price HH, RSI lower high
+Price LL, RSI higher low
+Price above
+Price above the band and holding it as support (either line)
+Price and an oscillator moving in opposite ways.
+Price area skipped quickly by a large candle.
+Price at HTF demand
+Price below
+Price breaks below the band
+Price down and OI up: what is likely?
+Price is at a level, not in the middle
+Price is at a marked HTF demand or supply zone
+Price is at a marked higher-time-frame demand zone.
+Price is below the EMA ribbon. Bullish or bearish?
+Price makes a higher high, RSI makes a lower high. What is it?
+Price moves because one side runs out. Find where that happens, and you know where to wait.
+Price multiplied by circulating supply.
+Price returning to a broken level.
+Price stops returning to the middle of the old range.
+Price tends to come back and <b>fill</b> these inefficient areas, so they are useful targets and potential reaction zones.
+Price visits one area twice and prints roughly equal lows. The neckline is the key.
+Print it. Tick it. No tick, no trade.
+Pro Vault · Risk &amp; Signals
+Pro upgrade · add the mirror rule
+Pro upgrade · be consistent
+Pro upgrade · bias filter
+Pro upgrade · break of structure
+Pro upgrade · closes, not wicks
+Pro upgrade · confirmation
+Pro upgrade · conflict rule
+Pro upgrade · confluence means independent reasons
+Pro upgrade · cycle context is not a timer
+Pro upgrade · direction is not given
+Pro upgrade · draw zones, not hairlines
+Pro upgrade · if a later entry never fills
+Pro upgrade · keep a cash reserve
+Pro upgrade · know what is counted
+Pro upgrade · minimum reward
+Pro upgrade · the Monday macro check
+Pro upgrade · the fake-out filter
+Pro upgrade · three permissions before part one
+Pro upgrade · use it as a dial, not a trigger
+Pro upgrade · verify and respect unlocks
+Pro upgrade · wait for the trigger
+Pro upgrade · what counts as a break
+Pro upgrade · what replaces it
+Pro upgrade · write the failure first
+Profit
+Profit factor
+Profit margin
+Protect capital; rallies are suspect
+Psychology
+Psychology and rules
+Psychology: checkpoint
+Public people, audits, active development?
+Pullbacks hold above prior resistance.
+Pump
+Putting it together
+QQE MOD
+QQE MOD is calculated from a <b>smoothed RSI</b> with volatility-style bands. It is a <b>momentum</b> indicator and does not read traded volume. Use it for momentum, and use the <b>volume bars</b> under price to confirm real participation.
+QQE MOD is the histogram the course uses to see whether buying or selling pressure is building.
+QQE and Bollinger confirmation
+QQE behaviour
+QQE for longs
+QQE for shorts
+Question it answers
+Questions for any other coin
+RESET
+ROE
+ROI = (final − initial) ÷ initial × 100 ≈ 9,500%
+RSI
+RSI (14)
+RSI 16-18
+RSI 24
+RSI 30
+RSI 70
+RSI 80
+RSI 92-95
+RSI above 88 · "super overbought"
+RSI around 16 or lower
+RSI at a peak and QQE momentum fading.
+RSI at the right extreme, or a confirmed divergence
+RSI level
+RSI measures the speed and size of recent price changes on a 0 to 100 scale. Remember two zones.
+RSI overbought (above 70) / oversold (below 30) zone.
+RSI travelling between its two zones.
+RSI trigger
+RSI, QQE MOD and divergences
+Rally may fade once covering ends
+Ranges exist on lower and higher time frames. A level that is tested again and again starts to weaken.
+Ranges, repeated tests and confluence
+Re-entering after a winner
+Re-test
+Re-test the thesis of every long-term coin
+Read RSI
+Read the overall trend
+Reading
+Reading rule
+Reading the candles
+Ready for real money when
+Real break-outs versus fake-outs
+Reality check
+Reason in two sentences
+Rebalance S / M / L portfolios toward 20 / 20 / 60
+Record it when it arrives
+Red bars
+Red building / green fading
+Red fading
+Red flag
+Red growing
+Redraw HTF levels and trend lines
+Reduce
+Reference
+Relative Strength Index.
+Reopen $7
+Repeat
+Repeated successful re-tests
+Require at least <b>3 touch points</b>.
+Research desk
+Research, buy zones
+Research, mark levels, prepare
+Reset
+Resistance becoming support, or the reverse.
+Result
+Result in R and lesson
+Retracements in the oversold zone are sometimes deep. Three entries put your average cost in the middle, and the biggest order sits where the stretch is greatest. The first entry may be taken in <b>spot or futures</b>.
+Return on the margin committed.
+Revenge
+Review
+Review every trade: score, result in R, rule breaks
+Review questions
+Review the numbers
+Reward 1 : 1
+Reward after
+Reward to risk at least 1.5 : 1
+Reward to risk at target 1
+Ride trends, scale out into strength
+Rising
+Rising with BTC weak
+Risk
+Risk Disclosure
+Risk appetite spreading; alts often outperform
+Risk budget: 1% of $1,000
+Risk disclosure and terms
+Risk per scalp
+Risk per trade
+Risk warning · DCA is not a rescue plan
+Risk warning · advanced and high risk
+Risk warning · altcoins fall further
+Risk warning · bigger multiple, bigger hole
+Risk warning · fundamentals can change
+Risk warning · leverage
+Risk warning · long-term holding is not risk free
+Risk warning · oversold can stay oversold
+Risk warning · pump and dump
+Risk warning · shorting a squeeze
+Risk warning · tendencies, not laws
+Risk warning · thin markets
+Risk warning · thirty days teaches the method
+Risk warning · this is the most dangerous corner of the market
+Risk warning · zones fail
+Roughly every four years (every 210,000 blocks) the reward paid to <b>Bitcoin miners</b> for securing the network is <b>cut by 50%</b>. New supply slows while demand is free to change. Historically, the major bull markets have followed.
+Roughly what adverse move wipes the margin at 20×?
+Round bottom
+Round-trip taker fee at 0.05% per side, as % of margin
+Rule
+Rule broken?
+Rule one of the strategy.
+Rule two: do not start with futures
+Run each one through your own 100-point card.
+S&amp;P 500
+S/R flip
+S/R flips, re-tests and the fair value gap
+S1
+S2
+S3
+SCHEMATIC
+SCHEMATIC, NOT A FORECAST
+SELL
+SK 3-Entry Helper · Pine Script
+SK Command Center · HTML app
+SK Field Manual · printable PDF
+SK HOLDINGS
+SK Holdings
+SK Print Edition · light PDF
+SK Trading Toolkit · Excel
+SPX
+SUPPLY ZONE · RESISTANCE
+Same risk per trade, win or lose
+Sample size
+Scale out, tighten invalidation
+Scalping
+Scalping card
+Scalping on a 1-minute chart, especially with leverage, is among the fastest ways to lose money. Paper trade this module at least ten times (premium minimum: 50 logged trades) before risking anything.
+Scalping only, with HTF permission
+Scalping: checkpoint
+Scan the next 1 to 2 weeks
+Score
+Score 10 · no trade
+Score it
+Scorecard 60 or higher
+Scorecard and sizing
+Scorecard total
+Screenshots saved and reviewed
+Search BTC.D on TradingView. It shows how much of the total crypto market capitalisation sits in Bitcoin.
+See how many accounts are positioned long and how many short across exchanges.
+Self
+Self-test
+Sellers in control
+Selling exhausts, ranges form
+Selling has been intense. A bounce becomes more likely.
+Selling tiring; watch for a base
+Sells in panic at $2
+Sentiment is the overall mood. X (Twitter) is a good place to feel it; the free Fear &amp; Greed Index at alternative.me puts a number on it.
+Set BTC on TradingView to 12H and each candle shows 12 hours. Select 1H and each candle shows one hour.
+Setting
+Setup: 1-minute chart, 12H BTC bias
+Several reasons pointing to the same price area.
+Share
+Short & mid-term trades
+Short 1
+Short 2
+Short 3
+Short example
+Short for a quick in-and-out scalp
+Short term
+Short term (S)
+Short with the 3-entry rule
+Shorts closing (covering)
+Shorts pay longs. The short side is crowded and squeeze risk grows.
+Shorts pay longs; the short side is crowded.
+Sideways
+Sideways, low interest, wide frustration
+Signal cards, worked examples and signal-group red flags
+Situation
+Six patterns at a glance
+Size
+Size by strength
+Size for the streak you <b>will</b> see, not for the trade you hope to win.
+Size the total position so that the full stop costs your risk budget.
+Slippage
+Slippage set deliberately, gas cost included in the profit target
+Small-cap coins can be pushed through a level with very little money. The smaller the market, the more confirmation you need.
+Smaller size, quicker profit
+Social media hype only
+Someone invests <b>$1,000</b> in Bitcoin around the halving of 28 November 2012, at about <b>$12</b> per coin. One year later the price is about <b>$1,150</b>.
+Sources for updated facts
+Spike with no follow-through
+Split capital by time horizon so that one bad trade can never trap everything.
+Split into 20 / 20 / 60 and place the stop with the first order.
+Split the range
+Spot
+Spot holder
+Spot holders: scale out as the arc completes and momentum fades.
+Spot or futures
+Stable across samples
+Stablecoins and newly listed tokens change dominance too. Use BTC.D as context, then confirm on the coin's own chart.
+Start booking profit between <b>5% and 15%</b> once the trade turns in your favour.
+Start on the 12H
+Start selling in the <b>overbought zone</b>.
+State
+State the portfolio distribution.
+States risk and publishes losing trades
+Statistics, mistakes, next month's one change
+Stop
+Stop (invalidation)
+Stop distance
+Stop fading it; prepare the break and re-test
+Stop order ready
+Stop with the first order · leverage low · 12H bias checked · daily loss limit respected.
+Stop-loss
+Strong confluence: planned size. Weak: a small slice first.
+Strongly positive funding
+Structure is the grammar of price. Learn it and every chart starts to read like a sentence.
+Structure turns
+Structure, RSI, divergences
+Supply
+Supply &amp; Demand
+Supply &amp; Demand: checkpoint
+Supply &amp;<br>Demand
+Supply zone = resistance
+Supply, demand, flips, FVG
+Support and resistance as demand and supply zones
+Support band
+Support has little confluence. How do you enter?
+Suppose price can trade at <b>$2, $4, $6, $8 or $10</b>. The makers choose to buy at <b>$2</b>, the demand zone. Their money pushes price into new highs. As it approaches <b>$10</b> they start taking profit, and price falls back. The cycle repeats.
+Sustained on advance
+Symbol
+T.P: resistance to the left
+THE GAP
+Take profit
+Take profit into the second top; exit more if the neckline breaks
+Target
+Target 1 and size to close
+Target 2 and size to close
+Target is the opposite zone
+Targets
+Team &amp; code
+Technical and sentiment readings flip constantly. Fundamentals are set by how a project is designed and used.
+Tends to be inverse, though not always.
+The 20 / 20 / 60 portfolio and compounding
+The 3-entry rule for longs and shorts
+The 50% cut in Bitcoin's block reward every 210,000 blocks.
+The <b>bigger the time frame</b>, the bigger the move out of a squeeze.
+The <b>top band</b> usually gets respected: price turns down from it, on any time frame.
+The Bitcoin halving and the roughly four-year rhythm
+The Bull Market Support Band
+The CME gap, updated for 24/7 futures
+The HTF tip
+The Pro<br>Vault
+The Secret<br>Scalping<br>Strategy
+The area price bounces from: support.
+The block reward paid to miners is cut by 50%.
+The cheat sheets, signal card, journal and routines from this book.
+The course equivalence
+The course idea
+The course instruction
+The course observation
+The course reading
+The course rule of thumb
+The course rules
+The course rules of thumb
+The course states these relationships as fixed. They are <b>correlations</b>: strong in some periods, weak or reversed in others. The S&amp;P 500 symbol is <b>SPX</b>.
+The course test
+The course tips
+The course uses <b>EMA Ribbon [Krypt]</b>, a stack of several exponential averages. It works on any time frame and any coin.
+The course uses BTC on <b>Bitstamp</b> because of its long price history.
+The crypto market has historically worked in cycles of about four years, anchored to one scheduled event: the halving.
+The dollar index, Nasdaq and S&P 500
+The drawdown record
+The higher-time-frame trend is not in free fall, or the plan is a small counter-trend trade.
+The highest resistance point to the left.
+The important rule
+The level is weakening; break risk is high.
+The level that completes a double top or bottom.
+The mirror of the round bottom: buying slowly dies, and price arcs over.
+The order never changes
+The order of work
+The original notes give a supply of 22 M. Bitcoin's cap is <b>21 million</b>. "Inflation hedge" and out-performance are investment narratives with periods where they did not hold.
+The original notes say the gap is <b>always</b> filled. Many gaps are filled, but some take months and some never are. Treat an FVG as a <b>likely magnet</b>, never as a guarantee that justifies holding a losing trade.
+The original notes wrote this as "105% ROI". The division gives a <b>multiple of about 96 times</b>, which is roughly 9,500% ROI, before fees and taxes. It also assumes a near-perfect exit that very few people achieve.
+The original strategy defines entries and profit. This premium edition completes it with the third piece: invalidation.
+The phase where coin prices climb far and fast.
+The phase where coin prices fall and stay depressed.
+The point weights are a decision framework designed for this edition. They are <b>not backtested</b> and do not predict win probability. Log your scores and let your own data adjust them.
+The pre-trade checklist
+The price that proves the trade idea wrong.
+The quarter method with the Fibonacci tool
+The reason for entry is FOMO or revenge
+The rules
+The safety protocol: leverage, fees and paper trades
+The squeeze before the big move
+The survival rule
+The thin line showing a candle's extreme prices.
+The tool is called <b>Fib Retracement</b>. Its default ratios are 0.236, 0.382, 0.5, 0.618 and 0.786. For the course's quarter method, set the levels to <b>0, 0.25, 0.5, 0.75 and 1</b> in the tool settings.
+The unit of planned risk on a trade.
+The warning cluster
+The whole book again on a white background, made for printing and note-taking.
+The worst case is known before you click. If only one or two entries fill and the stop is hit, you lose <b>less</b> than the budget.
+There are two market structures: bullish, where prices rise, and bearish, where prices fall.
+These patterns can be very useful, but only when you can find real <b>touch points</b> on both lines. Wait for a close outside the wedge before acting.
+They moved to 24/7 trading, so weekend gaps should no longer form as before.
+Third test of supply with bearish divergence, but the higher-time-frame trend is still upward. <b>Verdict: half size</b> (risk $5, position about $99) and quick profit at target one.
+This is what most FOMO entries look like when written down. <b>Skipping it is a winning decision.</b>
+Three lenses: what the averages say, what the crowd feels, and what cannot change.
+Three lines: an upper band, a middle average and a lower band. Price tends to travel between the outer two.
+Three readings I logged this week
+Time ->
+Time frame
+Time frames
+Time, price, entry, stop, target. No edits later.
+Tip
+To see whether the coin is stronger or weaker than Bitcoin.
+Today's positioning reading
+Tokenomics, teams and rules can be altered, and regulation can arrive. Re-check your thesis every quarter.
+Tokens I rejected, and why
+Tool
+Tool note
+Top band
+Top holders do not control a dangerous share of supply
+Total and circulating supply? How much unlocks soon, and to whom?
+Total open risk within 5%
+Track record
+Trade the bounce, stop beyond the zone
+Trade the plan.<br>Protect the capital.
+Trade what filled. If price turns after entry one, you hold 20% of planned size. <b>Never chase</b> to "complete" the position.
+Trade with them, not for them
+Trade your setups
+Trader's oath
+TradingView
+Trail the rest under higher lows (longs) or above lower highs (shorts).
+Trend Health,<br>Sentiment &amp;<br>Fundamentals
+Trend Lines &amp; Levels
+Trend Lines &amp; Levels: checkpoint
+Trend Lines &amp;<br>Level-to-Level
+Trend line with three touches, or none drawn
+Trend line, level map or chart pattern confirms
+Trend lines and quarters
+Trend supported; watch for over-heating
+Trigger
+Turning your map into a trade plan
+Two rising lines that converge. Price climbs, but with less and less conviction.
+Two visits to the same area, equal lows
+Two ways in, no third way
+Two weekly averages form a band: the 20-week simple moving average and the 21-week exponential moving average.
+Type
+Typical reading for altcoins
+US Dollar Index
+US Dollar Index against six major currencies.
+Undecided
+Update expectancy and drawdown
+Upper band + overbought
+Upward.
+Use
+Use it for <b>Bitcoin</b>, to judge the health of the whole market.
+Use the 1-minute chart
+Use the 3-entry rule for the position.
+Use the workflow on the previous page.
+Used for
+Using bearish patterns to book spot profit
+Usual relationship with crypto
+VOLUME
+Value reaches $2,000
+Very high share of longs
+Very high share of shorts
+Very positive at supply
+Volume
+Volume / QQE
+Volume and QQE momentum support the trigger
+Volume bars
+Volume expands on advances and contracts on pullbacks.
+WEEKEND (old CME hours)
+Wait
+Wait for the bands to <b>open</b>, then take your trades.
+Waits for price to return near $2
+Wallet used is a separate burner with limited funds
+Want one more?
+Warning of
+Watch especially the band between <b>RSI 30 and RSI 20</b>.
+Watch the green volume bars (and QQE) during a pump. They should keep supporting the move, with the later bars comparable to the first. If a big candle appears and volume does not follow, suspect a <b>fake pump or fake dump</b>.
+We always trade between the ranges.
+Weak support rule
+Weekly
+Weekly close below
+Weekly condition
+Weekly hold above
+Weekly macro sheet
+Weekly · 60 minutes
+Weekly.
+Whale
+What a credible source does instead
+What are the three DCA weights?
+What are the two permitted entries around a break?
+What changed for CME crypto futures on 29 May 2026?
+What changes at the transition
+What do you do when Bollinger Bands are squeezed?
+What does BTC.D show?
+What does QQE MOD measure?
+What does a Bollinger squeeze suggest?
+What does a fourth test of support suggest?
+What does negative funding mean?
+What does open interest count?
+What does price say?
+What happens at a halving?
+What happens to resistance after a real break-out?
+What is Bitcoin's maximum supply?
+What is CoinMarketCal used for?
+What is a demand zone?
+What is likely happening
+What is moving on-chain?
+What is scheduled?
+What is the mood?
+What is the phase before a halving usually called?
+What is the response to FOMO after a big candle?
+What is the usual DXY relationship with crypto?
+What it can mean
+What one thing changes next week?
+What story is the market buying, and is it early or crowded?
+What the course does with it
+What to do
+What triggers a double bottom?
+What you trade, when, how much you risk and when you stop.
+What your risk per trade does after 8 straight losses
+When demand for a coin increases while supply shrinks, its price rises.
+When green bars start fading out, look for the short.
+When price pumps, the supporting bars must keep showing up.
+When your investment doubles, withdraw the initial amount. What remains in the market is profit.
+Where confidence really comes from
+Where do level, trend line and past reactions meet?
+Where do the oversold and overbought zones start?
+Where does real confidence come from?
+Where is the target of a double bottom?
+Where to go next
+Wherever the coin <b>bounces from</b>. Buyers repeatedly step in here.
+Wherever the coin <b>rejects from</b>. Sellers repeatedly step in here.
+Which TradingView tool is used to find them?
+Which chart is used to execute and which to set bias?
+Which indicator zone is extreme fear compared to?
+Which mistake cost the most R?
+Which setup produced the most R?
+Which time frames are HTF in this course?
+Which two averages form the Bull Market Support Band?
+Which way does a falling wedge usually break?
+Who needs this token, and what happens if they stop?
+Why it works
+Why look at a COIN/BTC chart?
+Why the biggest slice is long term
+Why this is powerful
+Wick
+Win rate
+Wins larger than losses
+Withdraw $1,000
+Withdraw the $500 initial investment.
+Within your tolerance
+Without a goal you keep taking trades until the market takes your day back.
+Worked example
+Worst case
+Write your rules
+You are always hunting the ideal entry. A small bucket makes a wrong entry survivable.
+You do not choose a position size. Your stop distance chooses it for you.
+You hit your daily goal with $30 profit and want another trade. What may you use?
+You hold 1,000 coins before the bull run
+You made $200 on a $1,000 trade and want to buy the re-test. <b>Do not go back in with $1,000.</b> Use <b>$200 to $300</b>. Even a 30% loss on $300 is $90, so the day stays well in profit.
+You made $200 on a $1,000 trade. How much may you re-enter with?
+You receive a signal to buy and you have $100. With confluence and support in view, you do not put the full $100 in at one point. Buy <b>$20</b>, then another <b>$20</b>, and place the remaining <b>$60</b> at the strongest point. Your average cost lands between the three.
+Your $500 investment doubles. What do you do?
+Your 10-minute morning routine
+Your entry
+Your job
+Your original capital is now safe in the bank. The remaining position and its profits no longer threaten your savings, so you can hold through volatility with a clear head.
+Zone-based habit
+Zoom out until the direction is obvious. Then connect what price has already respected.
+about $1,150 to $170
+about $126,200 to $55,100
+about $19,700 to $3,200
+about $69,000 to $15,500
+about 1 - 1.5 years
+about 1 - 2 years
+accumulate zone
+alternative.me
+around 2028
+at 70
+at 80
+at the 24 mark
+at the 30 mark
+average cost = total $ ÷ total coins = 100 ÷ (20/100 + 20/97 + 60/93) ≈ $95.12
+average cost ≈ 95.1
+back to demand
+back to your bank
+banked profit $200 − worst case 30% × $300 = $110 still ahead
+bearish re-test
+between 16 and 18
+between 92 and 95
+big red candle
+bottom 1
+bottom 2
+break
+break-down
+break-out
+bull / bear
+buy in demand
+buy long-term coins
+capital
+cycle again
+cycle top
+day still green
+entry
+gap 'filled'
+gap revisited
+generate profit
+gross profit ÷ gross loss
+has tended to out-perform other assets over long spans
+held 1 to 2 years: pre-halving to bull-market end
+held as support
+helper on, mark S/R
+higher-time-frame trades, 1 to 3 months
+hold
+house money
+in R, not dollars
+invalidation
+keep horizontals
+levels and trend line
+leverage reset
+location
+look for buys
+lost, then resistance
+lower / upper
+lower still
+mark 0-25-50-75-100
+maximum supply; issuance ends after it is reached
+mean R per trade
+momentum rolls over
+neckline
+one big candle, no follow-through
+overbought
+oversold
+peak-to-trough equity
+positioned as protection against inflation
+price makes new highs
+profits only
+range high
+re-test
+reject
+reset view, mark
+resistance becomes support
+risk $10 of it
+rounded top
+scale out slowly
+shorts crowded
+side-by-side base
+sideways, before halving
+stop and exit
+take profit
+take profit near supply
+target: highest resistance on the left
+tighten risk
+to get back
+top 1
+top 2
+total position = money you accept to lose ÷ (stop distance from average price)
+touch 1
+touch 2
+touch 3
+trade your map
+trades lasting 2 to 10 days
+trend and bias
+trigger
+upper band + OBZ
+upside
+volume keeps coming: sustainable
+wait
+wins ÷ all trades
+withdraw or trade
+your own money
+zones
+›

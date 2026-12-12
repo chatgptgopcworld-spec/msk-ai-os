@@ -1,0 +1,250 @@
+251	Paghabol sa mga berdeng candle
+252	Bumili sa support o re-test, hindi kailanman sa biglang pagsirit
+253	Paghihiganti
+254	Pagdodoble ng laki matapos malugi
+255	Daily loss limit, saka isara ang platform
+256	Sobrang kumpiyansa
+257	Pag-iwan sa proseso matapos ang sunod-sunod na panalo
+258	Parehong risk bawat trade, panalo man o talo
+259	Pag-aalinlangan
+260	Pagpapalit ng estratehiya linggo-linggo
+261	Husgahan ang sistema matapos ang 30+ naitalang trade
+262	Saan talaga nanggagaling ang kumpiyansa
+263	Ang kumpiyansa ay hindi damdaming pinipilit mo sa sarili. Ito ay ebidensya: paper trades, journal at success rate na sinukat mo sa sarili mong mga entry.
+264	Isulat ang iyong mga patakaran
+265	Ano ang tine-trade mo, kailan, magkano ang risk at kailan ka titigil.
+266	Sundin ito sa loob ng 30 trade
+267	Walang pagbabago sa gitna ng sample.
+268	Suriin ang mga numero
+269	Panatilihin ang sinusuportahan ng datos. Isang bagay lang ang babaguhin bawat pagkakataon.
+270	Panunumpa ng trader
+271	Hindi ako manghahabol. Hindi ako mag-a-average sa trade na tumama na sa invalidation. Titigil ako kapag tapos na ang araw ko. <b>Kapital muna ang pinoprotektahan ko.</b>
+272	Tandaan ito
+273	Sikolohiya: checkpoint
+274	Bago lumipat, tsekan ang bawat linya
+275	Kaya kong pangalanan ang limang yugto ng bitag ng naratibo.
+276	May nakasulat akong daily loss limit.
+277	May patakaran ako kung ano ang gagawin matapos malugi.
+278	Alam ko kung aling emosyon ang pinakamahal para sa akin.
+279	Pagsusulit sa sarili
+280	Pangalanan ang tatlong patakaran sa media.
+281	Sa aling yugto ng emosyon pinakamataas ang risk?
+282	Ano ang tugon sa FOMO matapos ang malaking candle?
+283	Saan nanggagaling ang totoong kumpiyansa?
+284	Tanong para sa journal
+285	Ilarawan ang huling desisyon mo sa pera dahil sa excitement o takot. Anong patakaran ang pipigil sana rito?
+286	Mga tala ko
+287	Module 02 · Datos ang Nagpapasya sa Lahat
+288	Module dos · DDE
+289	Datos ang Nagpapasya<br>sa Lahat
+290	Gumagalaw ang crypto sa mga cycle. Alamin ang panahon bago pumili ng binhi.
+291	Mga cycle ng bull at bear market
+292	Ang Bitcoin halving at ang humigit-kumulang apat na taong ritmo
+293	Akumulasyon, paglawak at pagbaba
+294	Mga pangunahing patakaran sa risk: bawiin ang puhunan, mag-paper trade, magtakda ng daily goal
+295	"Basahin muna ang cycle, saka ang candle."
+296	2.1 · Ang makina
+297	Sa kasaysayan, gumagalaw ang crypto market sa mga cycle na humigit-kumulang apat na taon, nakaangkla sa isang nakaiskedyul na pangyayari: ang halving.
+298	Bull market cycle
+299	Ang yugto kung saan tumataas nang malayo at mabilis ang presyo ng coins.
+300	Bear market cycle
+301	Ang yugto kung saan bumabagsak at nananatiling mababa ang presyo.
+302	Humigit-kumulang bawat apat na taon (bawat 210,000 block), ang gantimpala ng <b>Bitcoin miners</b> sa pagbabantay ng network ay <b>binabawasan nang 50%</b>. Bumabagal ang bagong supply habang malayang nagbabago ang demand. Sa kasaysayan, sumunod dito ang malalaking bull market.
+303	Genesis 2009
+304	Nob 2012
+305	Hul 2016
+306	May 2020
+307	Abr 2024
+308	BLOCK REWARD, BTC BAWAT BLOCK
+309	<b>Bawat halving ay naghahati sa paglabas ng bagong Bitcoin.</b> Tantiya ang petsa ng 2028; nakadepende sa block times ang eksaktong araw.
+310	Halving
+311	Petsa
+312	Reward pagkatapos
+313	Tinatayang supply na nailabas
+314	Ika-1
+315	28 Nobyembre 2012
+316	25 BTC
+317	Ika-2
+318	9 Hulyo 2016
+319	12.5 BTC
+320	Ika-3
+321	11 Mayo 2020
+322	6.25 BTC
+323	Ika-4
+324	19-20 Abril 2024
+325	3.125 BTC
+326	Ika-5
+327	mga 2028
+328	1.5625 BTC
+329	20.3 M (projected)
+330	Fact check
+331	Ang maximum supply ng Bitcoin ay <b>21 milyon</b> na coin. Ang supply figures ay ni-round na halaga mula sa iskedyul ng protocol.
+332	2.2 · Anatomiya ng isang cycle
+333	AKUMULASYON
+334	patagilid, bago ang halving
+335	BULL MARKET
+336	mga 1 - 1.5 taon
+337	BEAR MARKET
+338	mga 1 - 2 taon
+339	RESET
+340	HALVING
+341	tuktok ng cycle
+342	Oras ->
+343	ESKEMATIKO, HINDI HULA
+344	<b>Bull market:</b> karaniwang mga 1 hanggang 1.5 taon. <b>Bear market:</b> karaniwang 1 hanggang 2 taon. Bago ang bawat halving, kadalasang patagilid ang merkado: ang <b>accumulation phase</b>.
+345	Yugto
+346	Galaw
+347	Trabaho mo
+348	Akumulasyon
+349	Patagilid, mababang interes, laganap na pagkadismaya
+350	Buuin ang long-term portfolio nang paunti-unti
+351	Bull market
+352	Higher highs, dumaraming lumalahok
+353	Sakyan ang trend, mag-scale out sa lakas
+354	Bear market
+355	Lower highs, mga bigong bounce
+356	Ingatan ang cash, maliit na trade o wala
+357	Reset
+358	Nauubos ang bentahan, nabubuo ang range
+359	Mag-research, markahan ang levels, maghanda
+360	Pagbasa ng mga candle
+361	Bawat candle ay kumakatawan sa time frame na pinili mo. Sa weekly chart, ang isang candle ay isang linggo ng open, high, low at close; sa monthly chart ay isang buwan. Ang parehong kasaysayan ay mukhang kalmado sa isang setting at magulo sa iba, kaya bahagi ng analysis ang time frame.
+362	Pro upgrade · hindi timer ang konteksto ng cycle
+363	Apat na natapos na halving ay napakaliit na sample. Maaaring pahabain, paikliin o sirain ng spot ETFs, mga institusyon at macro conditions ang ritmo. Gamitin ang cycle para itakda ang <b>antas ng pagiging agresibo</b>, at gamitin ang istruktura ng presyo para kumpirmahin ito.
+364	2.3 · Makikita sa chart
+365	Research desk
+366	<b>Accumulation phase ng Bitcoin bago ang halving:</b> patagilid na galaw habang bumabawi ang volume at momentum.
+367	<b>Bull market ng Bitcoin matapos ang halving</b> (weekly, Bitstamp): bumibigay ang range at sumusunod ang sunod-sunod na expansion legs.
+368	Ano ang nagbabago sa transisyon
+369	Tumitigil ang presyo sa pagbalik sa gitna ng lumang range.
+370	Nananatili ang mga pullback sa ibabaw ng dating resistance.
+371	Lumalaki ang volume sa pag-akyat at lumiliit sa pullback.
+372	Nananatiling positibo ang momentum ng mas mataas na time frame.
+373	2.4 · Ang bear market
+374	<b>Bearish market ng Bitcoin</b> (weekly, Bitstamp): lower highs sa ilalim ng kisame, mga relief rally na bigo, saka mahabang patag na base.
+375	Ang tala ng drawdown
+376	2013 hanggang 2015
+377	mga $1,150 tungong $170
+378	2017 hanggang 2018
+379	mga $19,700 tungong $3,200
+380	2021 hanggang 2022
+381	mga $69,000 tungong $15,500
+382	2025 hanggang ngayon
+383	mga $126,200 tungong $55,100
+384	<b>Pagbagsak ng Bitcoin mula tuktok hanggang ilalim.</b> Tinatayang presyo sa exchange. Ang huling bar ay hanggang sa low noong 21 Nobyembre 2026 at maaaring hindi pa ito ang huli.
+385	Snapshot ng cycle · unang bahagi ng Disyembre 2026
+386	Matapos ang halving noong Abril 2024, nagtala ang Bitcoin ng record na malapit sa <b>$126,200 noong 6 Oktubre 2025</b>, mga 18 buwan ang lumipas. Pagsapit ng 30 Nobyembre 2026, nagsara ito malapit sa <b>$59,500</b>. Tugma ito sa ritmo ng kurso, pero walang makakapagkumpirma ng cycle low maliban kapag tapos na. Tingnan ang live data bago kumilos.
+387	Babala sa panganib · mas malalim bumagsak ang altcoins
+388	Kung kayang mawalan ng Bitcoin ng tatlong-kapat ng halaga nito, maraming altcoin ang nawawalan ng 90% o higit pa, at ang ilan ay hindi na nakakabangon.
+389	2.5 · Ang kita sa isang cycle
+390	Klasikong pag-aaral: pagbili sa paligid ng unang halving.
+391	May nag-invest ng <b>$1,000</b> sa Bitcoin malapit sa halving noong 28 Nobyembre 2012, sa mga <b>$12</b> bawat coin. Pagkalipas ng isang taon, mga <b>$1,150</b> na ang presyo.
+392	$1,150 ÷ $12 ≈ 96× · $1,000 → mga $96,000
+393	ROI = (huli − simula) ÷ simula × 100 ≈ 9,500%
+394	Isinulat ito ng orihinal na notes bilang "105% ROI". Ang paghahati ay nagbibigay ng <b>multiple na mga 96 beses</b>, na humigit-kumulang 9,500% ROI, bago ang fees at buwis. Ipinapalagay din nito ang halos perpektong exit na iilan lang ang nakakagawa.
+395	Lumiliit na kita
+396	2012 cycle
+397	2016 cycle
+398	2020 cycle
+399	2024 cycle
+400	PRESYO SA ARAW NG HALVING HANGGANG TUKTOK, MULTIPLE
+401	<b>Tantiya:</b> $12 tungong $1,130 · $650 tungong $19,700 · $8,750 tungong $69,000 · mga $64,000 tungong $126,200.
+402	Ang obserbasyon ng kurso
+403	Lumiliit ang kita ng Bitcoin bawat cycle habang binabawasan ng bawat halving ang reward at lumalaki ang merkado. Kaya maraming trader ang tumitingin sa <b>altcoins</b> para sa mas malalaking multiple.
+404	Babala sa panganib · mas malaking multiple, mas malalim na butas
+405	Ang mas malaking posibleng kita sa altcoins ay may kasamang mas malalaking drawdown, mas manipis na liquidity at totoong tsansang maubos lahat.
+406	2.6 · Risk management
+407	Kapag dumoble ang investment mo, i-withdraw ang unang halaga. Ang natitira sa merkado ay kita.
+408	Mag-invest ng $1,000
+409	sarili mong pera
+410	Umabot sa $2,000 ang halaga
+411	nakamit ang 2×
+412	I-withdraw ang $1,000
+413	balik sa bangko
+414	Naiiwan ang $1,000
+415	pera mula sa kita
+416	Bakit ito gumagana
+417	Ligtas na sa bangko ang orihinal mong kapital. Hindi na banta sa ipon mo ang natitirang posisyon at kita nito, kaya kaya mong tiisin ang volatility nang malinaw ang isip.
+418	Patakaran dos: huwag magsimula sa futures
+419	Maraming tao ang tumatalon sa futures trading sa araw na madiskubre nila ang crypto. <b>Huwag.</b> Aralin muna ang merkado, saka mag-paper trade sa test environment ng Binance o Bybit. Itala ang bawat trade, spot man o futures, at pag-aralan ang success rate mo.
+420	Handa sa totoong pera kapag
+421	Minimum na pamantayan (premium edition)
+422	Laki ng sample
+423	Hindi bababa sa 30 naitalang paper trade gamit ang isang nakasulat na sistema
+424	Expectancy
+425	Positibo matapos ang tinatayang fees
+426	Disiplina
+427	Walang nilabag na stop-loss sa huling 20 trade
+428	Drawdown
+429	Ang pinakamalaking paper drawdown ay kaya mong tanggapin sa totoong pera
+430	Babala sa panganib · leverage
+431	Nagdadagdag ang futures ng panganib ng liquidation at funding costs. Sa 10× leverage, ang salungat na galaw na mas mababa sa 10% ay maaaring burahin ang margin ng posisyon. Nasa Module 11 ang buong talahanayan.
+432	Ang free-roll plan ko
+433	2.7 · Ang araw-araw na rulebook
+434	Kung walang layunin, patuloy kang magte-trade hanggang bawiin ng merkado ang araw mo.
+435	Halimbawang plano
+436	Item
+437	Setting
+438	Portfolio
+439	Daily goal
+440	$10 hanggang $15
+441	Merkado
+442	Spot o futures
+443	Reality check
+444	Ang $10 hanggang $15 bawat araw ay 1% hanggang 1.5% araw-araw. Kung iko-compound, pambihira iyon. Ituring itong <b>kisame na nagsasabing tumigil ka</b>, hindi kitang utang sa iyo.
+445	Naabot ang goal
+446	tumigil at lumabas
+447	Gusto pa ng isa?
+448	kita lang
+449	Kumita ng $20?
+450	i-risk ang $10 nito
+451	Pinakamasamang kaso
+452	green pa rin ang araw
+453	Huwag gamitin ang unang investment matapos ang goal
+454	Kung kumita ka ng $20, $10 lang ang gamitin sa susunod na trade. Kahit tuluyang pumalpak, tapos ang araw mo nang may kita.
+455	Pro upgrade · idagdag ang salaming patakaran
+456	Ang profit target na walang loss limit ay kalahating rulebook. Magtakda ng <b>daily loss limit</b> (halimbawa 2% ng account, o dalawang talong trade). Kapag naabot, tapos na ang araw.
+457	Gumawa ng patakaran, saka panindigan
+458	Ang laki ng portfolio ko sa trading ay: ______
+459	Ang daily goal ko ay: ______ at titigil ako kapag naabot ito
+460	Ang daily loss limit ko ay: ______
+461	Ang maximum na bilang ng trade ko bawat araw ay: ______
+462	Datos ang Nagpapasya sa Lahat: checkpoint
+463	Kaya kong ilagay ang kasalukuyang merkado sa isang yugto ng cycle at magbigay ng dalawang dahilan.
+464	Alam ko ang apat na petsa ng halving at reward.
+465	May plano ako sa pag-withdraw ng unang kapital.
+466	Magpe-paper trade ako bago ang futures.
+467	Ano ang nangyayari sa halving?
+468	Gaano karaniwang katagal ang bull at bear phases?
+469	Ano ang karaniwang tawag sa yugto bago ang halving?
+470	Dumoble ang $500 mong investment. Ano ang gagawin mo?
+471	Naabot mo ang daily goal na may $30 na kita at gusto mo pa ng isang trade. Ano ang puwede mong gamitin?
+472	Module 03 · Istruktura ng Merkado
+473	Module tres · Technical analysis, bahagi 1
+474	Istruktura<br>ng Merkado
+475	Ang istruktura ay ang gramatika ng presyo. Aralin ito at mababasa mo ang bawat chart na parang pangungusap.
+476	Mas mataas at mas mababang time frame
+477	Bullish na istruktura: higher highs, higher lows
+478	Bearish na istruktura: lower highs, lower lows
+479	RSI, QQE MOD at divergences
+480	"Mas mataas na time frame muna. Palagi."
+481	3.1 · Mga pundasyon
+482	May dalawang istruktura ang merkado: bullish, kung saan tumataas ang presyo, at bearish, kung saan bumababa.
+483	Huwag pagkamalian ang dalawa
+484	Ang bull at bear <b>market cycles</b> (Module 2) at ang bullish o bearish na <b>istruktura ng merkado</b> ay may parehong ideya, pero umiiral ang istruktura sa bawat time frame, kahit sa loob ng kasalungat na cycle.
+485	Itakda ang BTC sa TradingView sa 12H at bawat candle ay 12 oras. Piliin ang 1H at bawat candle ay isang oras.
+486	Grupo
+487	Time frames
+488	Ginagamit para sa
+489	<b>HTF</b> · mas mataas na time frame
+490	12H, 1D, 1W
+491	Direksyon, pangunahing levels, trend lines
+492	<b>LTF</b> · mas mababang time frame
+493	15m, 30m, 1H, 4H
+494	Pagpino ng entry, panandaliang istruktura
+495	<b>Execution</b> (Module 11)
+496	1m
+497	Scalping lang, may pahintulot ng HTF
+498	Hindi nagbabago ang pagkakasunod
+499	Laging tingnan muna ang mas mataas na time frame, saka ang mas mababa.
+500	Mas mabigat ang signal ng mas mataas na time frame kaysa sa mas mababa.

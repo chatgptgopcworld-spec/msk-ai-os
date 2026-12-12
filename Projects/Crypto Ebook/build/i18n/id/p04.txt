@@ -1,0 +1,243 @@
+751	<b>Tiga titik sentuh</b> memvalidasi garis. Penutupan tegas di luarnya memberi peringatan bahwa tren akan berakhir.
+752	<b>Sentuhan channel</b> ditandai pada BTC 4H.
+753	<b>Garis tren sejajar</b> membingkai channel naik.
+754	Aturannya
+755	<b>Perkecil tampilan</b> dulu dan temukan trennya.
+756	Wajib minimal <b>3 titik sentuh</b>.
+757	Gambar di <b>time frame lebih tinggi</b> bila memungkinkan.
+758	Upgrade pro · tetap konsisten
+759	Pilih sumbu atau penutupan untuk sebuah garis dan patuhi. Jika Anda perlu menggambar ulang garis setiap beberapa candle agar tetap hidup, itu bukan garis.
+760	5.2 · Level ke level
+761	Temukan puncaknya
+762	Di HTF, lihat ke kiri untuk resistance bermakna terdekat. Tandai dengan garis merah.
+763	Temukan dasarnya
+764	Temukan dasar range dan tandai dengan biru.
+765	Bagi range-nya
+766	Tandai 25, 50 (titik tengah) dan 75 di antaranya.
+767	100 · range atas
+768	50 · titik tengah
+769	0 · range bawah
+770	<b>Range dari 0 sampai 100</b> dibagi menjadi kuartal. Setiap garis adalah area reaksi yang mungkin dan target alami bagi garis di bawahnya.
+771	<b>Membaca ke kiri:</b> resistance terdekat di atas, lantai yang naik di bawah (BTC 12H).
+772	Logika level ke level
+773	Masuk di satu level, ambil profit di level berikutnya. Jika harga diterima di atas titik tengah, separuh atas terbuka; jika kehilangan titik tengah, hormati separuh bawah.
+774	5.3 · Alur kerja penandaan
+775	<b>Langkah 1:</b> pasang alat <b>Fib Retracement</b> TradingView dari range atas ke range bawah di HTF.
+776	<b>Langkah 2:</b> ubah area fib yang berguna menjadi <b>level horizontal</b>, lalu hapus alat fib.
+777	<b>Langkah 3:</b> perhalus di 4H dengan helper auto-support, lalu tandai 1H. Matikan helper (<b>off</b>) setelah selesai.
+778	Fib HTF
+779	tandai 0-25-50-75-100
+780	Hapus fib
+781	simpan garis horizontal
+782	helper aktif, tandai S/R
+784	reset tampilan, tandai
+785	Helper mati
+786	trading sesuai peta Anda
+787	Catatan alat
+788	Alat ini bernama <b>Fib Retracement</b>. Rasio bawaannya 0.236, 0.382, 0.5, 0.618 dan 0.786. Untuk metode kuartal kursus ini, atur level menjadi <b>0, 0.25, 0.5, 0.75 dan 1</b> di pengaturan alat.
+789	5.4 · Keputusan
+790	<b>Kembali ke 12H:</b> tambahkan garis tren di atas peta level yang sudah jadi.
+791	Tandai level
+792	Gunakan alur kerja di halaman sebelumnya.
+793	Amati garis tren
+794	Apakah harga di atasnya, di bawahnya, atau sedang mengujinya?
+795	Temukan konfluensi
+796	Di mana level, garis tren, dan reaksi lama bertemu?
+797	Ukuran sesuai kekuatan
+798	Konfluensi kuat: ukuran sesuai rencana. Lemah: sepotong kecil dulu.
+799	<b>Area konfluensi</b> dilingkari: banyak reaksi di masa lalu.
+800	<b>Logika masuk</b> di support di atas garis naik.
+801	Aturan support lemah
+802	Jika konfluensi di kiri sedikit (misalnya dekat all-time high), anggap support itu <b>lemah</b>: ambil sepotong saja di support, dan investasikan sisanya lebih dekat ke garis tren.
+803	Upgrade pro · tulis kegagalannya dulu
+804	"Jika candle 4H ditutup di bawah ______, ide ini salah dan saya keluar." Isi titik-titiknya sebelum order pertama.
+805	Garis Tren &amp; Level: checkpoint
+806	Garis tren saya punya minimal tiga sentuhan.
+807	Saya bisa membuat peta kuartal dalam lima menit.
+808	Saya menghapus alat bantu setelah level ditandai.
+809	Saya masuk bertahap lebih pelan saat konfluensi lemah.
+810	Berapa titik sentuh yang memvalidasi garis tren?
+811	Sebutkan lima tanda dalam metode kuartal.
+812	Alat TradingView apa yang dipakai untuk menemukannya?
+813	Support punya sedikit konfluensi. Bagaimana Anda masuk?
+814	Modul 06 · Dominasi, Pair &amp; Makro
+815	Modul enam
+816	Dominasi BTC<br>&amp; Peta Makro
+817	Tidak ada koin yang bergerak sendirian. Cek di mana uangnya berada, dan apa yang dilakukan dunia yang lebih luas.
+818	Dominasi Bitcoin dan kapitalisasi pasar
+819	Menilai koin terhadap pair BTC dan ETH-nya
+820	CME gap, diperbarui untuk futures 24/7
+821	Indeks dolar, Nasdaq dan S&P 500
+822	"Kekuatan itu relatif."
+823	6.1 · Dominasi
+824	Cari BTC.D di TradingView. Ini menunjukkan berapa bagian dari total kapitalisasi pasar kripto yang ada di Bitcoin.
+825	BTC.D = market cap Bitcoin ÷ total market cap kripto × 100
+826	Market cap = harga × suplai beredar: berapa nilai yang diberikan pasar pada suatu aset
+827	Harga BTC
+829	Bacaan umum untuk altcoin
+830	Uang lebih memilih Bitcoin; banyak alt tertinggal
+831	Selera risiko menyebar; alt sering mengungguli
+832	Lari ke tempat yang relatif aman; alt biasanya jatuh lebih dalam
+833	Uang keluar dari BTC; cek apakah ke alt atau stablecoin
+834	Datar
+835	Sering menjadi latar paling bersahabat bagi alt pilihan
+836	Peringatan risiko · kecenderungan, bukan hukum
+837	Stablecoin dan token yang baru listing juga mengubah dominasi. Gunakan BTC.D sebagai konteks, lalu konfirmasi di chart koin itu sendiri.
+838	6.2 · Pair trading
+839	Lihat koin terhadap <b>BTC</b> atau <b>ETH</b> selain terhadap dolar. Jika ia bertahan atau pulih lebih baik daripada Bitcoin, ia menunjukkan kekuatan nyata, dan kursus ini memperkirakan koin seperti itu berkinerja baik di bull market.
+840	Buka COIN/BTC
+841	Apakah strukturnya membentuk higher low terhadap Bitcoin?
+842	Bandingkan aksi jual terakhir
+843	Apakah turunnya lebih sedikit, dan pulihnya lebih cepat?
+844	Konfirmasi dalam dolar
+845	Pair BTC yang kuat saat crash tetap bisa menjadi trade yang rugi dalam dolar.
+846	6.3 · CME gap
+847	CME adalah bursa derivatif besar yang teregulasi. Selama bertahun-tahun futures Bitcoin-nya tutup di akhir pekan, sementara pasar spot tidak pernah tidur.
+848	AKHIR PEKAN (jam CME lama)
+849	GAP-NYA
+850	Penutupan Jumat $5
+851	Buka lagi $7
+852	gap 'terisi'
+853	CME diperdagangkan
+854	pasar spot 24/7 terus bergerak
+855	SKEMA
+856	<b>Contoh kursus:</b> CME tutup Jumat di $5, spot naik ke $7 selama akhir pekan. Ruang tanpa transaksi antara $5 dan $7 di chart CME adalah gap-nya. Ini berlaku ke dua arah.
+857	Cek fakta · pembaruan penting
+858	CME Group memindahkan futures dan opsi kriptonya ke <b>perdagangan 24/7 pada 29 Mei 2026</b>, hanya dengan jendela pemeliharaan singkat. Tanpa penutupan akhir pekan, gap akhir pekan baru seharusnya tidak lagi terbentuk seperti dulu.
+859	Cara memakainya sekarang
+860	<b>Gap lama yang belum terisi</b> masih terlihat di chart CME. Sebagian trader masih memantaunya sebagai level.
+861	Beri <b>bobot yang makin kecil tiap bulan</b> dan jangan pernah masuk hanya karena gap.
+862	Jika Anda mempelajari data historis, ingat bahwa gap sering terisi, tetapi tidak selalu dan tidak sesuai jadwal.
+863	Upgrade pro · penggantinya
+864	Untuk konteks akhir pekan, pantau high dan low hari Jumat, range akhir pekan, dan bagaimana sesi Senin menerima atau menolak range itu.
+865	6.4 · Makro
+866	Jadikan US Dollar Index bagian dari rutinitas Anda. Ia mengukur dolar terhadap sekeranjang enam mata uang utama.
+867	DXY · INDEKS DOLAR AS
+868	BITCOIN
+869	<b>Kecenderungan terbalik klasik:</b> dolar yang melemah sering bersamaan dengan pasar kripto yang naik. Data rekaan, digambar untuk menunjukkan idenya.
+870	Simbol
+871	Hubungan umum dengan kripto
+872	Indeks Dolar AS
+874	<b class="dn">Cenderung terbalik</b>
+877	<b class="up">Cenderung bergerak searah</b>
+880	Kursus menyebut hubungan ini tetap. Sebenarnya ini <b>korelasi</b>: kuat di beberapa periode, lemah atau berbalik di periode lain. Simbol S&amp;P 500 adalah <b>SPX</b>.
+881	Upgrade pro · cek makro hari Senin
+882	Tren harian DXY: naik / turun / range
+883	Tren harian NDX dan SPX: naik / turun / range
+884	Ada rilis data besar AS atau keputusan bank sentral minggu ini?
+885	Apakah gambaran makro mendukung arah yang saya rencanakan?
+886	Dominasi &amp; Makro: checkpoint
+887	Saya cek BTC.D sebelum membeli altcoin.
+888	Saya membandingkan koin pada pair BTC-nya.
+889	Saya tahu mengapa CME gap kurang penting sejak Mei 2026.
+890	Saya meninjau DXY, NDX dan SPX setiap minggu.
+891	Apa yang ditunjukkan BTC.D?
+892	Mengapa melihat chart COIN/BTC?
+893	Apa yang berubah pada futures kripto CME pada 29 Mei 2026?
+894	Bagaimana hubungan umum DXY dengan kripto?
+895	Modul 07 · Pola Chart &amp; Volume
+896	Modul tujuh
+897	Pola Chart<br>&amp; Volume
+898	Pola adalah jejak kaki pertarungan antara pembeli dan penjual. Volume memberi tahu siapa yang menang.
+899	Bullish: double bottom, falling wedge, round bottom
+900	Bearish: double top, rising wedge, rounded top
+901	Memakai pola bearish untuk mengamankan profit spot
+902	Breakout asli versus fake-out
+903	"Pola mengusulkan. Volume memutuskan."
+904	7.1 · Pembalikan bullish
+905	Harga mengunjungi satu area dua kali dan mencetak low yang kurang lebih sama. Neckline adalah kuncinya.
+906	neckline
+907	target: resistance tertinggi di kiri
+908	dasar 1
+909	dasar 2
+910	<b>Contoh 1</b> · BTC 4H di sekitar neckline.
+911	<b>Contoh 2</b> · BTC harian dengan QQE berbalik.
+912	Elemen
+913	Aturan
+914	Dua kunjungan ke area yang sama, low yang sama
+915	Pemicu
+916	Neckline ditembus
+917	Neckline kini menjadi support: beli saat re-test
+918	Target
+919	Lihat ke kiri untuk resistance tertinggi
+920	Batal
+921	Penutupan kembali di bawah neckline lalu di bawah low (tambahan edisi premium)
+922	7.2 · Pola bullish
+923	Garis atas yang turun dan garis bawah yang turun saling menyempit. Harga bermain ping-pong di antaranya.
+924	T.P: resistance di kiri
+925	<b>Dekat apex</b> peluang lebih condong ke tembus ke atas. Targetnya titik resistance yang lebih tinggi di kiri.
+926	<b>Contoh nyata</b> di BTC harian: wedge, breakout, naik ke resistance.
+927	<b>Sketsa bersih</b> bentuknya.
+928	<b>Contoh kedua</b> dengan garis target.
+929	Pola ini bisa sangat berguna, tetapi hanya jika Anda menemukan <b>titik sentuh</b> nyata di kedua garis. Tunggu penutupan di luar wedge sebelum bertindak.
+930	7.3 · Pola bullish
+931	Candle jual yang keras, lalu harga bergerak datar dan perlahan melengkung naik.
+932	candle merah besar
+933	dasar datar
+934	naik
+935	<b>Bentuknya:</b> kejutan, bosan, lengkung, pemulihan.
+936	<b>Contoh 1:</b> sketsa idenya, dengan volume menyusut di bawah dasar.
+937	<b>Contoh 2:</b> dasar membulat di BTC harian, lalu kenaikan.
+938	Upgrade pro · konfirmasi
+939	Beli hanya setelah harga merebut kembali puncak dasar datar. Pasang titik batal di bawah low dasar.
+940	7.4 · Pola bearish
+941	Pola bearish kebanyakan dipakai trader futures, tetapi pemegang spot bisa memakainya untuk <b>mengamankan profit dan keluar</b>.
+942	puncak 1
+943	puncak 2
+944	re-test bearish
+945	<b>Dua puncak, satu neckline.</b> Puncak kedua sama dengan yang pertama atau sedikit menyimpang. Tembusnya neckline membuka jalan turun.
+946	<b>W versus M</b>, digambar berdampingan.
+947	<b>Double top</b> di BTC 4H terhadap neckline-nya.
+948	<b>Lanjutan:</b> penolakan berulang dan penurunan berlanjut setelah neckline gagal.
+949	Pemegang spot
+950	Trader futures
+951	Ambil profit di puncak kedua; keluar lebih banyak jika neckline tembus
+952	Pertimbangkan short saat re-test neckline, stop di atas high re-test
+953	7.5 · Pola bearish
+954	Dua garis naik yang menyatu. Harga naik, tetapi dengan keyakinan yang makin berkurang.
+955	tembus ke bawah
+956	<b>Urutan khas:</b> tembus ke bawah, re-test bearish, lanjut turun.
+957	<b>Modelnya</b> seperti diajarkan dalam kursus.
+958	<b>Contoh nyata</b> di BTC harian.
+959	Kumpulan tanda bahaya
+960	Rising wedge dengan <b>RSI di puncak</b> dan <b>momentum QQE memudar</b> menandakan wedge kemungkinan tembus ke bawah.
+961	7.6 · Pola bearish
+962	Cermin round bottom: pembelian perlahan mati, dan harga melengkung turun.
+963	rounded top
+964	momentum berbalik
+965	<b>Rounded top</b> di high besar BTC.
+966	<b>Setelahnya:</b> penurunan panjang bertahap.
+967	Yang harus dilakukan
+968	Pemegang spot: keluar bertahap saat lengkungan selesai dan momentum memudar.
+969	Trader futures: tunggu dasar lengkungan tembus, lalu nilai re-test-nya.
+970	Keluarga bullish
+971	Keluarga bearish
+972	Pemicu umum
+973	Double bottom
+974	Double top
+975	Penutupan di neckline dan re-test
+976	Penutupan di luar wedge
+977	Round bottom
+978	Tembusnya dasar lengkungan
+979	7.7 · Volume
+980	Saat harga dipompa, bar pendukung harus terus muncul.
+981	range atas
+982	volume terus datang: berkelanjutan
+983	VOLUME
+984	<b>Pump berkelanjutan:</b> bar volume setelah bar kuat pertama tetap mendekati tingginya.
+985	satu candle besar, tanpa lanjutan
+986	<b>Fake-out:</b> candle besar terbentuk, lalu tidak ada volume lanjutan.
+987	Tes dari kursus
+988	Perhatikan bar volume hijau (dan QQE) selama pump. Bar itu harus terus mendukung gerakan, dengan bar berikutnya sebanding dengan yang pertama. Jika candle besar muncul dan volume tidak mengikuti, curigai <b>pump palsu atau dump palsu</b>.
+989	7.8 · Studi kasus
+990	<b>Membaca partisipasi:</b> kenaikan dinilai terhadap volume dan momentum di bawahnya.
+991	<b>Partisipasi divergen:</b> harga naik sementara volume dan RSI menurun.
+992	<b>Fake-out:</b> lonjakan yang langsung terhapus.
+993	Upgrade pro · filter fake-out
+994	Apakah candle <b>ditutup</b> di luar level pada time frame trading saya?
+995	Apakah volume breakout jelas di atas rata-rata terakhir?
+996	Apakah satu atau dua candle berikutnya bertahan di luar level?
+997	Apakah time frame lebih tinggi mengizinkan arah ini?
+998	Bisakah saya menunggu re-test saja?
+999	Peringatan risiko · pasar tipis
+1000	Koin small-cap bisa didorong menembus level dengan uang yang sangat sedikit. Semakin kecil pasarnya, semakin banyak konfirmasi yang Anda butuhkan.

@@ -1,0 +1,247 @@
+2	PHIÊN BẢN CAO CẤP · 2026
+3	Cẩm nang trọn vẹn về chu kỳ thị trường
+4	GIAO DỊCH<br>CRYPTO<br><em>Nâng cao</em>
+5	Chu kỳ · Cấu trúc thị trường · Cung &amp; cầu · Mô hình · Danh mục · Scalping · Toán học rủi ro
+6	mô-đun
+7	biểu đồ & ảnh chụp thực tế
+8	quà tặng kèm
+9	hệ thống hoàn chỉnh
+10	<b>Giao dịch Crypto Nâng cao</b>
+12	SK Holdings · Phiên bản Cao cấp
+13	SK Holdings giới thiệu
+14	Giao dịch Crypto Nâng cao
+15	Cẩm nang trọn vẹn về chu kỳ thị trường: từ tâm lý nhà giao dịch đến hệ thống scalping dựa trên quy tắc.
+16	Phiên bản Cao cấp, sửa đổi và mở rộng, tháng 12/2026. Xây dựng từ khóa nghiên cứu gốc của SK Holdings, giữ lại mọi phân tích biểu đồ gốc, bổ sung sơ đồ vector mới, dữ kiện đã hiệu chỉnh, phần toán học rủi ro và bộ công cụ đi kèm.
+17	Cảnh báo rủi ro · vui lòng đọc
+18	Cuốn sách này mang tính giáo dục, không phải lời khuyên tài chính, đầu tư, pháp lý hay thuế. Không chiến lược, chỉ báo, mô hình hay ví dụ nào trong sách đảm bảo lợi nhuận. Tài sản crypto biến động rất mạnh; bạn có thể mất toàn bộ tiền, và với đòn bẩy bạn có thể mất rất nhanh. Các ví dụ ghi <b>minh họa</b> hoặc <b>giả định</b> dùng dữ liệu hư cấu để giải thích khái niệm, không phải bản ghi giao dịch hay tín hiệu thật. Diễn biến quá khứ không dự báo kết quả tương lai. Hãy kiểm tra luật về giao dịch crypto và phái sinh nơi bạn sống, và tham khảo cố vấn được cấp phép trước khi mạo hiểm số tiền bạn không thể chấp nhận mất.
+19	© 2026 SK Holdings. Bảo lưu mọi quyền. Không phần nào của ấn phẩm này được sao chép, bán lại hoặc phân phối lại khi chưa có sự cho phép bằng văn bản. TradingView, Binance, Bybit, Coinglass, CoinMarketCal, DEX Screener, alternative.me, CME Group và các tên khác là thương hiệu của chủ sở hữu; SK Holdings không liên kết hay được họ bảo trợ. Ảnh chụp biểu đồ lấy từ nghiên cứu gốc và hiển thị nền tảng bên thứ ba cho mục đích học tập.
+20	Đọc phần này trước
+21	Cách sử dụng cuốn sách
+22	Giao dịch không phải là đi tìm một chỉ báo thần kỳ. Đó là xếp chồng bằng chứng, định cỡ rủi ro và lặp lại một quy trình bạn có thể đo lường.
+23	Học các mô-đun theo thứ tự. Mỗi mô-đun kết thúc bằng một điểm kiểm tra; đừng chuyển tiếp cho đến khi bạn đánh dấu được mọi dòng. Sau đó giao dịch giấy ít nhất hai tuần trước khi dùng tiền thật cho chiến lược.
+24	Ngôn ngữ hình ảnh
+25	Nhãn
+26	Ý nghĩa
+27	<b>Khung vàng</b>
+28	Quy tắc cốt lõi của phương pháp SK Holdings.
+29	<b style="color:var(--blue)">Nâng cấp chuyên nghiệp</b>
+30	Bổ sung trong phiên bản cao cấp: một bộ lọc, công thức hoặc cải tiến giúp quy tắc cốt lõi an toàn hơn.
+31	<b style="color:var(--down)">Cảnh báo rủi ro</b>
+32	Nơi nhà giao dịch thường mất tiền. Đừng bao giờ bỏ qua.
+33	<b style="color:var(--up)">Kiểm chứng</b>
+34	Điểm đã được cập nhật hoặc sửa so với ghi chú khóa học gốc.
+35	<b>Bàn nghiên cứu</b>
+36	Ảnh chụp biểu đồ thật từ nghiên cứu gốc.
+37	<b>Minh họa</b>
+38	Sơ đồ dựng từ dữ liệu hư cấu để một ý tưởng trở nên rõ ràng.
+39	Bộ công cụ đi kèm
+40	<b>SK Trading Toolkit (Excel)</b>: tính khối lượng lệnh, lập kế hoạch 3 lần vào lệnh, bảng chấm điểm tín hiệu, nhật ký giao dịch có thống kê trực tiếp, cân bằng danh mục.
+41	<b>SK Command Center (ứng dụng HTML)</b>: máy tính và bảng chấm điểm trong một trang ngoại tuyến cho điện thoại hoặc máy tính.
+42	<b>Sổ tay thực chiến bản in (PDF)</b>: bảng tóm tắt và danh sách kiểm tra để cạnh màn hình.
+43	<b>SK 3-Entry Helper (Pine Script)</b>: chỉ báo TradingView tùy chọn đánh dấu các điều kiện được dạy trong Mô-đun 11.
+44	Mục lục
+45	Trong phiên bản này
+46	Mô-đun 1 · Tâm lý giao dịch
+47	Đừng thuê ý kiến từ tiêu đề báo
+48	Chu kỳ cảm xúc
+49	Tư duy, kỷ luật và sự tự tin
+50	Mô-đun 2 · Dữ liệu quyết định tất cả
+51	Chu kỳ và sự kiện halving Bitcoin
+52	Bốn giai đoạn, một nhịp
+53	Tích lũy, rồi mở rộng
+54	Con đường đi xuống trông thế nào
+55	Vì sao thời điểm của mùa lại quan trọng
+56	Quy tắc một: rút vốn gốc
+57	Đặt mục tiêu, rồi dừng lại
+58	Mô-đun 3 · Cấu trúc thị trường
+59	Khung thời gian: HTF trước LTF
+60	Đỉnh cao hơn và đáy cao hơn
+61	Đỉnh thấp hơn và đáy thấp hơn
+62	Chỉ số sức mạnh tương đối (RSI)
+63	Mua từng phần, bán khi giá mạnh
+64	Áp lực động lượng trong nháy mắt
+65	Khi giá và động lượng bất đồng
+66	Mô-đun 4 · Cung &amp; Cầu
+67	Vùng cầu và vùng cung
+68	Cá voi và nhà tạo lập thị trường hoạt động ra sao
+69	Quy tắc kinh nghiệm ba lần kiểm tra
+70	Xây mức giá từ HTF xuống LTF
+71	Đảo vai S/R, phá vỡ và kiểm tra lại
+72	Khoảng trống giá trị hợp lý (FVG)
+73	Mô-đun 5 · Đường xu hướng &amp; Giao dịch từ mức đến mức
+74	Ba lần chạm tạo thành một đường
+75	Phương pháp phần tư
+76	Từ công cụ Fibonacci đến biểu đồ gọn gàng
+77	"Cho tôi một lệnh đi." Rồi sao nữa?
+78	Mô-đun 6 · BTC Dominance &amp; Cặp giao dịch
+79	Tiền đang nằm ở đâu?
+80	Khoảng trống cuối tuần, xưa và nay
+81	Đồng đô la và thị trường chứng khoán
+82	Mục lục (tiếp theo)
+83	Mô-đun 7 · Mô hình biểu đồ &amp; Khối lượng
+84	Hai đáy · chữ "W"
+85	Nêm giảm
+86	Đáy tròn sau cây nến đỏ lớn
+87	Hai đỉnh · chữ "M"
+88	Nêm tăng
+89	Đỉnh tròn
+90	Phá vỡ thật hay giả?
+91	Phá vỡ giả trên biểu đồ thật
+92	Mô-đun 8 · DCA, Bollinger &amp; Danh mục
+93	DCA là gì và cách sử dụng
+94	Dải Bollinger
+95	Yên lặng trước khi chuyển động
+96	Ba danh mục, không phải một
+97	Biến lợi nhuận giao dịch thành coin dài hạn
+98	Mô-đun 9 · Đường trung bình động &amp; Tâm lý
+99	Bull Market Support Band
+100	Dải hỗ trợ: giữ được và bị mất
+101	Phía trên là tăng, phía dưới là giảm
+102	Thị trường đang cảm thấy gì
+103	Điều không thay đổi theo một cây nến
+104	Mô-đun 10 · Các trang web Alpha
+105	Tỷ lệ long/short
+106	Hợp đồng mở × giá
+107	Giao dịch theo lịch, thật sớm
+108	Trước khi chạm vào bất kỳ token DEX nào
+109	Mô-đun 11 · Thưởng: Chiến lược scalping bí mật
+110	Cho phép trước, kích hoạt sau
+111	Quy tắc 3 lần vào lệnh: LONG
+112	Quy tắc 3 lần vào lệnh: SHORT
+113	Vị trí cắt lỗ quyết định khối lượng
+114	QQE MOD và dải Bollinger
+115	Khi nào không nên scalp
+116	Đòn bẩy: khoảng cách về số không
+117	Kho Pro · Rủi ro, Tín hiệu &amp; Thói quen
+118	Công thức cứu tài khoản
+119	Sụt giảm và phục hồi
+120	Tỷ lệ thắng duy nhất mang lại lợi nhuận
+121	Bảng chấm điểm tín hiệu SK 100 điểm
+122	Viết ra trước khi giao dịch
+123	Ba thẻ tín hiệu đã điền
+124	Cách đánh giá một nhóm tín hiệu trả phí
+125	Hằng ngày, hằng tuần, hằng tháng
+126	Kế hoạch thành thạo 30 ngày
+127	Trang sách bạn sẽ mừng vì đã giữ lại
+128	Sổ tay thực chiến: bảng tóm tắt &amp; thuật ngữ
+129	Đáp án
+130	Kho quà tặng của bạn
+131	Bức tranh toàn cảnh
+132	Hệ thống giao dịch của bạn trên một trang
+133	Mỗi mô-đun là một bánh răng. Lệnh chỉ hợp lệ khi tất cả bánh răng quay cùng một hướng.
+134	Chu kỳ
+135	Mô-đun 2
+137	Cấu trúc
+138	Mô-đun 3
+139	Vùng
+140	Mô-đun 4
+141	Mức giá
+142	Mô-đun 5
+143	Bối cảnh
+144	Mô-đun 6, 9, 10
+145	Mô hình
+146	Mô-đun 7
+147	Vào lệnh
+148	Mô-đun 8, 11
+149	Rủi ro & đánh giá
+150	Kho Pro
+151	Quy trình từ trên xuống
+152	Chúng ta đang ở đâu trong chu kỳ?
+153	Tích lũy, tăng giá hay giảm giá. Điều này quyết định bạn được phép quyết liệt đến mức nào.
+154	Khung thời gian lớn đang làm gì?
+155	Xem 1W, 1D và 12H trước khi mở bất kỳ khung nhỏ nào.
+156	Các mức giá ở đâu?
+157	Đánh dấu cầu, cung, đường xu hướng và các phần tư của vùng giá.
+158	Thị trường chung có đồng thuận không?
+159	Xu hướng BTC, BTC dominance, đồng đô la, chỉ số chứng khoán, tâm lý và phái sinh.
+160	Có tín hiệu kích hoạt không?
+161	Một mô hình, điều kiện RSI, khối lượng ủng hộ chuyển động, vị trí trên Bollinger.
+162	Kế hoạch nếu bạn sai là gì?
+163	Giá vô hiệu trước, khối lượng lệnh thứ hai, lệnh vào cuối cùng.
+164	Một câu cần ghi nhớ
+165	Phân tích tìm ra lệnh. Quản trị rủi ro quyết định bạn có sống sót qua nó hay không.
+166	Mô-đun 01 · Tâm lý
+167	Mô-đun một
+168	Tâm lý<br>giao dịch
+169	Thị trường là một đám đông. Đối thủ đầu tiên của bạn là phần trong bạn muốn chạy theo nó.
+170	Tâm lý ngược của truyền thông: PSYOPS, thao túng và cơn sốt giả
+171	Chu kỳ cảm xúc của thị trường
+172	Sợ hãi, tham lam, FOMO và kiểm soát cảm xúc
+173	Tư duy, kỷ luật bản thân và sự tự tin
+174	"Học trước, rồi mới vào thị trường."
+175	1.1 · Tâm lý ngược của truyền thông
+176	Tin tức cho bạn biết điều đã làm đám đông chuyển động. Thường nó đến đúng lúc ai đó cần một đám đông để bán lại.
+177	Ba quy tắc với truyền thông
+178	<b>Tự nghiên cứu.</b> Đừng bao giờ tin hoàn toàn vào truyền thông.
+179	<b>Học trước, rồi mới vào thị trường.</b> Vốn đi theo năng lực, không phải ngược lại.
+180	<b>Cảnh giác với PSYOPS truyền thông, thao túng sàn và mạng xã hội giả.</b>
+181	Cái bẫy câu chuyện vận hành ra sao
+182	Giai đoạn
+183	Bạn thấy gì
+184	Điều có thể đang xảy ra
+185	Phản ứng của bạn
+186	Nền yên ắng
+187	Ít tin tức, nhàm chán
+188	Người mua kiên nhẫn tích lũy
+189	Học, đánh dấu mức giá, lên kế hoạch vào lệnh
+190	Phá vỡ
+191	Những tiêu đề tăng giá đầu tiên
+192	Tiền sớm đã vào rồi
+193	Chỉ vào theo quy tắc và khi kiểm tra lại
+194	Hưng phấn
+195	Người nổi tiếng, mục tiêu giá khắp nơi
+196	Tiền sớm phân phối cho tiền muộn
+197	Chốt lời từng phần
+198	Gãy
+199	"Chỉ là nhịp điều chỉnh thôi"
+200	Cung áp đảo cầu
+201	Tôn trọng điểm vô hiệu
+202	Tuyệt vọng
+203	"Crypto chết rồi"
+204	Người bán bắt buộc bán xong
+205	Xây lại danh sách theo dõi
+206	Nâng cấp chuyên nghiệp · bộ lọc tiêu đề 60 giây
+207	Ai hưởng lợi nếu tôi hành động theo tin này ngay bây giờ?
+208	Đây là nguồn gốc (dự án, sàn, cơ quan quản lý) hay bài đăng lại?
+209	Giá đã chạy trước khi có tin chưa?
+210	Nó có thay đổi mức giá hay điểm vô hiệu của tôi không? Nếu không, bỏ qua.
+211	Cảnh báo rủi ro · thổi giá trả tiền
+212	Cam kết lợi nhuận, đồng hồ đếm ngược, "chỉ còn 10 suất", ảnh chụp lãi và yêu cầu gửi tiền hoặc chia sẻ cụm từ khôi phục là dấu hiệu lừa đảo. Một thiết lập thật không bao giờ cần sự vội vã hay khóa của bạn.
+213	1.2 · Hành vi đám đông
+214	Rủi ro lớn nhất mang cảm giác như cơ hội lớn nhất, và ngược lại. Đó là lý do đám đông mua đỉnh bán đáy.
+215	Hoài nghi
+216	Hy vọng
+217	Lạc quan
+218	FOMO
+219	Hưng phấn tột độ: rủi ro cao nhất
+220	Tự mãn
+221	Lo âu
+222	Hoảng loạn
+223	Đầu hàng
+224	Chán nản: cơ hội lớn nhất
+225	Lại hy vọng
+226	MÔ HÌNH MINH HỌA CẢM XÚC ĐÁM ĐÔNG
+227	<b>Đọc ngược lại:</b> khi bạn chắc chắn và hưng phấn, hãy bảo vệ vốn. Khi thị trường có vẻ vô vọng, hãy bắt đầu nghiên cứu.
+228	Lòng tham nói rằng
+229	"Từ đây không thể giảm nữa."
+230	"Lên thêm chút nữa tôi sẽ chốt lời."
+231	"Một lệnh lớn nữa là đủ."
+232	Kỷ luật nói rằng
+233	"Đạt mục tiêu, tôi bán phần đã định."
+234	"Không có mức giá, không có lệnh."
+235	"Lỡ rồi. Sẽ có cơ hội khác."
+236	FOMO: cảm xúc đắt giá nhất
+237	<b>Nỗi sợ bỏ lỡ</b> là mua vì giá đang chạy, chứ không phải vì kế hoạch bảo vậy. Điểm vào muộn, cắt lỗ xa và khối lượng thường quá lớn, tất cả cùng lúc.
+238	Nâng cấp chuyên nghiệp · phanh FOMO bằng 3 câu hỏi
+239	Trước mọi lệnh thị trường sau một cây nến lớn, hãy trả lời bằng văn bản: <b>Điểm vô hiệu của tôi ở đâu? Tỷ lệ lợi nhuận/rủi ro từ đây là bao nhiêu? Tôi có vào lệnh này nếu cây nến cuối không tồn tại?</b> Một câu trả lời yếu nghĩa là không giao dịch.
+240	1.3 · Kiểm soát cảm xúc (VVIP)
+241	Khóa học gốc đánh dấu kiểm soát cảm xúc là cực kỳ quan trọng. Phương pháp tốt trong tay không kiểm soát vẫn thua lỗ.
+242	Cảm xúc
+243	Cách nó gây hại cho tài khoản
+244	Quy tắc kiềm chế nó
+245	Sợ hãi
+246	Đóng lệnh thắng quá sớm, bỏ qua thiết lập hợp lệ
+247	Xác định mục tiêu và khối lượng trước khi vào lệnh
+248	Tham lam
+249	Dời mục tiêu, vào lệnh quá lớn, đòn bẩy tăng dần
+250	Chốt từng phần tại các mức đã định

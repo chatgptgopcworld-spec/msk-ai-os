@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DukaanDesk POS</title>
+<meta name="description" content="DukaanDesk: simple point of sale, stock and cash book for small shops. Works offline in your browser.">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="shell">
+  <aside class="side" id="side" aria-label="Main menu">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="32" height="32">
+      <div><strong>DukaanDesk</strong><small id="shopNameSide">My Shop</small></div>
+    </div>
+    <nav id="nav">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/pos" data-route="pos">New sale (POS)</a>
+      <a href="#/sales" data-route="sales">Sales</a>
+      <a href="#/products" data-route="products">Products</a>
+      <a href="#/stock" data-route="stock">Stock moves</a>
+      <a href="#/customers" data-route="customers">Customers (khata)</a>
+      <a href="#/expenses" data-route="expenses">Expenses</a>
+      <a href="#/day" data-route="day">Day open / close</a>
+      <a href="#/journal" data-route="journal">Cash book &amp; journal</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+      <a href="#/settings" data-route="settings">Settings &amp; backup</a>
+    </nav>
+    <p class="side-foot">Data stays on this device. Back it up from Settings.</p>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <h1 id="pageTitle">Dashboard</h1>
+      <span class="day-pill" id="dayPill"></span>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div class="modal-wrap" id="modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head"><h2 id="modalTitle"></h2><button class="icon-btn" data-close aria-label="Close">&times;</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div id="printArea" aria-hidden="true"></div>
+<script src="app.js?v=2"></script>
+</body>
+</html>

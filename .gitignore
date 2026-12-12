@@ -6,6 +6,8 @@ Projects/Hamzi Prompts/
 Projects/Prompts Website/
 Projects/Ubaid Automation/
 Projects/Klipr/
+# PSDA vault: own git repo, holds FBR/bank certificates. Never track or push here.
+Projects/PSDA, NAVTTC, TEVTA, PSDF/
 
 # Learn Core: the wiki is tracked here; the product code is its own repo
 Projects/Learn Core/projects/
@@ -29,3 +31,17 @@ tools/msk-first-push-result.txt
 # Claude Code per-computer settings and runtime files
 .claude/settings.local.json
 .claude/scheduled_tasks.lock
+
+# Personal identity documents (CNIC scans etc.) - never on GitHub
+Cropped Documents/
+# Personal wallpapers (not vault content)
+Wallpapers/
+# Standalone apps / scratch kept loose at the vault root (not registered projects)
+LiveCaps/
+_review/
+_deploy/
+.wrangler/
+figures_bw_hd.png
+Awaiso-GTA-VI-CLIPPER-source.zip
+# Temp capture left by website work
+Projects/Studio404 Website/_contact_tmp.jpg

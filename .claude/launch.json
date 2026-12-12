@@ -51,6 +51,122 @@
       ],
       "port": 4321,
       "autoPort": true
+    },
+    {
+      "name": "dukaandesk-pos",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5195",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "Projects/POS App/app"
+      ],
+      "port": 5195
+    },
+    {
+      "name": "posapp-saved-copy",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5196",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "Projects/POS App/source-mirror/original"
+      ],
+      "port": 5196
+    },
+    {
+      "name": "studio404-design",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5197",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "Projects/POS App/design"
+      ],
+      "port": 5197
+    },
+    {
+      "name": "studio404-app",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5198",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "Projects/POS App/studio404-app"
+      ],
+      "port": 5198
+    },
+    {
+      "name": "aitutor-prototype",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5199",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "Projects/AI Tutor Pakistan/prototype"
+      ],
+      "port": 5199
+    },
+    {
+      "name": "aitutor-portal-real",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5200",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "Projects/AI Tutor Pakistan/portal-site"
+      ],
+      "port": 5200
+    },
+    {
+      "name": "aitutor-wp-subfolder",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5201",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:/Users/dell/AppData/Local/Temp/atpwp/atp-portal-copy"
+      ],
+      "port": 5201
+    },
+    {
+      "name": "hunarmand-homepage-copy",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "Projects/Studio404 Website/source-mirror/hunarmand-homepage/serve.py",
+        "5202"
+      ],
+      "port": 5202
+    },
+    {
+      "name": "hunarmand-lite-copy",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "Projects/Studio404 Website/source-mirror/hunarmand-lite/serve.py",
+        "5203"
+      ],
+      "port": 5203
     }
   ]
 }

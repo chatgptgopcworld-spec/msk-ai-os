@@ -1,0 +1,247 @@
+2	PREMIUM EDITION · 2026
+3	Ang kumpletong playbook ng market cycle
+4	ADVANCED<br>CRYPTO<br><em>Trading</em>
+5	Cycles · Istruktura ng merkado · Supply &amp; demand · Patterns · Portfolio · Scalping · Matematika ng risk
+6	module
+7	chart at totoong screenshot
+8	bonus na regalo
+9	buong sistema
+10	<b>Advanced Crypto Trading</b>
+12	SK Holdings · Premium Edition
+13	Inihahandog ng SK Holdings
+14	Advanced Crypto Trading
+15	Ang kumpletong playbook ng market cycle: mula sa sikolohiya ng trader hanggang sa scalping system na nakabatay sa mga patakaran.
+16	Premium Edition, binago at pinalawak, Disyembre 2026. Hango sa orihinal na research course ng SK Holdings, kasama ang lahat ng orihinal na pag-aaral ng chart, mga bagong vector diagram, mga itinamang datos, isang seksyon sa matematika ng risk at isang kasamang toolkit.
+17	Babala sa panganib · pakibasa
+18	Ang aklat na ito ay para sa edukasyon, hindi payo sa pananalapi, pamumuhunan, batas o buwis. Walang estratehiya, indicator, pattern o halimbawa rito na naggagarantiya ng kita. Napakapabago-bago ng crypto assets; maaari mong mawala ang lahat ng pera mo, at sa leverage ay maaari itong mawala nang napakabilis. Ang mga halimbawang may markang <b>ilustrasyon</b> o <b>hypothetical</b> ay gumagamit ng gawa-gawang datos para magturo ng konsepto at hindi tala ng totoong trade o signal. Hindi hinuhulaan ng nakaraang galaw ng merkado ang hinaharap. Alamin ang mga batas sa crypto trading at derivatives sa inyong lugar, at kumonsulta sa lisensyadong tagapayo bago isugal ang perang hindi mo kayang mawala.
+19	© 2026 SK Holdings. Lahat ng karapatan ay nakalaan. Walang bahagi ng publikasyong ito ang maaaring kopyahin, ibenta muli o ipamahagi nang walang nakasulat na pahintulot. Ang TradingView, Binance, Bybit, Coinglass, CoinMarketCal, DEX Screener, alternative.me, CME Group at iba pang pangalan ay trademark ng kani-kanilang may-ari; hindi kaanib o inendorso ng mga ito ang SK Holdings. Ang mga screenshot ng chart ay mula sa orihinal na research at nagpapakita ng third-party na platform para sa pag-aaral.
+20	Basahin muna ito
+21	Paano gamitin ang aklat na ito
+22	Ang trading ay hindi paghahanap ng iisang mahiwagang indicator. Ito ay pagsasalansan ng ebidensya, pagtatakda ng laki ng risk at pag-uulit ng prosesong kaya mong sukatin.
+23	Pag-aralan ang mga module nang sunod-sunod. Bawat isa ay nagtatapos sa checkpoint; huwag lumipat hangga't hindi mo matsetsekan ang bawat linya. Pagkatapos, mag-paper trade nang hindi bababa sa dalawang linggo bago gumamit ng totoong pera sa estratehiya.
+24	Ang biswal na wika
+25	Label
+26	Ibig sabihin
+27	<b>Gintong kahon</b>
+28	Pangunahing patakaran ng SK Holdings method.
+29	<b style="color:var(--blue)">Pro upgrade</b>
+30	Idinagdag sa premium edition na ito: isang filter, formula o pagpapahusay na nagpapaligtas sa pangunahing patakaran.
+31	<b style="color:var(--down)">Babala sa panganib</b>
+32	Dito karaniwang nalulugi ang mga trader. Huwag kailanman laktawan.
+33	<b style="color:var(--up)">Fact check</b>
+34	Puntong in-update o itinama mula sa orihinal na notes ng kurso.
+35	<b>Research desk</b>
+36	Totoong screenshot ng chart mula sa orihinal na research.
+37	<b>Ilustrasyon</b>
+38	Diagram mula sa gawa-gawang datos para luminaw ang isang ideya.
+39	Ang iyong kasamang toolkit
+40	<b>SK Trading Toolkit (Excel)</b>: position sizer, 3-entry planner, signal scorecard, trade journal na may live na estadistika, portfolio rebalancer.
+41	<b>SK Command Center (HTML app)</b>: ang mga calculator at scorecard sa isang offline na pahina para sa phone o desktop.
+42	<b>Printable Field Manual (PDF)</b>: mga cheat sheet at checklist na ilalagay sa tabi ng screen mo.
+43	<b>SK 3-Entry Helper (Pine Script)</b>: opsyonal na TradingView indicator na nagmamarka ng mga kondisyong itinuro sa Module 11.
+44	Nilalaman
+45	Sa loob ng edisyong ito
+46	Module 1 · Sikolohiya ng Trading
+47	Huwag umupa ng opinyon sa headline
+48	Ang siklo ng emosyon
+49	Mindset, disiplina at kumpiyansa
+50	Module 2 · Datos ang Nagpapasya sa Lahat
+51	Cycles at ang Bitcoin halving
+52	Apat na yugto, iisang ritmo
+53	Akumulasyon, saka paglawak
+54	Ganito ang itsura ng pagbaba
+55	Bakit mahalaga ang tiyempo ng season
+56	Patakaran uno: bawiin ang puhunan
+57	Magtakda ng layunin, saka tumigil
+58	Module 3 · Istruktura ng Merkado
+59	Time frames: HTF bago ang LTF
+60	Higher highs at higher lows
+61	Lower highs at lower lows
+62	Relative Strength Index (RSI)
+63	Bumili nang paunti-unti, magbenta sa lakas
+64	Presyon ng momentum sa isang tingin
+65	Kapag hindi nagtutugma ang presyo at momentum
+66	Module 4 · Supply &amp; Demand
+67	Demand zones at supply zones
+68	Paano kumikilos ang mga whale at market maker
+69	Ang tuntunin ng tatlong test
+70	Bumuo ng levels mula HTF hanggang LTF
+71	S/R flip, break-out at re-test
+72	Ang fair value gap (FVG)
+73	Module 5 · Trend Lines &amp; Level-to-Level
+74	Tatlong dampi, isang linya
+75	Ang quarter method
+76	Mula Fibonacci tool tungo sa malinis na chart
+77	"Bigyan mo ako ng trade." Ngayon ano?
+78	Module 6 · BTC Dominance &amp; Trading Pairs
+79	Saan nakaupo ang pera?
+80	Ang weekend gap, noon at ngayon
+81	Ang dolyar at ang stock market
+82	Nilalaman, karugtong
+83	Module 7 · Chart Patterns &amp; Volume
+84	Double bottom · ang "W"
+85	Falling wedge
+86	Round bottom matapos ang malaking pulang candle
+87	Double top · ang "M"
+88	Rising wedge
+89	Rounded top
+90	Totoong break-out o fake-out?
+91	Mga fake-out sa totoong chart
+92	Module 8 · DCA, Bollinger &amp; Portfolio
+93	Ano ang DCA at paano ito gamitin
+94	Bollinger Bands
+95	Tahimik bago gumalaw
+96	Tatlong portfolio, hindi isa
+97	Gawing pangmatagalang coins ang kita sa trade
+98	Module 9 · Moving Averages &amp; Sentiment
+99	Bull Market Support Band
+100	Ang band: napanatili at nawala
+101	Sa itaas ay bullish, sa ibaba ay bearish
+102	Ano ang nararamdaman ng merkado
+103	Ang hindi nagbabago dahil sa isang candle
+104	Module 10 · Alpha Websites
+105	Long/short ratio
+106	Open interest × presyo
+107	I-trade ang kalendaryo, nang maaga
+108	Bago humawak ng kahit anong DEX token
+109	Module 11 · Bonus: Lihim na Scalping Strategy
+110	Pahintulot muna, trigger pagkatapos
+111	Ang 3-entry rule: LONG
+112	Ang 3-entry rule: SHORT
+113	Ang lugar ng stop ang nagpapasya ng laki
+114	QQE MOD at Bollinger Bands
+115	Kailan hindi dapat mag-scalp
+116	Leverage: ang layo patungong zero
+117	Pro Vault · Risk, Signals &amp; Routine
+118	Ang formula na nagliligtas ng account
+119	Drawdown at pagbangon
+120	Ang tanging success rate na kumikita
+121	Ang 100-puntos na SK signal scorecard
+122	Isulat bago i-trade
+123	Tatlong signal card na napunan na
+124	Paano husgahan ang bayad na signal group
+125	Araw-araw, lingguhan, buwanan
+126	Ang iyong 30-araw na mastery plan
+127	Ang pahinang ikatutuwa mong itinago
+128	Field Manual: cheat sheets &amp; glossary
+129	Susi sa sagot
+130	Ang iyong bonus vault
+131	Ang malaking larawan
+132	Ang trading system mo sa isang pahina
+133	Bawat module ay isang gear. Valid lang ang trade kapag pare-parehong direksyon ang ikot ng mga gear.
+134	Cycle
+135	Module 2
+137	Istruktura
+138	Module 3
+139	Zones
+140	Module 4
+141	Levels
+142	Module 5
+143	Konteksto
+144	Modules 6, 9, 10
+145	Pattern
+146	Module 7
+147	Entry
+148	Modules 8, 11
+149	Risk at review
+150	Pro Vault
+151	Ang top-down na routine
+152	Nasaan tayo sa cycle?
+153	Akumulasyon, bull o bear. Ito ang nagpapasya kung gaano ka puwedeng maging agresibo.
+154	Ano ang ginagawa ng mas mataas na time frame?
+155	Basahin ang 1W, 1D at 12H bago magbukas ng mas mababang time frame.
+156	Nasaan ang mga level?
+157	Markahan ang demand, supply, trend lines at mga quarter ng range.
+158	Sang-ayon ba ang mas malawak na merkado?
+159	Trend ng BTC, BTC dominance, ang dolyar, stock indices, sentiment at derivatives.
+160	May trigger ba?
+161	Isang pattern, kondisyon ng RSI, volume na sumusuporta sa galaw, lokasyon sa Bollinger.
+162	Ano ang plano kung mali ka?
+163	Presyo ng invalidation muna, laki ng posisyon pangalawa, entry orders panghuli.
+164	Ang isang pangungusap na dapat tandaan
+165	Ang analysis ang nakakahanap ng trade. Ang risk management ang nagpapasya kung makakaligtas ka rito.
+166	Module 01 · Sikolohiya
+167	Module uno
+168	Sikolohiya<br>ng Trading
+169	Ang merkado ay isang madla. Ang una mong kalaban ay ang bahagi mong gustong sumunod dito.
+170	Reverse psychology ng media: PSYOPS, manipulasyon at pekeng hype
+171	Ang siklo ng emosyon ng merkado
+172	Takot, kasakiman, FOMO at kontrol sa emosyon
+173	Mindset, disiplina sa sarili at kumpiyansa
+174	"Mag-aral muna, saka pumasok sa merkado."
+175	1.1 · Reverse psychology ng media
+176	Sinasabi ng balita ang nagpagalaw na sa madla. Madalas, dumarating ito eksakto kapag may nangangailangan ng madlang mapagbebentahan.
+177	Ang tatlong patakaran sa media
+178	<b>Gumawa ng sariling research.</b> Huwag kailanman lubos na maniwala sa media.
+179	<b>Mag-aral muna, saka pumasok sa merkado.</b> Sumusunod ang kapital sa kakayahan, hindi ang kabaligtaran.
+180	<b>Mag-ingat sa PSYOPS ng media, manipulasyon ng exchange at pekeng social media.</b>
+181	Paano gumagana ang bitag ng naratibo
+182	Yugto
+183	Ang nakikita mo
+184	Ang maaaring nangyayari
+185	Ang tugon mo
+186	Tahimik na base
+187	Kaunting balita, nakakabagot
+188	Nag-iipon ang matiyagang mamimili
+189	Mag-aral, markahan ang levels, planuhin ang entry
+190	Breakout
+191	Mga unang bullish na headline
+192	Nakapasok na ang maagang pera
+193	Pumasok lang ayon sa rules at re-test
+194	Mania
+195	Mga celebrity, price target kahit saan
+196	Ibinebenta ng maagang pera sa huling pera
+197	Mag-take profit nang paunti-unti
+198	Pagbagsak
+199	"Dip lang 'yan"
+200	Dinadaig ng supply ang demand
+201	Igalang ang invalidation
+202	Kawalang-pag-asa
+203	"Patay na ang crypto"
+204	Natatapos magbenta ang mga napilitang seller
+205	Buuin muli ang watchlist
+206	Pro upgrade · 60-segundong headline filter
+207	Sino ang makikinabang kung kikilos ako rito ngayon?
+208	Pangunahing source ba ito (proyekto, exchange, regulator) o repost?
+209	Gumalaw na ba ang presyo bago ang balita?
+210	May binabago ba ito sa levels o invalidation ko? Kung wala, balewalain.
+211	Babala sa panganib · bayad na hype
+212	Garantisadong kita, countdown timer, "10 slot na lang", screenshot ng kita at hiling na magpadala ng pondo o ibahagi ang seed phrase ang tatak ng scam. Hindi kailangan ng totoong setup ang pagmamadali o ang iyong mga key.
+213	1.2 · Gawi ng madla
+214	Ang pinakamataas na risk ay parang pinakamalaking oportunidad, at kabaligtaran. Kaya bumibili ang madla nang mataas at nagbebenta nang mababa.
+215	Di-paniniwala
+216	Pag-asa
+217	Optimismo
+218	FOMO
+219	Euphoria: pinakamataas na risk
+220	Kampante
+221	Pagkabalisa
+222	Panic
+223	Pagsuko
+224	Depresyon: pinakamalaking oportunidad
+225	Pag-asa muli
+226	ILUSTRATIBONG MODELO NG EMOSYON NG MADLA
+227	<b>Basahin nang pabaligtad:</b> kapag sigurado ka at euphoric, protektahan ang kapital. Kapag mukhang wala nang pag-asa ang merkado, simulan ang research.
+228	Ganito magsalita ang kasakiman
+229	"Hindi na ito bababa mula rito."
+230	"Kukuha ako ng kita nang medyo mas mataas."
+231	"Isang mas malaking posisyon lang at ayos na ako."
+232	Ganito magsalita ang disiplina
+233	"Naabot ang target, ibebenta ko ang planadong bahagi."
+234	"Walang level, walang trade."
+235	"Naiwan ako. May susunod pa."
+236	FOMO: ang pinakamahal na emosyon
+237	Ang <b>fear of missing out</b> ay pagbili dahil gumagalaw ang presyo, hindi dahil sinabi ng plano mo. Huli ang entry, malayo ang stop at kadalasang sobrang laki ng posisyon, sabay-sabay.
+238	Pro upgrade · 3-tanong na preno sa FOMO
+239	Bago ang anumang market order matapos ang malaking candle, sagutin nang nakasulat: <b>Nasaan ang invalidation ko? Ano ang reward-to-risk mula rito? Kukunin ko ba ito kung wala ang huling candle?</b> Isang mahinang sagot ay walang trade.
+240	1.3 · Kontrol sa emosyon (VVIP)
+241	Minarkahan ng orihinal na kurso ang kontrol sa emosyon bilang napaka, napakahalaga. Ang mahusay na paraan sa kamay na walang kontrol ay talo pa rin.
+242	Emosyon
+243	Paano nito sinisira ang account
+244	Ang patakarang pumipigil dito
+245	Takot
+246	Maagang pagsara ng panalo, pag-laktaw sa valid na setup
+247	Itakda ang target at laki bago mag-entry
+248	Kasakiman
+249	Paglipat ng target, sobrang laki, paglaki ng leverage
+250	Mag-scale out sa mga planadong level

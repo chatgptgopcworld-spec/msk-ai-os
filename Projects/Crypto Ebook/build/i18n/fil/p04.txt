@@ -1,0 +1,243 @@
+751	<b>Tatlong touch point</b> ang nagpapatunay sa linya. Ang tiyak na close lampas dito ay babala na matatapos na ang trend.
+752	<b>Mga touch ng channel</b> na minarkahan sa BTC 4H.
+753	<b>Magkaparehong trend line</b> na bumubuo ng tumataas na channel.
+754	Ang mga patakaran
+755	Mag-<b>zoom out</b> muna at hanapin ang trend.
+756	Kailangan ng hindi bababa sa <b>3 touch point</b>.
+757	Gumuhit sa <b>mas mataas na time frame</b> hangga't maaari.
+758	Pro upgrade · maging consistent
+759	Pumili ng wick o close para sa isang linya at panindigan ito. Kung kailangan mong iguhit muli ang linya bawat ilang kandila para manatili itong buhay, hindi iyon linya.
+760	5.2 · Level sa level
+761	Hanapin ang tuktok
+762	Sa HTF, tumingin sa kaliwa para sa pinakamalapit na makabuluhang resistance. Markahan ito ng pulang linya.
+763	Hanapin ang ilalim
+764	Hanapin ang ilalim ng range at markahan ito ng asul.
+765	Hatiin ang range
+766	Markahan ang 25, 50 (gitna) at 75 sa pagitan nila.
+767	100 · itaas ng range
+768	50 · gitna
+769	0 · ibaba ng range
+770	<b>Range mula 0 hanggang 100</b> na hinati sa apat. Bawat linya ay posibleng lugar ng reaksyon at natural na target ng linyang nasa ilalim nito.
+771	<b>Pagbasa pakaliwa:</b> pinakamalapit na resistance sa itaas, tumataas na sahig sa ibaba (BTC 12H).
+772	Lohika ng level sa level
+773	Pumasok sa isang level, mag-take profit sa susunod. Kung tanggap ang presyo sa itaas ng gitna, bukas ang itaas na kalahati; kung nawala ang gitna, igalang ang ibabang kalahati.
+774	5.3 · Ang proseso ng pagmamarka
+775	<b>Hakbang 1:</b> ilapat ang <b>Fib Retracement</b> tool ng TradingView mula range high hanggang range low sa HTF.
+776	<b>Hakbang 2:</b> gawing <b>pahalang na level</b> ang mga kapaki-pakinabang na fib area, saka burahin ang fib tool.
+777	<b>Hakbang 3:</b> pinuhin sa 4H gamit ang auto-support helper, saka markahan ang 1H. I-<b>off</b> ang helper pagkatapos.
+778	HTF fib
+779	markahan ang 0-25-50-75-100
+780	Burahin ang fib
+781	itira ang mga pahalang
+782	helper on, markahan ang S/R
+784	i-reset ang view, markahan
+785	Helper off
+786	mag-trade ayon sa mapa mo
+787	Tala sa tool
+788	Ang tool ay tinatawag na <b>Fib Retracement</b>. Ang default na ratio nito ay 0.236, 0.382, 0.5, 0.618 at 0.786. Para sa quarter method ng kurso, itakda ang mga level sa <b>0, 0.25, 0.5, 0.75 at 1</b> sa settings ng tool.
+789	5.4 · Ang desisyon
+790	<b>Balik sa 12H:</b> idagdag ang trend line sa ibabaw ng tapos nang level map.
+791	Markahan ang mga level
+792	Gamitin ang proseso sa nakaraang pahina.
+793	Obserbahan ang trend line
+794	Nasa itaas ba ang presyo, nasa ibaba, o tine-test ito?
+795	Hanapin ang confluence
+796	Saan nagtatagpo ang level, trend line at mga nakaraang reaksyon?
+797	Laki ayon sa lakas
+798	Malakas na confluence: planong laki. Mahina: maliit na bahagi muna.
+799	Binilugan ang <b>confluence area</b>: maraming nakaraang reaksyon.
+800	<b>Lohika ng pagpasok</b> sa support sa itaas ng tumataas na linya.
+801	Patakaran sa mahinang support
+802	Kung kaunti ang confluence sa kaliwa (malapit sa all-time high, halimbawa), ituring na <b>mahina</b> ang support: bahagi lang ang kunin sa support, at ilagay ang natitira mas malapit sa trend line.
+803	Pro upgrade · isulat muna ang pagkabigo
+804	"Kung mag-close ang 4H candle sa ibaba ng ______, mali ang ideya at lalabas ako." Punan ang patlang bago ang unang order.
+805	Trend Lines &amp; Levels: checkpoint
+806	May hindi bababa sa tatlong touch ang mga trend line ko.
+807	Kaya kong gumawa ng quarter map sa loob ng limang minuto.
+808	Binubura ko ang mga helper tool kapag namarkahan na ang mga level.
+809	Mas mabagal akong pumapasok nang paunti-unti kapag mahina ang confluence.
+810	Ilang touch point ang nagpapatunay sa trend line?
+811	Pangalanan ang limang marka sa quarter method.
+812	Anong TradingView tool ang ginagamit para hanapin ang mga ito?
+813	Kaunti ang confluence ng support. Paano ka papasok?
+814	Module 06 · Dominance, Pairs &amp; Macro
+815	Ikaanim na module
+816	BTC Dominance<br>&amp; ang Macro Map
+817	Walang coin na gumagalaw nang mag-isa. Alamin kung nasaan ang pera, at ano ang ginagawa ng mas malawak na mundo.
+818	Bitcoin dominance at market capitalisation
+819	Paghusga sa coin laban sa BTC at ETH pair nito
+820	Ang CME gap, in-update para sa 24/7 na futures
+821	Ang dollar index, Nasdaq at S&P 500
+822	"Relatibo ang lakas."
+823	6.1 · Dominance
+824	Hanapin ang BTC.D sa TradingView. Ipinapakita nito kung gaano kalaki sa kabuuang market cap ng crypto ang nasa Bitcoin.
+825	BTC.D = market cap ng Bitcoin ÷ kabuuang market cap ng crypto × 100
+826	Market cap = presyo × circulating supply: gaano kalaking halaga ang ibinibigay ng merkado sa isang asset
+827	Presyo ng BTC
+829	Karaniwang pagbasa para sa altcoins
+830	Mas gusto ng pera ang Bitcoin; maraming alt ang naiiwan
+831	Lumalawak ang gana sa panganib; madalas mas mahusay ang alts
+832	Takbo sa relatibong ligtas; karaniwang mas malalim ang bagsak ng alts
+833	Lumalabas ang pera sa BTC; tingnan kung papunta sa alts o stablecoins
+834	Patagilid
+835	Kadalasang pinakamagiliw na kalagayan para sa piling alts
+836	Babala sa panganib · tendensiya, hindi batas
+837	Binabago rin ng stablecoins at bagong listed na token ang dominance. Gamitin ang BTC.D bilang konteksto, saka kumpirmahin sa sariling chart ng coin.
+838	6.2 · Trading pairs
+839	Tingnan ang coin laban sa <b>BTC</b> o <b>ETH</b> at pati laban sa dolyar. Kung mas nakakatagal o mas mabilis bumawi ito kaysa Bitcoin, totoong lakas ang ipinapakita nito, at inaasahan ng kurso na mahusay ang ganitong coin sa bull market.
+840	Buksan ang COIN/BTC
+841	Gumagawa ba ang istruktura ng higher lows laban sa Bitcoin?
+842	Ihambing ang huling sell-off
+843	Mas kaunti ba ang bagsak, at mas mabilis ang bawi?
+844	Kumpirmahin sa dolyar
+845	Ang malakas na BTC pair habang may crash ay puwede pa ring talong trade sa dolyar.
+846	6.3 · CME gap
+847	Ang CME ay malaking regulated na derivatives exchange. Sa loob ng maraming taon, sarado tuwing weekend ang Bitcoin futures nito habang hindi natutulog ang spot market.
+848	WEEKEND (lumang oras ng CME)
+849	ANG GAP
+850	Close ng Biyernes $5
+851	Muling bukas $7
+852	gap 'napunan'
+853	nag-trade ang CME
+854	tuloy ang galaw ng 24/7 spot market
+855	ESKEMA
+856	<b>Halimbawa ng kurso:</b> nag-close ang CME noong Biyernes sa $5, tumakbo ang spot hanggang $7 sa weekend. Ang walang trade na espasyo sa pagitan ng $5 at $7 sa CME chart ang gap. Gumagana ito sa dalawang direksyon.
+857	Fact check · mahalagang update
+858	Inilipat ng CME Group ang crypto futures at options nito sa <b>24/7 na trading noong 29 Mayo 2026</b>, na may maiikling maintenance window lang. Dahil walang weekend closure, hindi na dapat mabuo ang bagong weekend gap gaya ng dati.
+859	Paano ito gamitin ngayon
+860	<b>Mga lumang gap na hindi pa napupunan</b> ay nakikita pa rin sa CME chart. Ang ilang trader ay binabantayan pa rin ang mga ito bilang level.
+861	Bigyan ang mga ito ng <b>mas kaunting bigat bawat buwan</b> at huwag pumasok dahil lang sa gap.
+862	Kung pinag-aaralan mo ang lumang data, tandaan na madalas napunan ang gap, pero hindi palagi at hindi ayon sa iskedyul.
+863	Pro upgrade · ano ang kapalit
+864	Para sa konteksto ng weekend, bantayan ang high at low ng Biyernes, ang range ng weekend, at kung paano tinatanggap o tinatanggihan ng session ng Lunes ang range na iyon.
+865	6.4 · Macro
+866	Isama ang US Dollar Index sa routine mo. Sinusukat nito ang dolyar laban sa isang basket ng anim na pangunahing currency.
+867	DXY · US DOLLAR INDEX
+868	BITCOIN
+869	<b>Ang klasikong kabaligtarang tendensiya:</b> ang humihinang dolyar ay madalas kasabay ng tumataas na crypto market. Gawa-gawang data, iginuhit para ipakita ang ideya.
+870	Simbolo
+871	Karaniwang ugnayan sa crypto
+872	US Dollar Index
+874	<b class="dn">Kadalasang kabaligtaran</b>
+877	<b class="up">Kadalasang sabay gumagalaw</b>
+880	Sinasabi ng kurso na permanente ang mga ugnayang ito. Sa totoo, ito ay mga <b>correlation</b>: malakas sa ilang panahon, mahina o baligtad sa iba. Ang simbolo ng S&amp;P 500 ay <b>SPX</b>.
+881	Pro upgrade · ang macro check tuwing Lunes
+882	Daily trend ng DXY: pataas / pababa / range
+883	Daily trend ng NDX at SPX: pataas / pababa / range
+884	May malaking US data release o desisyon ng central bank ba ngayong linggo?
+885	Sinusuportahan ba ng macro na larawan ang planong direksyon ko?
+886	Dominance &amp; Macro: checkpoint
+887	Tinitingnan ko ang BTC.D bago bumili ng altcoin.
+888	Inihahambing ko ang mga coin sa BTC pair nila.
+889	Alam ko kung bakit mas hindi mahalaga ang CME gap mula Mayo 2026.
+890	Sinusuri ko ang DXY, NDX at SPX linggo-linggo.
+891	Ano ang ipinapakita ng BTC.D?
+892	Bakit titingnan ang COIN/BTC chart?
+893	Ano ang nagbago sa CME crypto futures noong 29 Mayo 2026?
+894	Ano ang karaniwang ugnayan ng DXY sa crypto?
+895	Module 07 · Chart Patterns &amp; Volume
+896	Ikapitong module
+897	Chart Patterns<br>&amp; Volume
+898	Ang mga pattern ay bakas ng labanan ng mga buyer at seller. Sinasabi ng volume kung sino ang nananalo.
+899	Bullish: double bottom, falling wedge, round bottom
+900	Bearish: double top, rising wedge, rounded top
+901	Paggamit ng bearish pattern para mag-book ng spot profit
+902	Totoong break-out laban sa fake-out
+903	"Nagmumungkahi ang pattern. Nagpapasya ang volume."
+904	7.1 · Bullish reversal
+905	Dalawang beses bumisita ang presyo sa iisang lugar at gumawa ng halos magkaparehong low. Ang neckline ang susi.
+906	neckline
+907	target: pinakamataas na resistance sa kaliwa
+908	ilalim 1
+909	ilalim 2
+910	<b>Halimbawa 1</b> · BTC 4H sa paligid ng neckline.
+911	<b>Halimbawa 2</b> · BTC daily habang lumiliko ang QQE.
+912	Elemento
+913	Patakaran
+914	Dalawang bisita sa iisang lugar, magkaparehong low
+915	Trigger
+916	Pagbasag ng neckline
+917	Support na ngayon ang neckline: bumili sa re-test
+918	Target
+919	Tumingin sa kaliwa para sa pinakamataas na resistance
+920	Invalid
+921	Close pabalik sa ilalim ng neckline at saka sa ilalim ng mga low (dagdag sa premium)
+922	7.2 · Bullish pattern
+923	Bumababang itaas na linya at bumababang ibabang linya na nagkikitid. Nagpi-ping-pong ang presyo sa pagitan nila.
+924	T.P: resistance sa kaliwa
+925	<b>Malapit sa apex</b> mas malaki ang tsansa ng pag-break pataas. Ang target ay ang mas matataas na resistance sa kaliwa.
+926	<b>Totoong halimbawa</b> sa BTC daily: wedge, break-out, akyat sa resistance.
+927	<b>Malinis na sketch</b> ng hugis.
+928	<b>Ikalawang halimbawa</b> na may target line.
+929	Napakakapaki-pakinabang ng mga pattern na ito, pero kapag may totoong <b>touch point</b> lang sa dalawang linya. Hintayin ang close sa labas ng wedge bago kumilos.
+930	7.3 · Bullish pattern
+931	Isang marahas na sell candle, saka patagilid ang presyo at dahan-dahang kumukurba pataas.
+932	malaking pulang kandila
+933	patagilid na base
+934	pataas
+935	<b>Ang hugis:</b> gulat, pagkabagot, kurba, pagbawi.
+936	<b>Halimbawa 1:</b> sketch ng ideya, na lumiliit ang volume sa ilalim ng base.
+937	<b>Halimbawa 2:</b> pabilog na base sa BTC daily, saka pag-akyat.
+938	Pro upgrade · kumpirmasyon
+939	Bumili lang matapos mabawi ng presyo ang tuktok ng patagilid na base. Ilagay ang invalidation sa ilalim ng low ng base.
+940	7.4 · Bearish patterns
+941	Karamihang ginagamit ng futures trader ang bearish pattern, pero magagamit ito ng spot holder para <b>mag-book ng profit at lumabas</b>.
+942	tuktok 1
+943	tuktok 2
+944	bearish re-test
+945	<b>Dalawang tuktok, isang neckline.</b> Kapantay ng una ang ikalawang tuktok o bahagyang lumilihis. Ang pagbasag ng neckline ay nagbubukas ng pababa.
+946	<b>W laban sa M</b>, magkatabing iginuhit.
+947	<b>Double top</b> sa BTC 4H laban sa neckline nito.
+948	<b>Tuloy-tuloy:</b> paulit-ulit na rejection at patuloy na pagbaba matapos bumigay ang neckline.
+949	Spot holder
+950	Futures trader
+951	Mag-take profit sa ikalawang tuktok; lumabas pa kung bumasag ang neckline
+952	Isaalang-alang ang short sa re-test ng neckline, stop sa itaas ng high ng re-test
+953	7.5 · Bearish pattern
+954	Dalawang tumataas na linya na nagtatagpo. Umaakyat ang presyo, pero paliit nang paliit ang kumpiyansa.
+955	break-down
+956	<b>Karaniwang pagkakasunod:</b> pag-break pababa, bearish re-test, tuloy pababa.
+957	<b>Ang modelo</b> gaya ng itinuro sa kurso.
+958	<b>Totoong halimbawa</b> sa BTC daily.
+959	Ang kumpol ng babala
+960	Ang rising wedge na may <b>RSI sa tuktok</b> at <b>humihinang momentum ng QQE</b> ay nagpapahiwatig na malamang bumasag ito pababa.
+961	7.6 · Bearish pattern
+962	Salamin ng round bottom: dahan-dahang namamatay ang pagbili, at kumukurba pababa ang presyo.
+963	rounded top
+964	bumabaligtad ang momentum
+965	<b>Rounded top</b> sa malaking high ng BTC.
+966	<b>Ang kasunod:</b> mahaba at paunti-unting pagbaba.
+967	Ano ang gagawin
+968	Spot holder: lumabas nang paunti-unti habang nabubuo ang arko at humihina ang momentum.
+969	Futures trader: hintaying mabasag ang base ng arko, saka husgahan ang re-test.
+970	Pamilyang bullish
+971	Pamilyang bearish
+972	Karaniwang trigger
+973	Double bottom
+974	Double top
+975	Close sa neckline at re-test
+976	Close sa labas ng wedge
+977	Round bottom
+978	Pagbasag ng base ng arko
+979	7.7 · Volume
+980	Kapag nagpa-pump ang presyo, dapat patuloy na lumalabas ang mga sumusuportang bar.
+981	itaas ng range
+982	tuloy ang volume: sustainable
+983	VOLUME
+984	<b>Sustainable na pump:</b> ang mga volume bar matapos ang unang malakas ay nananatiling malapit sa taas nito.
+985	isang malaking kandila, walang kasunod
+986	<b>Fake-out:</b> may nabuong malaking kandila, pero walang kasunod na volume.
+987	Ang pagsubok ng kurso
+988	Bantayan ang berdeng volume bar (at QQE) habang may pump. Dapat patuloy nilang sinusuportahan ang galaw, at kahawig ng una ang mga sumunod na bar. Kung may malaking kandila pero hindi sumunod ang volume, pagdudahan ang <b>pekeng pump o pekeng dump</b>.
+989	7.8 · Mga study case
+990	<b>Pagbasa ng partisipasyon:</b> paghusga sa pag-akyat batay sa volume at momentum sa ilalim nito.
+991	<b>Divergent na partisipasyon:</b> tumataas ang presyo habang pababa ang volume at RSI.
+992	<b>Fake-out:</b> isang spike na agad nabura.
+993	Pro upgrade · ang fake-out filter
+994	Nag-<b>close</b> ba ang kandila lampas sa level sa trading time frame ko?
+995	Malinaw bang mas mataas ang break-out volume kaysa sa kamakailang average?
+996	Nananatili ba sa labas ng level ang susunod na isa o dalawang kandila?
+997	Pinapayagan ba ng mas mataas na time frame ang direksyong ito?
+998	Puwede ba akong maghintay na lang ng re-test?
+999	Babala sa panganib · manipis na merkado
+1000	Ang mga small-cap coin ay puwedeng itulak lampas sa level gamit ang napakaliit na pera. Habang lumiliit ang merkado, mas maraming kumpirmasyon ang kailangan mo.

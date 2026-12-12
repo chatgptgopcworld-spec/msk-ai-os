@@ -258,3 +258,13 @@ Append only, newest at the bottom.
 ## [2026-12-10] op | Backup of the working copy before changes
 - Before making further changes, copied the whole `source-mirror/hunarmand-homepage/` (exact site copy + wired after-paid portal, 99 files / 18 MB) to `_backups/hunarmand-homepage_2026-12-10/` as a plain local safety copy.
 - `_backups/` is git-ignored (`_backups/.gitignore`: ignore all but the ignore file), so the ~18 MB duplicate is not committed/pushed (the owner's sync stages everything). Git history already preserves the committed state; also tagged it `studio404-portal-2026-12-10` (at 46940f5) as a restore point.
+
+## [2026-12-09] mirror | Lite copy without Laptop/Solar/Scholarship Card pages
+- Owner asked for a version of the local Hunarmand copy without those three pages. Made a separate copy
+  `source-mirror/hunarmand-lite/` (original untouched) with `s4w-lite.js`: redirects /free-laptops,
+  /free-solarpanels, /scholarship-card, /apply-scholarshipcard to home and strips all links, menu items,
+  homepage cards and sections about them. Verified headless at desktop + mobile: 0 links, 0 mentions.
+  Serve on port 5203 (launch.json `hunarmand-lite-copy`).
+- [2026-12-10] Lite copy: direct registration form via `s4w-register.js` (no Candidate Login in header,
+  Apply Now -> /register, trimmed form, qualification follow-ups, CNIC upload/camera). s4w-lite.js now
+  hides nodes instead of removing them (removing React-owned nodes crashed React on navigation).

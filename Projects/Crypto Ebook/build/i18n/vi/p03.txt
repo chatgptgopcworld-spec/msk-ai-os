@@ -1,0 +1,239 @@
+502	xu hướng và thiên hướng
+504	mức giá và đường xu hướng
+506	vùng
+508	vào lệnh
+509	Nâng cấp chuyên nghiệp · quy tắc xung đột
+510	Nếu HTF và LTF bất đồng, bạn đang giao dịch một nhịp hồi chứ không phải xu hướng. Hoặc giảm khối lượng và mục tiêu, hoặc đợi khung nhỏ quay lại theo hướng khung lớn.
+511	3.2 · Cấu trúc tăng
+512	Trong cấu trúc thị trường tăng, dù là Bitcoin hay altcoin, trên khung lớn hay nhỏ, giá liên tục tạo <b class="up">đỉnh cao hơn (HH)</b> và <b class="up">đáy cao hơn (HL)</b>.
+515	MINH HỌA
+516	<b>Cầu thang đi lên.</b> Mỗi nhịp điều chỉnh dừng trên nhịp trước, mỗi nhịp tăng vượt đỉnh trước.
+517	<b>HH và HL</b> vẽ tay trên biểu đồ 15 phút.
+518	<b>Ví dụ thực tế</b> về cấu trúc tăng trên biểu đồ ngày.
+519	Cách sử dụng
+520	Mua gần các đáy cao hơn. Cấu trúc còn hiệu lực khi đáy cao hơn gần nhất vẫn giữ được theo giá <b>đóng cửa</b> của nến.
+521	3.3 · Cấu trúc giảm
+522	Trong cấu trúc thị trường giảm, trên mọi khung thời gian và mọi coin, giá liên tục tạo <b class="dn">đỉnh thấp hơn (LH)</b> và <b class="dn">đáy thấp hơn (LL)</b>.
+525	<b>Cầu thang đi xuống.</b> Các nhịp hồi bị bán sớm hơn mỗi lần.
+526	<b>LH và LL</b> phác trên biểu đồ ngày.
+527	<b>Ví dụ thực tế:</b> đỉnh phân phối chuyển thành xu hướng giảm.
+528	Nâng cấp chuyên nghiệp · phá vỡ cấu trúc
+529	Xu hướng giảm bị nghi ngờ khi giá đóng cửa trên đỉnh thấp hơn gần nhất, và thay đổi mạnh hơn nhiều nếu nhịp điều chỉnh sau đó tạo đáy cao hơn. Một cây râu nến không phải là đảo chiều.
+530	3.4 · Động lượng
+531	RSI đo tốc độ và độ lớn của các biến động giá gần đây trên thang 0 đến 100. Hãy nhớ hai vùng.
+532	Vùng quá bán (OSZ) · dưới 30
+533	Lực bán đã rất mạnh. Khả năng bật lên tăng.
+534	Vùng quá mua (OBZ) · trên 70
+535	Lực mua đã rất mạnh. Khả năng chốt lời tăng.
+537	quá bán
+538	quá mua
+539	<b>RSI tính từ các nến bên trên</b> (14 kỳ). Giá trị dưới 30 và trên 70 cho thấy trạng thái bị kéo căng.
+540	Mẹo về HTF
+541	Chỉ số ở khung lớn có ý nghĩa hơn khung nhỏ. Điều này đúng với RSI và mọi phân tích khác.
+542	<b>Nhìn kết hợp:</b> giá, RSI gần đường dưới và QQE chuyển xanh trên biểu đồ ngày.
+543	3.5 · Quy tắc RSI của SK
+544	<b>Vùng quá bán:</b> RSI chạm đường 30.
+545	RSI di chuyển giữa hai vùng của nó.
+546	Quy tắc của khóa học
+547	Coin ở vùng quá bán được coi là <b>vùng mua</b>, dù là Bitcoin hay altcoin.
+548	Đặc biệt chú ý dải giữa <b>RSI 30 và RSI 20</b>.
+549	<b>Mua từng phần. Đừng bao giờ mua ở một mức giá.</b>
+550	Bắt đầu bán ở <b>vùng quá mua</b>.
+551	Phần
+552	Mức RSI
+553	Trong kế hoạch $100
+554	Lũy kế
+555	thấp hơn nữa
+556	Cảnh báo rủi ro · quá bán có thể kéo dài
+557	Trong xu hướng giảm mạnh, RSI có thể nằm dưới 30 trong khi giá tiếp tục sụp đổ. "Quá bán" là một trạng thái, không phải bảo đảm.
+558	Nâng cấp chuyên nghiệp · ba điều kiện trước phần một
+559	Giá ở vùng cầu đã đánh dấu trên khung lớn.
+560	Xu hướng khung lớn không rơi tự do, hoặc kế hoạch là lệnh ngược xu hướng nhỏ.
+561	Giá vô hiệu đã được ghi ra, và khối lượng được đặt sao cho chạm đến chỉ mất một khoản nhỏ đã định.
+563	QQE MOD là biểu đồ histogram khóa học dùng để xem áp lực mua hay bán đang tích tụ.
+564	Cột xanh
+565	Động lượng nghiêng về người mua. Theo ngôn ngữ khóa học: áp lực mua.
+566	Cột đỏ
+567	Động lượng nghiêng về người bán. Theo ngôn ngữ khóa học: áp lực bán.
+568	Kiểm chứng · QQE MOD đo gì
+569	QQE MOD được tính từ <b>RSI đã làm mượt</b> với các dải kiểu biến động. Đây là chỉ báo <b>động lượng</b> và không đọc khối lượng giao dịch. Dùng nó cho động lượng, và dùng <b>cột khối lượng</b> dưới giá để xác nhận sự tham gia thật.
+570	<b>QQE MOD</b> ở bảng dưới cùng: cụm xanh xuất hiện khi động lượng quay lên từ RSI yếu.
+571	Diễn biến QQE
+572	Cột khối lượng
+573	Cách đọc
+574	Xanh tăng dần
+575	Tăng
+576	Chuyển động có hậu thuẫn
+577	Xanh nhạt dần
+578	Giảm
+579	Đà tăng yếu đi; cân nhắc chốt lời
+580	Đỏ tăng dần
+581	Người bán kiểm soát
+582	Đỏ nhạt dần
+583	Lực bán mệt mỏi; theo dõi hình thành nền
+584	3.7 · Phân kỳ
+585	Phân kỳ là cảnh báo sớm rằng động cơ bên dưới chuyển động đang thay đổi.
+586	PHÂN KỲ GIẢM
+587	GIÁ
+589	Đỉnh cao hơn
+590	Đỉnh thấp hơn
+591	PHÂN KỲ TĂNG
+592	Đáy thấp hơn
+593	Đáy cao hơn
+594	Loại
+595	Giá
+596	Cảnh báo
+597	<b class="dn">Giảm</b>
+598	Đỉnh cao hơn (cấu trúc tăng tiếp diễn)
+599	Đỉnh thấp hơn (đang giảm)
+600	Một nhịp giảm
+601	<b class="up">Tăng</b>
+602	Đáy thấp hơn (giá vẫn giảm)
+603	Đáy cao hơn (đang tăng)
+604	Một nhịp tăng
+605	Phác họa <b>phân kỳ giảm</b>: giá leo lên trong khi động lượng giảm.
+606	Phác họa <b>phân kỳ tăng</b>: giá giảm trong khi động lượng tăng.
+607	Nâng cấp chuyên nghiệp · đợi tín hiệu kích hoạt
+608	Phân kỳ có thể lặp lại nhiều lần trước khi giá đảo chiều. Chỉ hành động khi cấu trúc xác nhận: phá đỉnh thấp hơn gần nhất cho lệnh long, hoặc thủng đáy cao hơn gần nhất cho lệnh short.
+609	Cấu trúc thị trường: điểm kiểm tra
+610	Tôi đánh dấu HH/HL hoặc LH/LL trên 1D trước mọi thứ.
+611	Tôi đọc OSZ và OBZ không do dự.
+612	Tôi không bao giờ mua bằng một lệnh duy nhất.
+613	Tôi nhận ra được cả hai loại phân kỳ.
+614	Những khung nào là HTF trong khóa học này?
+615	Định nghĩa cấu trúc thị trường tăng.
+616	Vùng quá bán và quá mua bắt đầu từ đâu?
+617	Giá tạo đỉnh cao hơn, RSI tạo đỉnh thấp hơn. Đó là gì?
+618	QQE MOD đo gì?
+619	Mô-đun 04 · Cung &amp; Cầu
+620	Mô-đun bốn (VVIP) · Phân tích kỹ thuật, phần 2
+621	Cung &amp;<br>Cầu
+622	Giá chuyển động vì một bên cạn sức. Tìm nơi điều đó xảy ra, bạn sẽ biết phải chờ ở đâu.
+623	Hỗ trợ và kháng cự như vùng cầu và vùng cung
+624	Cá voi và nhà tạo lập vận hành một vùng giá ra sao
+625	Vùng giá, kiểm tra lặp lại và hợp lưu
+626	Đảo vai S/R, kiểm tra lại và khoảng trống giá trị hợp lý
+627	"Chúng ta giao dịch giữa các vùng giá."
+628	4.1 · Quy luật cốt lõi
+629	Khi cầu với một coin tăng trong khi cung co lại, giá của nó tăng.
+630	Vùng cầu = hỗ trợ
+631	Nơi coin <b>bật lên</b>. Người mua liên tục tham gia ở đây.
+632	Vùng cung = kháng cự
+633	Nơi coin <b>bị từ chối</b>. Người bán liên tục tham gia ở đây.
+634	VÙNG CẦU · HỖ TRỢ
+635	VÙNG CUNG · KHÁNG CỰ
+636	<b>Dải dưới</b> là cầu (giá bật lên). <b>Dải trên</b> là cung (giá bị từ chối).
+637	<b>Vùng giá giữa hai đường</b>, vẽ tay trên biểu đồ ETH 4H.
+638	Nâng cấp chuyên nghiệp · vẽ vùng, không vẽ đường mảnh
+639	Đánh dấu mỗi mức như một dải bao lấy râu nến và giá đóng cửa của các điểm đảo chiều. Giá hiếm khi đảo chiều đúng tại một con số.
+640	4.2 · Những người chơi
+641	Người chơi lớn cần thanh khoản. Một vùng giá cho họ điều đó, hết lần này đến lần khác.
+642	Tích lũy
+643	mua ở vùng cầu
+644	Bơm giá
+645	giá lập đỉnh mới
+646	Phân phối
+647	chốt lời gần vùng cung
+648	Giảm
+649	về lại vùng cầu
+650	Lặp lại
+651	lại một chu kỳ
+652	Ví dụ minh họa
+653	Giả sử giá có thể giao dịch ở <b>$2, $4, $6, $8 hoặc $10</b>. Nhà tạo lập chọn mua ở <b>$2</b>, vùng cầu. Tiền của họ đẩy giá lên đỉnh mới. Khi gần <b>$10</b>, họ bắt đầu chốt lời và giá giảm lại. Chu kỳ lặp lại.
+654	MUA
+655	$2 · cầu
+656	giữ
+657	BÁN
+658	$10 · cung
+659	BẬC THANG GIÁ
+660	Giao dịch cùng họ, đừng làm mồi cho họ
+661	Thói quen của nhỏ lẻ đến muộn
+662	Thói quen dựa trên vùng
+663	Mua cây nến xanh lớn gần $10
+664	Chờ giá quay về gần $2
+665	Bán tháo hoảng loạn ở $2
+666	Đặt điểm vô hiệu ngay dưới vùng cầu
+667	Không có mục tiêu
+668	Mục tiêu là vùng đối diện
+669	Cảnh báo rủi ro · vùng có thể thất bại
+670	"Cá voi bảo vệ mức này" chỉ là câu chuyện cho đến khi giá chứng minh. Mọi lệnh theo vùng đều cần lối thoát nếu vùng bị phá.
+671	4.3 · Vùng giá
+672	Vùng giá tồn tại trên cả khung nhỏ và khung lớn. Một mức bị kiểm tra liên tục sẽ bắt đầu yếu đi.
+673	Quy tắc kinh nghiệm của khóa học
+674	Nếu hỗ trợ hoặc kháng cự bị kiểm tra <b>hơn 3 lần</b>, nó đang yếu đi: khả năng giá <b>phá lên hoặc phá xuống</b> và tạo vùng giá mới tăng lên. Với <b>dưới 3 lần kiểm tra</b>, mức đó vẫn được coi là mạnh.
+675	<b>Kịch bản tăng:</b> hỗ trợ giữ vững, kháng cự bị bào mòn đến khi giá phá vỡ.
+676	<b>Kiểm tra lặp lại</b> cả hai biên trong vùng giá.
+677	<b>Kịch bản giảm:</b> hỗ trợ bị kiểm tra liên tục, rồi gãy.
+678	Tình huống
+679	Kế hoạch
+680	Lần kiểm tra 1 hoặc 2
+681	Mức có khả năng giữ
+682	Giao dịch nhịp bật, cắt lỗ ngoài vùng
+683	Lần kiểm tra 3
+684	Lệnh chờ đang cạn dần
+685	Khối lượng nhỏ hơn, chốt lời nhanh hơn
+686	Từ lần kiểm tra 4 trở đi
+687	Rủi ro phá vỡ cao
+688	Thôi đánh ngược; chuẩn bị cho phá vỡ và kiểm tra lại
+689	Mẹo
+690	Chúng ta luôn giao dịch giữa các vùng giá.
+691	Trong ví dụ trên, vùng giao dịch là $2 đến $10.
+692	4.4 · Hợp lưu
+693	Trong khóa học, giao dịch diễn ra giữa các khu vực của vùng giá, nơi các mức và hoạt động tụ lại, được gọi là hợp lưu.
+694	<b>Mức ngang</b> trên ETH 12H: giá liên tục phản ứng tại cùng các khu vực.
+695	Bắt đầu ở 12H
+696	Chỉ vẽ những mức hiển nhiên khi nhìn từ xa.
+697	Xuống 4H
+698	Thêm các vùng nằm trong cấu trúc 12H.
+699	Hoàn thiện ở 1H
+700	Tinh chỉnh khu vực vào lệnh. Xóa mọi thứ gây nhiễu.
+701	<b>Chỉ báo hỗ trợ:</b> người mới có thể dùng một script cộng đồng tự vẽ hỗ trợ/kháng cự (khóa học gọi là <b>Auto-Support jamc</b>) để tham khảo.
+702	Nâng cấp chuyên nghiệp · hợp lưu là những lý do độc lập
+703	Một mức ngang cộng một đường xu hướng cộng một điều kiện RSI là ba lý do. Ba bộ dao động động lượng cùng đồng ý chỉ là một lý do lặp lại ba lần.
+704	4.5 · Đảo vai
+705	Sau một cú phá vỡ thật, kháng cự cũ thành hỗ trợ mới. Khi phá xuống, hỗ trợ cũ thành kháng cự mới.
+706	kháng cự thành hỗ trợ
+707	từ chối
+708	kiểm tra lại
+709	phá vỡ
+710	<b>Đảo vai S/R tăng.</b> Bị từ chối, bị từ chối, phá vỡ, kiểm tra lại, tiếp diễn.
+711	Đảo vai và phá vỡ <b>tăng</b>.
+712	Đảo vai <b>giảm</b>: mất hỗ trợ, rồi bị bán khi kiểm tra lại.
+713	Hai cách vào, không có cách thứ ba
+714	Hoặc <b>chờ mua ở hỗ trợ</b>, hoặc <b>chờ và mua cú phá vỡ khi kiểm tra lại</b>. Đuổi theo cây nến phá vỡ không có trong danh sách.
+715	Nâng cấp chuyên nghiệp · thế nào là phá vỡ
+716	Một cây nến <b>đóng cửa</b> vượt khỏi vùng trên khung giao dịch của bạn, lý tưởng là với khối lượng trên trung bình. Râu nến xuyên qua đường thường chỉ là cú quét thanh khoản.
+717	4.6 · Nến kém hiệu quả
+718	Một cây nến đỏ hoặc xanh rất lớn đi qua các mức giá quá nhanh để giao dịch hai chiều bình thường diễn ra. Khóa học gọi đó là nến kém hiệu quả.
+719	KHOẢNG TRỐNG GIÁ TRỊ HỢP LÝ
+720	quay lại lấp khoảng trống
+721	<b>Góc nhìn ba nến:</b> khoảng trống là phần giữa râu của nến trước cây nến lớn và râu của nến sau nó.
+722	<b>Khoảng trống giá trị hợp lý</b> được khoanh trên biểu đồ ETH 12H, sau đó được quay lại.
+723	Ý tưởng của khóa học
+724	Giá có xu hướng quay lại <b>lấp đầy</b> những vùng kém hiệu quả này, nên chúng là mục tiêu hữu ích và vùng phản ứng tiềm năng.
+725	Ghi chú gốc nói khoảng trống <b>luôn</b> được lấp. Nhiều khoảng trống được lấp, nhưng có cái mất hàng tháng và có cái không bao giờ. Hãy coi FVG là <b>nam châm có khả năng</b>, không bao giờ là bảo đảm biện minh cho việc giữ lệnh thua.
+726	Cung &amp; Cầu: điểm kiểm tra
+727	Tôi vẽ vùng thành dải từ khung lớn xuống.
+728	Tôi đếm số lần một mức đã bị kiểm tra.
+729	Tôi mua ở hỗ trợ hoặc khi kiểm tra lại, không mua lúc giá vọt.
+730	Tôi biết ý tưởng vùng của mình sai ở đâu.
+731	Vùng cầu là gì?
+732	Lần kiểm tra thứ tư của hỗ trợ gợi ý điều gì?
+733	Điều gì xảy ra với kháng cự sau một cú phá vỡ thật?
+734	Hai cách vào lệnh được phép quanh một cú phá vỡ là gì?
+735	Khoảng trống giá trị hợp lý có luôn được lấp không?
+736	Mô-đun 05 · Đường xu hướng &amp; Mức giá
+737	Mô-đun năm
+738	Đường xu hướng &amp;<br>Từ mức đến mức
+739	Xu hướng là bạn, cho đến khi nó kết thúc. Đây là cách vẽ nó, và cách giao dịch từ mức này sang mức tiếp theo.
+740	Vẽ đường xu hướng hợp lệ
+741	Giao dịch từ mức đến mức
+742	Phương pháp phần tư với công cụ Fibonacci
+743	Biến bản đồ thành kế hoạch giao dịch
+744	"Xu hướng là bạn, cho đến khi nó kết thúc."
+745	5.1 · Đường xu hướng
+746	Thu nhỏ đến khi hướng đi rõ ràng. Rồi nối những điểm giá đã tôn trọng.
+747	chạm 1
+748	chạm 2
+749	chạm 3
+750	phá vỡ

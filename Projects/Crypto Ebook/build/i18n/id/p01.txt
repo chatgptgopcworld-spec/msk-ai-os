@@ -1,0 +1,247 @@
+2	EDISI PREMIUM · 2026
+3	Panduan lengkap siklus pasar
+4	TRADING<br>KRIPTO<br><em>Lanjutan</em>
+5	Siklus · Struktur pasar · Supply &amp; demand · Pola · Portofolio · Scalping · Matematika risiko
+6	modul
+7	grafik & screenshot asli
+8	hadiah bonus
+9	sistem lengkap
+10	<b>Trading Kripto Lanjutan</b>
+12	SK Holdings · Edisi Premium
+13	SK Holdings mempersembahkan
+14	Trading Kripto Lanjutan
+15	Panduan lengkap siklus pasar: dari psikologi trader hingga sistem scalping berbasis aturan.
+16	Edisi Premium, direvisi dan diperluas, Desember 2026. Disusun dari kursus riset asli SK Holdings, dengan semua studi grafik asli dipertahankan, diagram vektor baru, fakta yang dikoreksi, bagian matematika risiko, dan toolkit pendamping.
+17	Peringatan risiko · harap dibaca
+18	Buku ini bersifat edukasi, bukan nasihat keuangan, investasi, hukum, atau pajak. Tidak ada strategi, indikator, pola, atau contoh di dalamnya yang menjamin keuntungan. Aset kripto sangat volatil; Anda bisa kehilangan seluruh uang Anda, dan dengan leverage Anda bisa kehilangannya sangat cepat. Contoh bertanda <b>ilustrasi</b> atau <b>hipotetis</b> memakai data rekaan untuk menjelaskan konsep dan bukan catatan trade atau sinyal nyata. Kinerja pasar di masa lalu tidak memprediksi hasil di masa depan. Periksa hukum tentang trading kripto dan derivatif di tempat Anda tinggal, dan bicaralah dengan penasihat berlisensi sebelum mempertaruhkan uang yang tidak sanggup Anda relakan.
+19	© 2026 SK Holdings. Hak cipta dilindungi. Tidak ada bagian dari publikasi ini yang boleh disalin, dijual kembali, atau disebarkan tanpa izin tertulis. TradingView, Binance, Bybit, Coinglass, CoinMarketCal, DEX Screener, alternative.me, CME Group, dan nama lain adalah merek dagang milik pemiliknya; SK Holdings tidak berafiliasi dengan atau didukung oleh mereka. Screenshot grafik berasal dari riset asli dan menampilkan platform pihak ketiga untuk tujuan belajar.
+20	Baca ini dulu
+21	Cara menggunakan buku ini
+22	Trading bukan soal menemukan satu indikator ajaib. Trading adalah menumpuk bukti, mengatur besar risiko, dan mengulang proses yang bisa Anda ukur.
+23	Pelajari modul secara berurutan. Setiap modul diakhiri dengan checkpoint; jangan lanjut sebelum Anda bisa mencentang setiap baris. Lalu lakukan paper trading minimal dua minggu sebelum uang sungguhan dipakai untuk strategi ini.
+24	Bahasa visual
+25	Label
+26	Artinya
+27	<b>Kotak emas</b>
+28	Aturan inti dari metode SK Holdings.
+29	<b style="color:var(--blue)">Peningkatan pro</b>
+30	Tambahan di edisi premium ini: filter, rumus, atau penyempurnaan yang membuat aturan inti lebih aman.
+31	<b style="color:var(--down)">Peringatan risiko</b>
+32	Bagian tempat trader biasanya kehilangan uang. Jangan pernah dilewati.
+33	<b style="color:var(--up)">Cek fakta</b>
+34	Poin yang diperbarui atau dikoreksi sejak catatan kursus asli.
+35	<b>Meja riset</b>
+36	Screenshot grafik asli dari riset original.
+37	<b>Ilustrasi</b>
+38	Diagram dari data rekaan agar satu ide terlihat sangat jelas.
+39	Toolkit pendamping Anda
+40	<b>SK Trading Toolkit (Excel)</b>: kalkulator ukuran posisi, perencana 3 entry, kartu skor sinyal, jurnal trading dengan statistik langsung, penyeimbang portofolio.
+41	<b>SK Command Center (aplikasi HTML)</b>: kalkulator dan kartu skor dalam satu halaman offline untuk ponsel atau komputer.
+42	<b>Field Manual siap cetak (PDF)</b>: cheat sheet dan checklist untuk disimpan di samping layar Anda.
+43	<b>SK 3-Entry Helper (Pine Script)</b>: indikator TradingView opsional yang menandai kondisi yang diajarkan di Modul 11.
+44	Daftar isi
+45	Isi edisi ini
+46	Modul 1 · Psikologi Trading
+47	Jangan menyewa opini dari judul berita
+48	Siklus emosi
+49	Pola pikir, disiplin, dan percaya diri
+50	Modul 2 · Data Menentukan Segalanya
+51	Siklus dan halving Bitcoin
+52	Empat fase, satu ritme
+53	Akumulasi, lalu ekspansi
+54	Seperti apa jalan turunnya
+55	Mengapa waktu musim itu penting
+56	Aturan pertama: tarik modal Anda
+57	Tetapkan target, lalu berhenti
+58	Modul 3 · Struktur Pasar
+59	Time frame: HTF sebelum LTF
+60	Higher high dan higher low
+61	Lower high dan lower low
+62	Relative Strength Index (RSI)
+63	Beli bertahap, jual saat menguat
+64	Tekanan momentum sekilas
+65	Saat harga dan momentum tidak sepakat
+66	Modul 4 · Supply &amp; Demand
+67	Zona demand dan zona supply
+68	Cara kerja whale dan market maker
+69	Aturan praktis tiga kali uji
+70	Bangun level dari HTF ke LTF
+71	Flip S/R, breakout, dan retest
+72	Fair value gap (FVG)
+73	Modul 5 · Trend Line &amp; Level-ke-Level
+74	Tiga sentuhan membentuk garis
+75	Metode kuartal
+76	Dari alat Fibonacci ke grafik yang bersih
+77	"Kasih saya satu trade." Lalu apa?
+78	Modul 6 · Dominasi BTC &amp; Pasangan Trading
+79	Di mana uangnya berada?
+80	Gap akhir pekan, dulu dan sekarang
+81	Dolar dan pasar saham
+82	Daftar isi, lanjutan
+83	Modul 7 · Pola Grafik &amp; Volume
+84	Double bottom · pola "W"
+85	Falling wedge
+86	Round bottom setelah candle merah besar
+87	Double top · pola "M"
+88	Rising wedge
+89	Rounded top
+90	Breakout asli atau palsu?
+91	Fake-out di grafik nyata
+92	Modul 8 · DCA, Bollinger &amp; Portofolio
+93	Apa itu DCA dan cara memakainya
+94	Bollinger Bands
+95	Tenang sebelum bergerak
+96	Tiga portofolio, bukan satu
+97	Ubah profit trading jadi koin jangka panjang
+98	Modul 9 · Moving Average &amp; Sentimen
+99	Bull Market Support Band
+100	Band: bertahan dan jebol
+101	Di atas bullish, di bawah bearish
+102	Apa yang dirasakan pasar
+103	Yang tidak berubah karena satu candle
+104	Modul 10 · Situs Alpha
+105	Rasio long/short
+106	Open interest × harga
+107	Trading sesuai kalender, lebih awal
+108	Sebelum menyentuh token DEX apa pun
+109	Modul 11 · Bonus: Strategi Scalping Rahasia
+110	Izin dulu, pemicu kemudian
+111	Aturan 3 entry: LONG
+112	Aturan 3 entry: SHORT
+113	Letak stop menentukan ukuran posisi
+114	QQE MOD dan Bollinger Bands
+115	Kapan tidak boleh scalping
+116	Leverage: jarak menuju nol
+117	Pro Vault · Risiko, Sinyal &amp; Rutinitas
+118	Rumus yang menyelamatkan akun
+119	Drawdown dan pemulihan
+120	Satu-satunya win rate yang menghasilkan
+121	Kartu skor sinyal SK 100 poin
+122	Tulis sebelum Anda trading
+123	Tiga kartu sinyal yang sudah diisi
+124	Cara menilai grup sinyal berbayar
+125	Harian, mingguan, bulanan
+126	Rencana penguasaan 30 hari
+127	Halaman yang akan Anda syukuri
+128	Field Manual: cheat sheet &amp; glosarium
+129	Kunci jawaban
+130	Brankas bonus Anda
+131	Gambaran besar
+132	Sistem trading Anda dalam satu halaman
+133	Setiap modul adalah satu roda gigi. Trade hanya valid jika semua roda gigi berputar ke arah yang sama.
+134	Siklus
+135	Modul 2
+137	Struktur
+138	Modul 3
+139	Zona
+140	Modul 4
+141	Level
+142	Modul 5
+143	Konteks
+144	Modul 6, 9, 10
+145	Pola
+146	Modul 7
+147	Entry
+148	Modul 8, 11
+149	Risiko & evaluasi
+150	Pro Vault
+151	Rutinitas top-down
+152	Di mana posisi kita dalam siklus?
+153	Akumulasi, bull, atau bear. Ini menentukan seberapa agresif Anda boleh bertindak.
+154	Apa yang dilakukan time frame besar?
+155	Baca 1W, 1D, dan 12H sebelum membuka time frame yang lebih kecil.
+156	Di mana level-levelnya?
+157	Tandai demand, supply, trend line, dan kuartal range.
+158	Apakah pasar yang lebih luas setuju?
+159	Tren BTC, dominasi BTC, dolar, indeks saham, sentimen, dan derivatif.
+160	Apakah ada pemicu?
+161	Pola, kondisi RSI, volume yang mendukung pergerakan, posisi pada Bollinger.
+162	Apa rencananya jika Anda salah?
+163	Harga invalidasi dulu, ukuran posisi kedua, order entry terakhir.
+164	Satu kalimat untuk diingat
+165	Analisis menemukan trade. Manajemen risiko menentukan apakah Anda selamat darinya.
+166	Modul 01 · Psikologi
+167	Modul satu
+168	Psikologi<br>Trading
+169	Pasar adalah kerumunan. Lawan pertama Anda adalah bagian dari diri Anda yang ingin ikut-ikutan.
+170	Psikologi terbalik media: PSYOPS, manipulasi, dan hype palsu
+171	Siklus emosi pasar
+172	Takut, serakah, FOMO, dan kendali emosi
+173	Pola pikir, disiplin diri, dan percaya diri
+174	"Belajar dulu, baru masuk pasar."
+175	1.1 · Psikologi terbalik media
+176	Berita memberi tahu apa yang sudah menggerakkan kerumunan. Sering kali berita datang tepat saat seseorang butuh kerumunan untuk menjadi pembeli barangnya.
+177	Tiga aturan media
+178	<b>Lakukan riset sendiri.</b> Jangan pernah percaya media sepenuhnya.
+179	<b>Belajar dulu, baru masuk pasar.</b> Modal mengikuti kompetensi, bukan sebaliknya.
+180	<b>Waspadai PSYOPS media, manipulasi bursa, dan media sosial palsu.</b>
+181	Cara kerja jebakan narasi
+182	Tahap
+183	Yang Anda lihat
+184	Yang mungkin terjadi
+185	Respons Anda
+186	Dasar yang tenang
+187	Sedikit liputan, membosankan
+188	Pembeli sabar mengakumulasi
+189	Belajar, tandai level, rencanakan entry
+190	Breakout
+191	Judul bullish pertama
+192	Uang awal sudah masuk
+193	Masuk hanya sesuai aturan dan retest
+194	Mania
+195	Selebritas, target harga di mana-mana
+196	Uang awal menjual ke uang terlambat
+197	Ambil profit bertahap
+198	Patah
+199	"Ini cuma koreksi"
+200	Supply mengalahkan demand
+201	Hormati invalidasi
+202	Putus asa
+203	"Kripto sudah mati"
+204	Penjual terpaksa selesai menjual
+205	Susun ulang watchlist
+206	Peningkatan pro · filter judul berita 60 detik
+207	Siapa yang untung jika saya bertindak sekarang?
+208	Apakah ini sumber primer (proyek, bursa, regulator) atau unggahan ulang?
+209	Apakah harga sudah bergerak sebelum berita?
+210	Apakah ini mengubah level atau invalidasi saya? Jika tidak, abaikan.
+211	Peringatan risiko · hype berbayar
+212	Imbal hasil dijamin, hitung mundur, "hanya 10 slot", screenshot profit, dan permintaan mengirim dana atau membagikan seed phrase adalah ciri khas penipuan. Setup yang nyata tidak pernah butuh desakan atau kunci Anda.
+213	1.2 · Perilaku kerumunan
+214	Risiko maksimum terasa seperti peluang maksimum, dan sebaliknya. Inilah sebabnya kerumunan membeli di atas dan menjual di bawah.
+215	Tidak percaya
+216	Harapan
+217	Optimisme
+218	FOMO
+219	Euforia: risiko maksimum
+220	Lengah
+221	Cemas
+222	Panik
+223	Kapitulasi
+224	Depresi: peluang maksimum
+225	Harapan lagi
+226	MODEL ILUSTRASI EMOSI KERUMUNAN
+227	<b>Baca terbalik:</b> saat Anda merasa yakin dan euforia, lindungi modal. Saat pasar terasa tanpa harapan, mulailah riset Anda.
+228	Suara keserakahan
+229	"Tidak mungkin turun dari sini."
+230	"Saya ambil profit sedikit lebih tinggi."
+231	"Satu posisi besar lagi dan saya aman."
+232	Suara disiplin
+233	"Target tercapai, saya jual bagian yang direncanakan."
+234	"Tidak ada level, tidak ada trade."
+235	"Saya ketinggalan. Akan ada yang lain."
+236	FOMO: emosi paling mahal
+237	<b>Fear of missing out</b> adalah membeli karena harga bergerak, bukan karena rencana Anda menyuruhnya. Entry terlambat, stop jauh, dan ukuran biasanya terlalu besar, semuanya sekaligus.
+238	Peningkatan pro · rem FOMO 3 pertanyaan
+239	Sebelum market order setelah candle besar, jawab secara tertulis: <b>Di mana invalidasi saya? Berapa reward-to-risk dari sini? Apakah saya akan mengambil trade ini jika candle terakhir tidak ada?</b> Satu jawaban lemah berarti tidak trading.
+240	1.3 · Kendali emosi (VVIP)
+241	Kursus asli menyebut kendali emosi sangat, sangat penting. Metode yang bagus di tangan yang tidak terkendali tetap rugi.
+242	Emosi
+243	Cara merusak akun
+244	Aturan untuk menahannya
+245	Takut
+246	Menutup posisi untung terlalu cepat, melewatkan setup valid
+247	Tentukan target dan ukuran sebelum entry
+248	Serakah
+249	Menggeser target, posisi kebesaran, leverage terus naik
+250	Ambil profit bertahap di level yang direncanakan

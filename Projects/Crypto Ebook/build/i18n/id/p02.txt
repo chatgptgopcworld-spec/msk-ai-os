@@ -1,0 +1,250 @@
+251	Mengejar candle hijau
+252	Beli di support atau retest, jangan pernah di lonjakan
+253	Balas dendam
+254	Menggandakan ukuran setelah rugi
+255	Batas rugi harian, lalu tutup platform
+256	Terlalu percaya diri
+257	Meninggalkan proses setelah rentetan menang
+258	Risiko sama per trade, menang atau kalah
+259	Ragu
+260	Ganti strategi tiap minggu
+261	Nilai sistem setelah 30+ trade tercatat
+262	Dari mana kepercayaan diri sebenarnya datang
+263	Percaya diri bukan perasaan yang Anda paksakan. Itu adalah bukti: paper trade, jurnal, dan win rate yang Anda ukur dari entry Anda sendiri.
+264	Tulis aturan Anda
+265	Apa yang Anda tradingkan, kapan, berapa risikonya, dan kapan berhenti.
+266	Ikuti selama 30 trade
+267	Tidak ada perubahan di tengah sampel.
+268	Tinjau angkanya
+269	Pertahankan yang didukung data. Ubah satu hal setiap kali.
+270	Sumpah trader
+271	Saya tidak akan mengejar harga. Saya tidak akan averaging pada trade yang sudah kena invalidasi. Saya berhenti saat hari saya selesai. <b>Saya melindungi modal lebih dulu.</b>
+272	Kunci pemahaman
+273	Psikologi: checkpoint
+274	Sebelum lanjut, centang setiap baris
+275	Saya bisa menyebutkan lima tahap jebakan narasi.
+276	Saya punya batas rugi harian tertulis.
+277	Saya punya aturan tentang apa yang dilakukan setelah rugi.
+278	Saya tahu emosi mana yang paling merugikan saya.
+279	Uji diri
+280	Sebutkan tiga aturan media.
+281	Pada tahap emosi mana risiko paling tinggi?
+282	Apa respons terhadap FOMO setelah candle besar?
+283	Dari mana kepercayaan diri yang nyata datang?
+284	Pertanyaan jurnal
+285	Ceritakan keputusan terakhir soal uang yang Anda ambil karena antusias atau takut. Aturan apa yang bisa mencegahnya?
+286	Catatan saya
+287	Modul 02 · Data Menentukan Segalanya
+288	Modul dua · DDE
+289	Data Menentukan<br>Segalanya
+290	Kripto bergerak dalam siklus. Kenali musimnya sebelum memilih benihnya.
+291	Siklus pasar bull dan bear
+292	Halving Bitcoin dan ritme sekitar empat tahun
+293	Akumulasi, ekspansi, dan penurunan
+294	Aturan risiko inti: tarik modal, paper trading, tetapkan target harian
+295	"Baca siklusnya dulu, baru baca candle-nya."
+296	2.1 · Mesinnya
+297	Secara historis pasar kripto bergerak dalam siklus sekitar empat tahun, bertumpu pada satu peristiwa terjadwal: halving.
+298	Siklus bull market
+299	Fase ketika harga koin naik jauh dan cepat.
+300	Siklus bear market
+301	Fase ketika harga koin turun dan tetap tertekan.
+302	Kira-kira setiap empat tahun (setiap 210.000 blok) imbalan untuk <b>penambang Bitcoin</b> yang mengamankan jaringan <b>dipotong 50%</b>. Pasokan baru melambat sementara permintaan bebas berubah. Secara historis, bull market besar menyusul setelahnya.
+303	Genesis 2009
+304	Nov 2012
+305	Jul 2016
+306	Mei 2020
+307	Apr 2024
+308	IMBALAN BLOK, BTC PER BLOK
+309	<b>Setiap halving memangkas penerbitan Bitcoin baru menjadi setengah.</b> Tanggal 2028 adalah perkiraan; hari pastinya bergantung pada waktu blok.
+310	Halving
+311	Tanggal
+312	Imbalan sesudahnya
+313	Perkiraan pasokan beredar
+314	Ke-1
+315	28 November 2012
+316	25 BTC
+317	Ke-2
+318	9 Juli 2016
+319	12,5 BTC
+320	Ke-3
+321	11 Mei 2020
+322	6,25 BTC
+323	Ke-4
+324	19-20 April 2024
+325	3,125 BTC
+326	Ke-5
+327	sekitar 2028
+328	1,5625 BTC
+329	20,3 juta (proyeksi)
+330	Cek fakta
+331	Pasokan maksimum Bitcoin adalah <b>21 juta</b> koin. Angka pasokan adalah nilai bulat dari jadwal protokol.
+332	2.2 · Anatomi sebuah siklus
+333	AKUMULASI
+334	sideways, sebelum halving
+335	BULL MARKET
+336	sekitar 1 - 1,5 tahun
+337	BEAR MARKET
+338	sekitar 1 - 2 tahun
+339	RESET
+340	HALVING
+341	puncak siklus
+342	Waktu ->
+343	SKEMA, BUKAN PREDIKSI
+344	<b>Bull market:</b> biasanya sekitar 1 sampai 1,5 tahun. <b>Bear market:</b> biasanya 1 sampai 2 tahun. Sebelum tiap halving pasar cenderung bergerak sideways: <b>fase akumulasi</b>.
+345	Fase
+346	Perilaku
+347	Tugas Anda
+348	Akumulasi
+349	Sideways, minat rendah, frustrasi meluas
+350	Bangun portofolio jangka panjang bertahap
+351	Bull market
+352	Higher high, partisipasi meningkat
+353	Ikuti tren, ambil profit bertahap saat menguat
+354	Bear market
+355	Lower high, pantulan yang gagal
+356	Jaga kas, trading kecil atau tidak sama sekali
+357	Reset
+358	Aksi jual habis, range terbentuk
+359	Riset, tandai level, bersiap
+360	Membaca candle
+361	Setiap candle mewakili time frame yang Anda pilih. Di grafik mingguan satu candle adalah satu minggu open, high, low, dan close; di grafik bulanan satu bulan. Sejarah yang sama tampak tenang di satu pengaturan dan kacau di pengaturan lain, karena itu time frame adalah bagian dari analisis.
+362	Peningkatan pro · konteks siklus bukan pengatur waktu
+363	Empat halving yang selesai adalah sampel yang sangat kecil. ETF spot, institusi, dan kondisi makro bisa memperpanjang, memperpendek, atau mematahkan ritme. Gunakan siklus untuk menentukan <b>tingkat agresivitas</b>, dan gunakan struktur harga untuk mengonfirmasinya.
+364	2.3 · Terlihat di grafik
+365	Meja riset
+366	<b>Fase akumulasi Bitcoin sebelum halving:</b> pergerakan sideways sementara volume dan momentum pulih.
+367	<b>Bull market Bitcoin setelah halving</b> (mingguan, Bitstamp): range jebol lalu diikuti rangkaian kaki ekspansi.
+368	Apa yang berubah saat transisi
+369	Harga berhenti kembali ke tengah range lama.
+370	Pullback bertahan di atas resistance sebelumnya.
+371	Volume membesar saat naik dan mengecil saat pullback.
+372	Momentum time frame besar tetap positif.
+373	2.4 · Bear market
+374	<b>Pasar bearish Bitcoin</b> (mingguan, Bitstamp): lower high di bawah atap, rally pemulihan gagal, lalu dasar datar yang panjang.
+375	Catatan drawdown
+376	2013 sampai 2015
+377	sekitar $1.150 ke $170
+378	2017 sampai 2018
+379	sekitar $19.700 ke $3.200
+380	2021 sampai 2022
+381	sekitar $69.000 ke $15.500
+382	2025 sampai kini
+383	sekitar $126.200 ke $55.100
+384	<b>Penurunan Bitcoin dari puncak ke dasar.</b> Perkiraan harga bursa. Batang terakhir sampai titik terendah 21 November 2026 dan mungkin bukan yang final.
+385	Potret siklus · awal Desember 2026
+386	Setelah halving April 2024, Bitcoin mencetak rekor dekat <b>$126.200 pada 6 Oktober 2025</b>, sekitar 18 bulan kemudian. Pada 30 November 2026 harga ditutup dekat <b>$59.500</b>. Ini sesuai ritme kursus, tetapi tidak ada yang bisa memastikan dasar siklus kecuali setelah terjadi. Periksa data terkini sebelum bertindak.
+387	Peringatan risiko · altcoin turun lebih dalam
+388	Jika Bitcoin bisa kehilangan tiga perempat nilainya, banyak altcoin kehilangan 90% atau lebih, dan sebagian tidak pernah pulih.
+389	2.5 · Imbal hasil satu siklus
+390	Studi klasik: membeli sekitar halving pertama.
+391	Seseorang menanam <b>$1.000</b> di Bitcoin sekitar halving 28 November 2012, di harga sekitar <b>$12</b> per koin. Setahun kemudian harganya sekitar <b>$1.150</b>.
+392	$1.150 ÷ $12 ≈ 96× · $1.000 → sekitar $96.000
+393	ROI = (akhir − awal) ÷ awal × 100 ≈ 9.500%
+394	Catatan asli menulis ini sebagai "ROI 105%". Pembagiannya menghasilkan <b>kelipatan sekitar 96 kali</b>, yaitu kira-kira ROI 9.500%, sebelum biaya dan pajak. Ini juga mengasumsikan exit hampir sempurna yang sangat jarang tercapai.
+395	Imbal hasil yang menyusut
+396	Siklus 2012
+397	Siklus 2016
+398	Siklus 2020
+399	Siklus 2024
+400	HARGA HARI HALVING KE PUNCAK SIKLUS, KELIPATAN
+401	<b>Perkiraan:</b> $12 ke $1.130 · $650 ke $19.700 · $8.750 ke $69.000 · sekitar $64.000 ke $126.200.
+402	Pengamatan kursus
+403	Imbal hasil Bitcoin per siklus terus menyusut karena tiap halving memangkas imbalan dan pasar makin besar. Banyak trader lalu melirik <b>altcoin</b> untuk kelipatan yang lebih besar.
+404	Peringatan risiko · kelipatan besar, lubang besar
+405	Potensi imbal hasil lebih besar di altcoin datang bersama drawdown lebih besar, likuiditas lebih tipis, dan peluang nyata kehilangan semuanya.
+406	2.6 · Manajemen risiko
+407	Saat investasi Anda berlipat dua, tarik jumlah awal. Yang tersisa di pasar adalah profit.
+408	Investasi $1.000
+409	uang Anda sendiri
+410	Nilai mencapai $2.000
+411	2× tercapai
+412	Tarik $1.000
+413	kembali ke bank
+414	$1.000 tetap
+415	uang profit
+416	Mengapa ini berhasil
+417	Modal awal Anda sekarang aman di bank. Posisi yang tersisa dan profitnya tidak lagi mengancam tabungan Anda, jadi Anda bisa bertahan menghadapi volatilitas dengan kepala dingin.
+418	Aturan kedua: jangan mulai dengan futures
+419	Banyak orang langsung terjun ke trading futures di hari mereka mengenal kripto. <b>Jangan.</b> Pelajari pasar dulu, lalu paper trading di lingkungan uji Binance atau Bybit. Catat setiap trade, spot maupun futures, dan pelajari win rate Anda.
+420	Siap memakai uang sungguhan jika
+421	Standar minimum (edisi premium)
+422	Ukuran sampel
+423	Minimal 30 paper trade tercatat dengan satu sistem tertulis
+424	Ekspektansi
+425	Positif setelah perkiraan biaya
+426	Disiplin
+427	Tidak ada stop-loss yang dilanggar dalam 20 trade terakhir
+428	Drawdown
+429	Drawdown paper terbesar masih bisa Anda terima dengan uang sungguhan
+430	Peringatan risiko · leverage
+431	Futures menambah risiko likuidasi dan biaya funding. Dengan leverage 10×, pergerakan berlawanan kurang dari 10% bisa menghapus margin posisi. Modul 11 menampilkan tabel lengkapnya.
+432	Rencana tarik modal saya
+433	2.7 · Buku aturan harian
+434	Tanpa target, Anda terus mengambil trade sampai pasar merebut kembali hari Anda.
+435	Contoh rencana
+436	Item
+437	Pengaturan
+438	Portofolio
+439	Target harian
+440	$10 sampai $15
+441	Pasar
+442	Spot atau futures
+443	Cek realita
+444	$10 sampai $15 sehari berarti 1% sampai 1,5% per hari. Jika dimajemukkan, hasilnya luar biasa. Anggap ini sebagai <b>batas atas yang menyuruh Anda berhenti</b>, bukan penghasilan yang menjadi hak Anda.
+445	Target tercapai
+446	berhenti dan keluar
+447	Mau satu lagi?
+448	hanya dari profit
+449	Dapat $20?
+450	risikokan $10-nya
+451	Kemungkinan terburuk
+452	hari tetap hijau
+453	Jangan pakai investasi awal setelah target tercapai
+454	Jika Anda dapat $20, pakai hanya $10 untuk trade berikutnya. Meski gagal total, hari Anda tetap ditutup profit.
+455	Peningkatan pro · tambahkan aturan cerminnya
+456	Target profit tanpa batas rugi hanyalah separuh buku aturan. Tetapkan <b>batas rugi harian</b> (misalnya 2% akun, atau dua trade rugi). Jika tercapai, hari itu selesai.
+457	Buat aturan, lalu patuhi
+458	Ukuran portofolio trading saya: ______
+459	Target harian saya: ______ dan saya berhenti saat mencapainya
+460	Batas rugi harian saya: ______
+461	Jumlah trade maksimum saya per hari: ______
+462	Data Menentukan Segalanya: checkpoint
+463	Saya bisa menempatkan pasar saat ini dalam fase siklus dan memberi dua alasan.
+464	Saya tahu empat tanggal halving beserta imbalannya.
+465	Saya punya rencana menarik modal awal.
+466	Saya akan paper trading sebelum futures.
+467	Apa yang terjadi saat halving?
+468	Berapa lama biasanya fase bull dan bear berlangsung?
+469	Fase sebelum halving biasanya disebut apa?
+470	Investasi $500 Anda berlipat dua. Apa yang Anda lakukan?
+471	Anda mencapai target harian dengan profit $30 dan ingin satu trade lagi. Apa yang boleh Anda pakai?
+472	Modul 03 · Struktur Pasar
+473	Modul tiga · Analisis teknikal, bagian 1
+474	Struktur<br>Pasar
+475	Struktur adalah tata bahasa harga. Kuasai, dan setiap grafik mulai terbaca seperti kalimat.
+476	Time frame besar dan kecil
+477	Struktur bullish: higher high, higher low
+478	Struktur bearish: lower high, lower low
+479	RSI, QQE MOD, dan divergensi
+480	"Time frame besar dulu. Selalu."
+481	3.1 · Dasar-dasar
+482	Ada dua struktur pasar: bullish, saat harga naik, dan bearish, saat harga turun.
+483	Jangan tertukar
+484	<b>Siklus pasar</b> bull dan bear (Modul 2) dan <b>struktur pasar</b> bullish atau bearish berbagi gagasan, tetapi struktur ada di setiap time frame, bahkan di dalam siklus yang berlawanan.
+485	Atur BTC di TradingView ke 12H dan setiap candle menunjukkan 12 jam. Pilih 1H dan setiap candle menunjukkan satu jam.
+486	Kelompok
+487	Time frame
+488	Dipakai untuk
+489	<b>HTF</b> · time frame besar
+490	12H, 1D, 1W
+491	Arah, level utama, trend line
+492	<b>LTF</b> · time frame kecil
+493	15m, 30m, 1H, 4H
+494	Penyempurnaan entry, struktur jangka pendek
+495	<b>Eksekusi</b> (Modul 11)
+496	1m
+497	Hanya scalping, dengan izin HTF
+498	Urutannya tidak pernah berubah
+499	Selalu lihat time frame besar dulu, time frame kecil kedua.
+500	Sinyal time frame besar lebih berbobot daripada yang kecil.

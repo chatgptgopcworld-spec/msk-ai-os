@@ -1,0 +1,243 @@
+751	<b>Ba điểm chạm</b> xác nhận đường. Một lần đóng nến dứt khoát vượt qua nó báo hiệu xu hướng sắp kết thúc.
+752	<b>Các điểm chạm kênh</b> được đánh dấu trên BTC 4H.
+753	<b>Các đường xu hướng song song</b> tạo thành kênh tăng.
+754	Quy tắc
+755	<b>Thu nhỏ</b> trước và tìm xu hướng.
+756	Yêu cầu tối thiểu <b>3 điểm chạm</b>.
+757	Vẽ trên <b>khung thời gian lớn hơn</b> bất cứ khi nào có thể.
+758	Nâng cấp pro · hãy nhất quán
+759	Chọn râu nến hoặc giá đóng cửa cho một đường và giữ nguyên. Nếu bạn phải vẽ lại đường sau vài cây nến để nó còn "sống", đó không phải là một đường.
+760	5.2 · Từ mức này đến mức kia
+761	Tìm đỉnh
+762	Trên khung lớn, nhìn sang trái để tìm kháng cự có ý nghĩa gần nhất. Đánh dấu bằng đường màu đỏ.
+763	Tìm đáy
+764	Xác định đáy của vùng giá và đánh dấu màu xanh dương.
+765	Chia vùng giá
+766	Đánh dấu 25, 50 (điểm giữa) và 75 ở giữa.
+767	100 · đỉnh vùng giá
+768	50 · điểm giữa
+769	0 · đáy vùng giá
+770	<b>Vùng giá từ 0 đến 100</b> chia thành bốn phần. Mỗi đường là vùng phản ứng có thể xảy ra và là mục tiêu tự nhiên cho đường bên dưới nó.
+771	<b>Đọc sang trái:</b> kháng cự gần nhất ở trên, nền tăng dần ở dưới (BTC 12H).
+772	Logic từ mức này đến mức kia
+773	Vào lệnh ở một mức, chốt lời ở mức tiếp theo. Nếu giá được chấp nhận trên điểm giữa, nửa trên mở ra; nếu mất điểm giữa, hãy tôn trọng nửa dưới.
+774	5.3 · Quy trình đánh dấu
+775	<b>Bước 1:</b> áp dụng công cụ <b>Fib Retracement</b> của TradingView từ đỉnh xuống đáy vùng giá trên khung lớn.
+776	<b>Bước 2:</b> chuyển các vùng fib hữu ích thành <b>mức ngang</b>, rồi xóa công cụ fib.
+777	<b>Bước 3:</b> tinh chỉnh trên 4H với công cụ hỗ trợ tự động, rồi đánh dấu 1H. <b>Tắt</b> công cụ khi xong.
+778	Fib khung lớn
+779	đánh dấu 0-25-50-75-100
+780	Xóa fib
+781	giữ các đường ngang
+782	bật trợ giúp, đánh dấu S/R
+784	đặt lại khung nhìn, đánh dấu
+785	Tắt trợ giúp
+786	giao dịch theo bản đồ của bạn
+787	Ghi chú công cụ
+788	Công cụ có tên <b>Fib Retracement</b>. Tỷ lệ mặc định là 0.236, 0.382, 0.5, 0.618 và 0.786. Với phương pháp chia tư của khóa học, đặt các mức thành <b>0, 0.25, 0.5, 0.75 và 1</b> trong cài đặt công cụ.
+789	5.4 · Quyết định
+790	<b>Quay lại 12H:</b> thêm đường xu hướng lên bản đồ các mức đã hoàn chỉnh.
+791	Đánh dấu các mức
+792	Dùng quy trình ở trang trước.
+793	Quan sát đường xu hướng
+794	Giá đang ở trên, ở dưới hay đang kiểm tra nó?
+795	Tìm điểm hợp lưu
+796	Mức giá, đường xu hướng và phản ứng cũ gặp nhau ở đâu?
+797	Khối lượng theo độ mạnh
+798	Hợp lưu mạnh: khối lượng theo kế hoạch. Yếu: một phần nhỏ trước.
+799	<b>Vùng hợp lưu</b> được khoanh tròn: nhiều phản ứng trong quá khứ.
+800	<b>Logic vào lệnh</b> tại hỗ trợ phía trên đường tăng.
+801	Quy tắc hỗ trợ yếu
+802	Nếu bên trái có ít hợp lưu (ví dụ gần đỉnh lịch sử), hãy coi hỗ trợ là <b>yếu</b>: chỉ mua một phần tại hỗ trợ, phần còn lại đầu tư gần đường xu hướng hơn.
+803	Nâng cấp pro · viết kịch bản thất bại trước
+804	"Nếu nến 4H đóng dưới ______, ý tưởng sai và tôi thoát." Điền vào chỗ trống trước lệnh đầu tiên.
+805	Đường xu hướng &amp; Mức giá: kiểm tra
+806	Đường xu hướng của tôi có ít nhất ba điểm chạm.
+807	Tôi có thể dựng bản đồ chia tư trong năm phút.
+808	Tôi xóa công cụ trợ giúp khi đã đánh dấu xong các mức.
+809	Tôi vào lệnh từng phần chậm hơn khi hợp lưu yếu.
+810	Bao nhiêu điểm chạm xác nhận một đường xu hướng?
+811	Kể tên năm mốc trong phương pháp chia tư.
+812	Công cụ TradingView nào dùng để tìm chúng?
+813	Hỗ trợ có ít hợp lưu. Bạn vào lệnh thế nào?
+814	Mô-đun 06 · Thống trị, Cặp &amp; Vĩ mô
+815	Mô-đun sáu
+816	Chỉ số thống trị BTC<br>&amp; Bản đồ vĩ mô
+817	Không đồng coin nào giao dịch một mình. Hãy xem tiền đang ở đâu và thế giới rộng hơn đang làm gì.
+818	Chỉ số thống trị Bitcoin và vốn hóa thị trường
+819	Đánh giá một đồng coin qua cặp BTC và ETH của nó
+820	Khoảng trống CME, cập nhật cho hợp đồng tương lai 24/7
+821	Chỉ số đô la, Nasdaq và S&P 500
+822	"Sức mạnh là tương đối."
+823	6.1 · Chỉ số thống trị
+824	Tìm BTC.D trên TradingView. Nó cho biết bao nhiêu phần tổng vốn hóa thị trường crypto nằm ở Bitcoin.
+825	BTC.D = vốn hóa Bitcoin ÷ tổng vốn hóa crypto × 100
+826	Vốn hóa = giá × lượng cung lưu hành: giá trị thị trường gán cho một tài sản
+827	Giá BTC
+829	Cách đọc thường gặp cho altcoin
+830	Tiền ưu tiên Bitcoin; nhiều altcoin tụt lại
+831	Khẩu vị rủi ro lan rộng; altcoin thường vượt trội
+832	Chạy về nơi tương đối an toàn; altcoin thường giảm mạnh hơn
+833	Tiền rời BTC; kiểm tra xem chảy vào altcoin hay stablecoin
+834	Đi ngang
+835	Thường là bối cảnh thuận lợi nhất cho altcoin chọn lọc
+836	Cảnh báo rủi ro · xu hướng, không phải định luật
+837	Stablecoin và token mới niêm yết cũng làm thay đổi chỉ số thống trị. Dùng BTC.D làm bối cảnh, rồi xác nhận trên biểu đồ của chính đồng coin.
+838	6.2 · Cặp giao dịch
+839	Xem đồng coin so với <b>BTC</b> hoặc <b>ETH</b> bên cạnh so với đô la. Nếu nó trụ vững hoặc phục hồi tốt hơn Bitcoin, nó đang cho thấy sức mạnh thực sự, và khóa học kỳ vọng những đồng như vậy sẽ hoạt động tốt trong thị trường tăng.
+840	Mở COIN/BTC
+841	Cấu trúc có tạo đáy cao dần so với Bitcoin không?
+842	So sánh đợt bán tháo gần nhất
+843	Nó giảm ít hơn và phục hồi nhanh hơn không?
+844	Xác nhận bằng đô la
+845	Cặp BTC mạnh trong đợt sập vẫn có thể là giao dịch lỗ tính bằng đô la.
+846	6.3 · Khoảng trống CME
+847	CME là sàn phái sinh lớn có quản lý. Nhiều năm liền, hợp đồng tương lai Bitcoin của sàn đóng cửa cuối tuần trong khi thị trường giao ngay không bao giờ ngủ.
+848	CUỐI TUẦN (giờ CME cũ)
+849	KHOẢNG TRỐNG
+850	Đóng cửa thứ Sáu $5
+851	Mở lại $7
+852	khoảng trống "được lấp"
+853	CME giao dịch
+854	thị trường giao ngay 24/7 vẫn chạy
+855	SƠ ĐỒ
+856	<b>Ví dụ của khóa học:</b> CME đóng cửa thứ Sáu ở $5, giá giao ngay chạy lên $7 trong cuối tuần. Khoảng không có giao dịch giữa $5 và $7 trên biểu đồ CME chính là khoảng trống. Nó đúng cho cả hai chiều.
+857	Kiểm chứng · cập nhật quan trọng
+858	CME Group đã chuyển hợp đồng tương lai và quyền chọn crypto sang <b>giao dịch 24/7 từ ngày 29 tháng 5 năm 2026</b>, chỉ còn các khung bảo trì ngắn. Không còn đóng cửa cuối tuần, các khoảng trống cuối tuần mới sẽ không còn hình thành như trước.
+859	Cách dùng bây giờ
+860	<b>Các khoảng trống cũ chưa lấp</b> vẫn hiện trên biểu đồ CME. Một số trader vẫn theo dõi chúng như các mức giá.
+861	Hãy cho chúng <b>trọng số ít hơn mỗi tháng</b> và đừng bao giờ vào lệnh chỉ vì một khoảng trống.
+862	Nếu nghiên cứu dữ liệu lịch sử, hãy nhớ khoảng trống thường được lấp, nhưng không phải luôn luôn và không theo lịch.
+863	Nâng cấp pro · thứ thay thế
+864	Với bối cảnh cuối tuần, hãy theo dõi đỉnh và đáy thứ Sáu, vùng giá cuối tuần, và cách phiên thứ Hai chấp nhận hay từ chối vùng đó.
+865	6.4 · Vĩ mô
+866	Đưa chỉ số đô la Mỹ vào thói quen của bạn. Nó đo đồng đô la so với một rổ sáu đồng tiền chính.
+867	DXY · CHỈ SỐ ĐÔ LA MỸ
+868	BITCOIN
+869	<b>Xu hướng nghịch chiều kinh điển:</b> đô la giảm thường trùng với thị trường crypto tăng. Dữ liệu giả định, vẽ ra để minh họa ý tưởng.
+870	Mã
+871	Quan hệ thường gặp với crypto
+872	Chỉ số đô la Mỹ
+874	<b class="dn">Thường nghịch chiều</b>
+877	<b class="up">Thường cùng chiều</b>
+880	Khóa học nói các mối quan hệ này là cố định. Thực ra đó là <b>tương quan</b>: mạnh ở một số giai đoạn, yếu hoặc đảo ngược ở giai đoạn khác. Mã của S&amp;P 500 là <b>SPX</b>.
+881	Nâng cấp pro · kiểm tra vĩ mô thứ Hai
+882	Xu hướng ngày của DXY: tăng / giảm / đi ngang
+883	Xu hướng ngày của NDX và SPX: tăng / giảm / đi ngang
+884	Tuần này có dữ liệu lớn của Mỹ hay quyết định của ngân hàng trung ương không?
+885	Bức tranh vĩ mô có ủng hộ hướng tôi dự định không?
+886	Thống trị &amp; Vĩ mô: kiểm tra
+887	Tôi kiểm tra BTC.D trước khi mua altcoin.
+888	Tôi so sánh các đồng coin trên cặp BTC của chúng.
+889	Tôi biết vì sao khoảng trống CME kém quan trọng hơn từ tháng 5/2026.
+890	Tôi xem DXY, NDX và SPX hằng tuần.
+891	BTC.D cho thấy điều gì?
+892	Vì sao xem biểu đồ COIN/BTC?
+893	Điều gì đã thay đổi với hợp đồng tương lai crypto của CME ngày 29/5/2026?
+894	Quan hệ thường gặp giữa DXY và crypto là gì?
+895	Mô-đun 07 · Mô hình giá &amp; Khối lượng
+896	Mô-đun bảy
+897	Mô hình giá<br>&amp; Khối lượng
+898	Mô hình là dấu chân của cuộc chiến giữa người mua và người bán. Khối lượng cho bạn biết ai đang thắng.
+899	Tăng giá: hai đáy, nêm giảm, đáy tròn
+900	Giảm giá: hai đỉnh, nêm tăng, đỉnh tròn
+901	Dùng mô hình giảm giá để chốt lời giao ngay
+902	Phá vỡ thật và phá vỡ giả
+903	"Mô hình đề xuất. Khối lượng quyết định."
+904	7.1 · Đảo chiều tăng
+905	Giá ghé một vùng hai lần và tạo các đáy gần bằng nhau. Đường viền cổ là chìa khóa.
+906	đường viền cổ
+907	mục tiêu: kháng cự cao nhất bên trái
+908	đáy 1
+909	đáy 2
+910	<b>Ví dụ 1</b> · BTC 4H quanh đường viền cổ.
+911	<b>Ví dụ 2</b> · BTC khung ngày với QQE đổi chiều.
+912	Yếu tố
+913	Quy tắc
+914	Hai lần ghé cùng vùng, đáy bằng nhau
+915	Kích hoạt
+916	Phá đường viền cổ
+917	Đường viền cổ thành hỗ trợ: mua khi kiểm tra lại
+918	Mục tiêu
+919	Nhìn sang trái tìm kháng cự cao nhất
+920	Vô hiệu
+921	Đóng nến trở lại dưới đường viền cổ rồi dưới các đáy (bổ sung bản premium)
+922	7.2 · Mô hình tăng giá
+923	Đường trên giảm và đường dưới giảm khép dần lại. Giá nảy qua lại giữa chúng như bóng bàn.
+924	T.P: kháng cự bên trái
+925	<b>Gần đỉnh nêm</b> xác suất nghiêng về phá vỡ đi lên. Mục tiêu là các điểm kháng cự cao hơn bên trái.
+926	<b>Ví dụ thực tế</b> trên BTC khung ngày: nêm, phá vỡ, đi lên kháng cự.
+927	<b>Bản phác thảo gọn</b> của hình dạng.
+928	<b>Ví dụ thứ hai</b> với đường mục tiêu.
+929	Những mô hình này rất hữu ích, nhưng chỉ khi bạn tìm được <b>điểm chạm</b> thật trên cả hai đường. Hãy chờ nến đóng ngoài nêm rồi mới hành động.
+930	7.3 · Mô hình tăng giá
+931	Một cây nến bán dữ dội, rồi giá đi ngang và từ từ cong lên.
+932	nến đỏ lớn
+933	nền đi ngang
+934	đi lên
+935	<b>Hình dạng:</b> cú sốc, nhàm chán, cong, hồi phục.
+936	<b>Ví dụ 1:</b> phác thảo ý tưởng, khối lượng co lại dưới nền.
+937	<b>Ví dụ 2:</b> nền tròn trên BTC khung ngày, rồi tăng.
+938	Nâng cấp pro · xác nhận
+939	Chỉ mua sau khi giá lấy lại đỉnh của nền đi ngang. Đặt điểm vô hiệu dưới đáy nền.
+940	7.4 · Mô hình giảm giá
+941	Mô hình giảm giá chủ yếu dành cho trader hợp đồng tương lai, nhưng người giữ giao ngay có thể dùng để <b>chốt lời và thoát</b>.
+942	đỉnh 1
+943	đỉnh 2
+944	kiểm tra lại giảm giá
+945	<b>Hai đỉnh, một đường viền cổ.</b> Đỉnh thứ hai bằng đỉnh đầu hoặc lệch một chút. Phá đường viền cổ mở đường đi xuống.
+946	<b>W và M</b>, vẽ cạnh nhau.
+947	<b>Hai đỉnh</b> trên BTC 4H so với đường viền cổ.
+948	<b>Diễn biến tiếp:</b> bị từ chối nhiều lần và tiếp tục trượt sau khi đường viền cổ thất thủ.
+949	Người giữ giao ngay
+950	Trader hợp đồng tương lai
+951	Chốt lời ở đỉnh thứ hai; thoát thêm nếu đường viền cổ bị phá
+952	Cân nhắc bán khống khi kiểm tra lại đường viền cổ, cắt lỗ trên đỉnh kiểm tra lại
+953	7.5 · Mô hình giảm giá
+954	Hai đường đi lên hội tụ. Giá leo lên, nhưng niềm tin ngày càng yếu.
+955	phá xuống
+956	<b>Trình tự điển hình:</b> phá xuống, kiểm tra lại giảm giá, tiếp tục giảm.
+957	<b>Mô hình</b> như khóa học giảng dạy.
+958	<b>Ví dụ thực tế</b> trên BTC khung ngày.
+959	Cụm tín hiệu cảnh báo
+960	Nêm tăng cùng <b>RSI ở đỉnh</b> và <b>động lượng QQE suy yếu</b> cho thấy nêm nhiều khả năng phá xuống.
+961	7.6 · Mô hình giảm giá
+962	Ảnh phản chiếu của đáy tròn: lực mua tắt dần, giá uốn vòng rồi đi xuống.
+963	đỉnh tròn
+964	động lượng đảo chiều
+965	<b>Đỉnh tròn</b> tại một đỉnh lớn của BTC.
+966	<b>Hậu quả:</b> một đợt giảm dài theo bậc thang.
+967	Cần làm gì
+968	Người giữ giao ngay: thoát dần khi vòng cung hoàn tất và động lượng suy yếu.
+969	Trader hợp đồng tương lai: chờ nền vòng cung bị phá, rồi đánh giá lần kiểm tra lại.
+970	Nhóm tăng giá
+971	Nhóm giảm giá
+972	Kích hoạt chung
+973	Hai đáy
+974	Hai đỉnh
+975	Đóng nến qua đường viền cổ và kiểm tra lại
+976	Đóng nến ngoài nêm
+977	Đáy tròn
+978	Phá nền vòng cung
+979	7.7 · Khối lượng
+980	Khi giá bơm lên, các thanh hỗ trợ phải tiếp tục xuất hiện.
+981	đỉnh vùng giá
+982	khối lượng tiếp tục vào: bền vững
+983	KHỐI LƯỢNG
+984	<b>Đợt bơm bền vững:</b> các thanh khối lượng sau thanh mạnh đầu tiên vẫn gần bằng chiều cao của nó.
+985	một nến lớn, không có tiếp diễn
+986	<b>Phá vỡ giả:</b> một cây nến lớn hình thành, rồi không có khối lượng đi theo.
+987	Bài kiểm tra của khóa học
+988	Theo dõi các thanh khối lượng xanh (và QQE) trong đợt bơm. Chúng phải tiếp tục hỗ trợ đà đi, và các thanh sau phải tương đương thanh đầu. Nếu một nến lớn xuất hiện mà khối lượng không theo, hãy nghi ngờ <b>bơm giả hoặc xả giả</b>.
+989	7.8 · Nghiên cứu tình huống
+990	<b>Đọc mức tham gia:</b> đánh giá một đợt tăng dựa trên khối lượng và động lượng bên dưới.
+991	<b>Tham gia phân kỳ:</b> giá đẩy lên trong khi khối lượng và RSI dốc xuống.
+992	<b>Phá vỡ giả:</b> một cú vọt bị xóa ngay lập tức.
+993	Nâng cấp pro · bộ lọc phá vỡ giả
+994	Nến có <b>đóng cửa</b> vượt mức trên khung giao dịch của tôi không?
+995	Khối lượng phá vỡ có rõ ràng cao hơn mức trung bình gần đây không?
+996	Một hai cây nến tiếp theo có giữ bên ngoài mức không?
+997	Khung thời gian lớn hơn có cho phép hướng này không?
+998	Tôi có thể chờ kiểm tra lại thay vào đó không?
+999	Cảnh báo rủi ro · thị trường mỏng
+1000	Coin vốn hóa nhỏ có thể bị đẩy qua một mức với rất ít tiền. Thị trường càng nhỏ, bạn càng cần nhiều xác nhận.

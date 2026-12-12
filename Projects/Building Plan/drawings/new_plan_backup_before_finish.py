@@ -1,0 +1,153 @@
+"""New ground floor, built step by step from the owner's dictation (feet)."""
+import ezdxf
+doc = ezdxf.new("R2018"); doc.header["$INSUNITS"] = 2  # feet
+msp = doc.modelspace()
+doc.layers.add("WALL", color=7); doc.layers.add("LINE", color=7)
+def wall(x1, y1, x2, y2):
+    pts = [(x1, y1), (x2, y1), (x2, y2), (x1, y2)]
+    h = msp.add_hatch(color=8, dxfattribs={"layer": "WALL"}); h.paths.add_polyline_path(pts, is_closed=True)
+    msp.add_lwpolyline(pts, close=True, dxfattribs={"layer": "WALL"})
+def line(*pts):
+    msp.add_lwpolyline(pts, dxfattribs={"layer": "LINE"})
+W4, W9 = 0.375, 0.75
+FRONT = 32.625
+import math
+SHOP_D0 = 11.25
+SIDE = SHOP_D0 + (7 + 7/12) + 10.0 + math.sqrt(22.25**2 - 3.25**2)   # shop 1 + washroom + staff room + hall
+SHOP_D = 11.25
+# front row: 4½ | shop 8'3 | 4½ | corridor 5'3 | 9 | office 8'3 | 9 | shop 8'3 | 4½  = 32'-7½"
+x = [0]
+for v in (W4, 8.25, W4, 5.25, W9, 8.25, W9, 8.25, W4):
+    x.append(x[-1] + v)
+assert abs(x[-1] - FRONT) < 1e-9
+# corridor | office 9" wall moved so its corridor face lines up with the kitchen / room 2 wall
+x[5] = W4 + 15.0; x[4] = x[5] - W9          # office inner face = kitchen / room 2 inner face (one line)
+line((0, 0), (FRONT, 0))                                   # front (road) line
+wall(0, 0, W4, SIDE)                                       # masjid wall, full length
+wall(x[2], 0, x[3], SHOP_D)                                # shop | corridor
+wall(x[4], 0, x[5], SHOP_D)                                # corridor | office
+wall(x[6], 0, x[7], SHOP_D)                                # office | shop
+wall(x[8], 0, x[9], SHOP_D)                                # fiber-side wall (front part)
+for a, b in ((x[1], x[2]), (x[5], x[6]), (x[7], x[8])):    # backs of shop, office, shop
+    line((a, SHOP_D), (b, SHOP_D))
+# hall: back 11'-9", front 15'-0" (inside, from masjid wall), slanted side 22'-3"
+yb = SIDE
+yf = yb - (22.25 ** 2 - 3.25 ** 2) ** 0.5
+line((W4, yb), (W4 + 11.75, yb), (W4 + 15.0, yf), (W4, yf))
+# room 12'-0" (masjid -> fiber) x 10'-0", in front of the hall
+line((W4 + 12.0, yf), (W4 + 12.0, yf - 10.0), (W4, yf - 10.0))
+# AS-BUILT (best estimate until site measurements): boundaries are single straight lines.
+#   masjid-side of kitchen+room = hall slanted wall carried forward; fiber side = shop's fiber wall carried straight back.
+hx1, hy1 = W4 + 11.75, yb
+hx2, hy2 = W4 + 15.0, yf
+def mx(y): return hx2          # kitchen + room 2 masjid-side wall: straight, meets hall corner
+FX = x[8]                                   # inner face of fiber wall (same line as the shop)
+k1, k2 = SHOP_D, SHOP_D + 6.5               # kitchen 6'-6"
+r1, r2 = k2, yf                             # room up to the hall/room-1 line
+line((mx(k1), k1), (mx(r2), r2))            # masjid side (one straight line)
+line((FX, k1), (FX, r2))                    # fiber side (one straight line)
+line((mx(k1), k1), (FX, k1))                # kitchen front (shops' back line)
+line((mx(k2), k2), (FX, k2))                # kitchen | room
+line((mx(r2), r2), (FX, r2))                # room back
+def fi(v):
+    t = round(v * 24) / 24; f = int(t); i = (t - f) * 12
+    return f"{f}'-{i:g}\""
+def label(txt, xx, yy, h=0.5):
+    msp.add_text(txt, height=h, dxfattribs={"layer": "LINE"}).set_placement((xx, yy), align=ezdxf.enums.TextEntityAlignment.MIDDLE_CENTER)
+cxk = (mx(k1) + FX) / 2
+label("KITCHEN", cxk, (k1 + k2) / 2 + 0.6)
+label(f"{fi(FX - mx(k1))} x 6'-6\"", cxk, (k1 + k2) / 2 - 0.4, 0.35)
+cxr = (mx(r1) + FX) / 2
+label("ROOM 2", cxr, (r1 + r2) / 2 + 0.6)
+label(f"{fi(FX - mx(r1))} x {fi(r2 - r1)}", cxr, (r1 + r2) / 2 - 0.4, 0.35)
+print("kitchen:", fi(FX - mx(k1)), fi(FX - mx(k2)), " room:", fi(FX - mx(r1)), fi(FX - mx(r2)), "x", fi(r2 - r1))
+# names + sizes for the other spaces
+def tag(name, size, xx, yy):
+    label(name, xx, yy + 0.6); label(size, xx, yy - 0.4, 0.35)
+my = SHOP_D / 2
+tag("SHOP 1", "8'-3\" x 11'-3\"", (x[1] + x[2]) / 2, my)
+tag("CORRIDOR", f"{fi(x[4]-x[3])} x 11'-3\"", (x[3] + x[4]) / 2, my)
+tag("OFFICE", f"{fi(x[6]-x[5])} x 11'-3\"", (x[5] + x[6]) / 2, my)
+tag("SHOP 2", "8'-3\" x 11'-3\"", (x[7] + x[8]) / 2, my)
+tag("STAFF ROOM", "12'-0\" x 10'-0\"", W4 + 6.0, yf - 5.0)
+tag("HALL 1", "front 15'-0\"  back 11'-9\"  x 22'-3\"", W4 + 6.7, (yf + yb) / 2)
+# WASHROOM: 4'-6" from masjid wall toward kitchen side, 7'-7" from Shop 1 toward Staff Room
+wx1, wx2 = W4, W4 + 4.5
+wy1, wy2 = SHOP_D, SHOP_D + 7 + 7/12
+line((wx2, wy1), (wx2, wy2), (wx1, wy2))
+label("WASHROOM", (wx1 + wx2) / 2 + 0.6, wy2 - 2.2, 0.3)
+label("4'-6\" x 7'-7\"", (wx1 + wx2) / 2 + 0.6, wy2 - 2.7, 0.25)
+# seat under the stair landing (masjid end), basin on masjid wall (staff-room side)
+line((wx1 + 1.0, wy1 + 0.2), (wx1 + 2.5, wy1 + 0.2), (wx1 + 2.5, wy1 + 2.4), (wx1 + 1.0, wy1 + 2.4), (wx1 + 1.0, wy1 + 0.2))   # seat
+label("WC", wx1 + 1.75, wy1 + 1.3, 0.3)
+line((wx1, wy2 - 1.6), (wx1 + 1.4, wy2 - 1.6), (wx1 + 1.4, wy2), )   # basin in masjid / staff-room corner   # basin
+label("WB", wx1 + 0.7, wy2 - 0.8, 0.3)
+# STAIR (above washroom): 3'-6" wide, 8 steps up from corridor side to a 4'-6" landing at the masjid wall
+SW, TR, N = 3.5, 0.75, 8
+sy1, sy2 = wy1, wy1 + SW
+lx2 = wx2                                   # landing 4'-6" = over the washroom
+sx0 = x[2] - 0.25                           # first step: a little past the Shop 1 / corridor wall, toward Shop 1
+TR = (sx0 - lx2) / N
+if "STAIR" not in doc.layers: doc.layers.add("STAIR", color=4)
+if "DASHED" not in doc.linetypes: doc.linetypes.add("DASHED", pattern=[0.5, 0.3, -0.2])
+def st(*pts, dash=False):
+    a = {"layer": "STAIR"}
+    if dash: a["linetype"] = "DASHED"
+    msp.add_lwpolyline(pts, dxfattribs=a)
+xb = sx0 - 4.5 * TR                         # cut (break) line position
+ym0 = (sy1 + sy2) / 2
+st((sx0, sy1), (sx0, sy2)); st((sx0, sy1), (lx2, sy1)); st((sx0, sy2), (lx2, sy2))   # flight outline
+for i in range(1, N):
+    xx = sx0 - i * TR
+    st((xx, sy1), (xx, sy2), dash=(xx < xb))
+st((lx2, sy1), (lx2, sy2))                  # landing edge
+st((W4, sy2), (lx2, sy2), dash=True)        # landing (above the washroom)
+zz = [(xb + 0.35, sy1), (xb + 0.05, ym0 - 0.25), (xb + 0.3, ym0 + 0.0), (xb - 0.05, ym0 + 0.25), (xb - 0.35, sy2)]
+st(*zz)
+ym = (sy1 + sy2) / 2
+msp.add_circle((sx0 - 0.3, ym), 0.12, dxfattribs={"layer": "STAIR"})
+st((sx0 - 0.3, ym), (lx2 + 0.3, ym))
+st((lx2 + 0.8, ym + 0.3), (lx2 + 0.3, ym), (lx2 + 0.8, ym - 0.3))
+label("UP", sx0 - 0.35, ym + 0.45, 0.25)
+label("8 steps, 3'-6\" wide", (lx2 + sx0) / 2, sy2 + 0.4, 0.28)
+label("LANDING 4'-6\"", (W4 + lx2) / 2, sy2 - 0.4, 0.25)
+print("washroom y:", round(wy1,3), round(wy2,3), " stair start x:", sx0, " shop1 back:", SHOP_D)
+# ---------------- inner/back walls (owner: shared walls 4", outer walls 3½") ----------------
+T4, T35 = 4/12, 3.5/12
+def pwall(p1, p2, t, side):
+    """wall along p1->p2, thickness t; side 'L' = to the left of the direction, 'R' = right, 'C' = centred"""
+    (x1, y1), (x2, y2) = p1, p2
+    L = math.hypot(x2 - x1, y2 - y1); nx, ny = -(y2 - y1) / L, (x2 - x1) / L
+    a, b = {"L": (0, t), "R": (-t, 0), "C": (-t/2, t/2)}[side]
+    pts = [(x1 + nx*a, y1 + ny*a), (x2 + nx*a, y2 + ny*a), (x2 + nx*b, y2 + ny*b), (x1 + nx*b, y1 + ny*b)]
+    h = msp.add_hatch(color=8, dxfattribs={"layer": "WALL"}); h.paths.add_polyline_path(pts, is_closed=True)
+    msp.add_lwpolyline(pts, close=True, dxfattribs={"layer": "WALL"})
+SX = W4 + 12.0                                   # staff room fiber-side line
+# outer walls 3½"
+pwall((W4, yb), (hx1, yb), T35, "L")             # hall 1 back
+pwall((hx1, yb), (hx2, hy2), T35, "L")           # hall 1 slanted side (outside = fiber side)
+pwall((hx2, yf), (FX, yf), T35, "L")             # room 2 back (cut corner side)
+pwall((FX, r2), (FX, k1), T35, "L")              # room 2 + kitchen fiber side
+# shared walls 4"
+pwall((W4, yf), (hx2, yf), T4, "C")              # hall 1 | staff room + corridor 2
+pwall((mx(k1), k1), (mx(r2), r2), T4, "R")       # kitchen + room 2 | corridor 2 (into corridor)
+pwall((mx(k2), k2), (FX, k2), T4, "C")           # kitchen | room 2
+pwall((SX, yf), (SX, yf - 10.0), T4, "L")        # staff room | corridor 2  (L of downward = +x side)
+pwall((W4, wy2), (SX, wy2), T4, "C")             # staff room | washroom + corridor 2
+pwall((wx2, wy1), (wx2, wy2), T4, "C")           # washroom | stair / corridor 2
+pwall((W4, SHOP_D), (x[2], SHOP_D), T4, "L")     # shop 1 | washroom
+pwall((x[5], SHOP_D), (x[8], SHOP_D), T4, "L")   # office + shop 2 | kitchen / corridor 2
+# basin on the back of the office wall, next to the kitchen wall (in corridor 2)
+bx2 = x[5] - 4/12                    # basin on the kitchen wall face, at the back of the office wall
+line((bx2, SHOP_D + 0.3), (bx2 - 1.4, SHOP_D + 0.3), (bx2 - 1.4, SHOP_D + 1.9), (bx2, SHOP_D + 1.9))
+label("WB", bx2 - 0.7, SHOP_D + 1.1, 0.3)
+# corridor 2: area between staff room, washroom, kitchen/room 2 and hall 1
+poly = [(wx2, SHOP_D), (mx(k1), k1), (hx2, yf), (SX, yf), (SX, wy2), (wx2, wy2)]
+area = abs(sum(poly[i][0]*poly[i-1][1] - poly[i-1][0]*poly[i][1] for i in range(len(poly)))) / 2
+cxx = (SX + T4 + mx(wy2 + 4) - T4) / 2
+label("CORRIDOR 2", cxx, (wy2 + yf) / 2 + 0.6, 0.3)
+label(f"{fi(mx(wy2) - SX)} wide", cxx, (wy2 + yf) / 2 - 0.1, 0.22)
+label(f"{area:.0f} sq ft", cxx, (wy2 + yf) / 2 - 0.6, 0.22)
+print("corridor 2 width at staff room:", fi(mx(wy2) - SX), "-", fi(hx2 - SX), " area:", round(area, 1))
+doc.saveas("New-Ground-Floor.dxf")
+print("front row x:", [round(v, 4) for v in x])

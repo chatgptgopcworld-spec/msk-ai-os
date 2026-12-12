@@ -1,0 +1,239 @@
+502	trend at bias
+504	levels at trend line
+506	zones
+508	entry
+509	Pro upgrade · patakaran sa salungatan
+510	Kung hindi magkasundo ang HTF at LTF, pullback ang tine-trade mo, hindi trend. Bawasan ang laki at target, o hintaying bumalik ang mababang frame sa direksyon ng mataas.
+511	3.2 · Bullish na istruktura
+512	Sa bullish na istruktura ng merkado, Bitcoin man o altcoin, sa mataas o mababang time frame, patuloy na gumagawa ang presyo ng <b class="up">higher highs (HH)</b> at <b class="up">higher lows (HL)</b>.
+515	ILUSTRASYON
+516	<b>Ang hagdang paakyat.</b> Bawat pullback ay humihinto sa ibabaw ng nauna, bawat rally ay lumalampas sa naunang high.
+517	<b>HH at HL</b> na iginuhit sa kamay sa 15-minutong chart.
+518	<b>Totoong halimbawa</b> ng bullish na istruktura sa daily chart.
+519	Paano ito gamitin
+520	Bumili malapit sa higher lows. Valid ang istruktura habang nananatili ang pinakabagong higher low sa <b>close</b> ng candle.
+521	3.3 · Bearish na istruktura
+522	Sa bearish na istruktura, sa anumang time frame at coin, patuloy na gumagawa ang presyo ng <b class="dn">lower highs (LH)</b> at <b class="dn">lower lows (LL)</b>.
+525	<b>Ang hagdang pababa.</b> Mas maagang ibinebenta ang bawat rally.
+526	<b>LH at LL</b> na iginuhit sa daily chart.
+527	<b>Totoong halimbawa:</b> distribution top na bumabagsak tungo sa downtrend.
+528	Pro upgrade · break of structure
+529	Nagdududa sa downtrend kapag nagsara ang presyo sa ibabaw ng huling lower high, at mas malakas ang pagbabago kung ang susunod na pullback ay gumawa ng higher low. Hindi reversal ang isang wick.
+530	3.4 · Momentum
+531	Sinusukat ng RSI ang bilis at laki ng mga kamakailang pagbabago ng presyo sa iskalang 0 hanggang 100. Tandaan ang dalawang zone.
+532	Oversold zone (OSZ) · mas mababa sa 30
+533	Matindi ang bentahan. Mas malamang ang bounce.
+534	Overbought zone (OBZ) · mas mataas sa 70
+535	Matindi ang bilihan. Mas malamang ang profit taking.
+537	oversold
+538	overbought
+539	<b>RSI na kinuwenta mula sa mga candle sa itaas</b> (14 period). Ang mababa sa 30 at mataas sa 70 ay nagmamarka ng sobrang unat na kondisyon.
+540	Ang HTF tip
+541	Mas makahulugan ang reading sa mas mataas na time frame kaysa sa mababa. Totoo ito sa RSI at sa lahat ng iba pang analysis.
+542	<b>Pinagsamang tanaw:</b> presyo, RSI malapit sa ibabang linya at QQE na nagiging berde sa daily chart.
+543	3.5 · Ang SK RSI rules
+544	<b>Oversold zone:</b> dumadampi ang RSI sa linya ng 30.
+545	RSI na gumagalaw sa pagitan ng dalawang zone nito.
+546	Ang mga patakaran ng kurso
+547	Ang coin sa oversold zone ay itinuturing na <b>buy zone</b>, Bitcoin man o altcoin.
+548	Bantayan lalo ang pagitan ng <b>RSI 30 at RSI 20</b>.
+549	<b>Bumili nang paunti-unti. Huwag kailanman bumili sa iisang presyo.</b>
+550	Magsimulang magbenta sa <b>overbought zone</b>.
+551	Bahagi
+552	RSI level
+553	Mula sa $100 na plano
+554	Kabuuan
+555	mas mababa pa
+556	Babala sa panganib · puwedeng manatiling oversold
+557	Sa malakas na downtrend, puwedeng manatili ang RSI sa ilalim ng 30 habang patuloy na bumabagsak ang presyo. Ang "oversold" ay kondisyon, hindi garantiya.
+558	Pro upgrade · tatlong pahintulot bago ang unang bahagi
+559	Nasa minarkahang HTF demand zone ang presyo.
+560	Hindi free fall ang HTF trend, o maliit na counter-trend trade ang plano.
+561	Nakasulat ang invalidation price, at itinakda ang laki para maliit at planadong halaga lang ang mawala kapag tinamaan ito.
+563	Ang QQE MOD ay ang histogram na ginagamit ng kurso para makita kung lumalakas ang presyon ng bili o benta.
+564	Berdeng bar
+565	Pabor sa mamimili ang momentum. Sa wika ng kurso: buying pressure.
+566	Pulang bar
+567	Pabor sa nagbebenta ang momentum. Sa wika ng kurso: selling pressure.
+568	Fact check · ano ang sinusukat ng QQE MOD
+569	Kinukuwenta ang QQE MOD mula sa <b>pinakinis na RSI</b> na may bands na parang volatility. Isa itong <b>momentum</b> indicator at hindi nito binabasa ang volume. Gamitin ito para sa momentum, at gamitin ang <b>volume bars</b> sa ilalim ng presyo para kumpirmahin ang totoong partisipasyon.
+570	<b>QQE MOD</b> sa pinakamababang panel: lumilitaw ang berdeng kumpol habang pumapaakyat ang momentum mula sa mahinang RSI.
+571	Galaw ng QQE
+572	Volume bars
+573	Pagbasa
+574	Lumalaking berde
+575	Tumataas
+576	May suporta ang galaw
+577	Kumukupas na berde
+578	Bumababa
+579	Nawawalan ng lakas ang pag-akyat; pag-isipang mag-take profit
+580	Lumalaking pula
+581	Kontrolado ng sellers
+582	Kumukupas na pula
+583	Napapagod ang bentahan; abangan ang base
+584	3.7 · Divergences
+585	Ang divergence ay maagang babala na nagbabago ang makina sa ilalim ng galaw.
+586	BEARISH DIVERGENCE
+587	PRESYO
+589	Higher high
+590	Lower high
+591	BULLISH DIVERGENCE
+592	Lower low
+593	Higher low
+594	Uri
+595	Presyo
+596	Babala ng
+597	<b class="dn">Bearish</b>
+598	Higher high (tuloy ang bullish na istruktura)
+599	Lower high (bumababa)
+600	Pagbaba
+601	<b class="up">Bullish</b>
+602	Lower low (bumabagsak pa ang presyo)
+603	Higher low (tumataas)
+604	Pag-akyat
+605	Sketch ng <b>bearish divergence</b>: umaakyat ang presyo habang bumababa ang momentum.
+606	Sketch ng <b>bullish divergence</b>: bumababa ang presyo habang umaangat ang momentum.
+607	Pro upgrade · hintayin ang trigger
+608	Puwedeng maulit nang ilang beses ang divergence bago lumiko ang presyo. Kumilos lang kapag kinumpirma ng istruktura: pagbasag sa huling lower high para sa long, o sa huling higher low para sa short.
+609	Istruktura ng Merkado: checkpoint
+610	Minamarkahan ko ang HH/HL o LH/LL sa 1D bago ang lahat.
+611	Nababasa ko ang OSZ at OBZ nang walang pag-aalinlangan.
+612	Hindi ako bumibili sa iisang order.
+613	Nakikilala ko ang dalawang uri ng divergence.
+614	Aling time frames ang HTF sa kursong ito?
+615	Ilarawan ang bullish na istruktura ng merkado.
+616	Saan nagsisimula ang oversold at overbought zones?
+617	Gumawa ng higher high ang presyo, lower high ang RSI. Ano ito?
+618	Ano ang sinusukat ng QQE MOD?
+619	Module 04 · Supply &amp; Demand
+620	Module kuwatro (VVIP) · Technical analysis, bahagi 2
+621	Supply &amp;<br>Demand
+622	Gumagalaw ang presyo dahil nauubusan ang isang panig. Hanapin kung saan iyon nangyayari, at malalaman mo kung saan maghihintay.
+623	Support at resistance bilang demand at supply zones
+624	Paano pinapaikot ng whales at market makers ang isang range
+625	Ranges, paulit-ulit na test at confluence
+626	S/R flips, re-tests at ang fair value gap
+627	"Nagte-trade tayo sa pagitan ng mga range."
+628	4.1 · Ang pangunahing batas
+629	Kapag tumaas ang demand sa isang coin habang lumiliit ang supply, tumataas ang presyo nito.
+630	Demand zone = support
+631	Kung saan <b>tumatalbog</b> ang coin. Paulit-ulit na pumapasok dito ang buyers.
+632	Supply zone = resistance
+633	Kung saan <b>tinatanggihan</b> ang coin. Paulit-ulit na pumapasok dito ang sellers.
+634	DEMAND ZONE · SUPPORT
+635	SUPPLY ZONE · RESISTANCE
+636	<b>Ang ibabang band</b> ay demand (tumatalbog ang presyo). <b>Ang itaas na band</b> ay supply (tinatanggihan ang presyo).
+637	<b>Range sa pagitan ng dalawang linya</b>, iginuhit sa kamay sa ETH 4H chart.
+638	Pro upgrade · gumuhit ng zone, hindi manipis na linya
+639	Markahan ang bawat level bilang band na sumasaklaw sa mga wick at close ng mga turning point. Bihirang lumiko ang presyo sa iisang eksaktong numero.
+640	4.2 · Ang mga manlalaro
+641	Kailangan ng malalaking kalahok ang liquidity. Ibinibigay ito ng range, paulit-ulit.
+642	Akumulasyon
+643	bumili sa demand
+644	Pump
+645	gumagawa ng bagong high ang presyo
+646	Distribusyon
+647	mag-take profit malapit sa supply
+648	Bagsak
+649	balik sa demand
+650	Ulitin
+651	cycle ulit
+652	Halimbawang solusyon
+653	Ipagpalagay na puwedeng mag-trade ang presyo sa <b>$2, $4, $6, $8 o $10</b>. Pinipili ng makers na bumili sa <b>$2</b>, ang demand zone. Itinutulak ng pera nila ang presyo sa bagong highs. Habang papalapit sa <b>$10</b>, nagsisimula silang mag-take profit at bumabagsak ang presyo. Umuulit ang cycle.
+654	BILI
+655	$2 · demand
+656	hawak
+657	BENTA
+658	$10 · supply
+659	HAGDAN NG PRESYO
+660	Mag-trade kasama nila, hindi para sa kanila
+661	Gawi ng huling retail
+662	Gawing nakabatay sa zone
+663	Bumibili ng malaking berdeng candle malapit sa $10
+664	Naghihintay na bumalik ang presyo malapit sa $2
+665	Nagbebenta sa panic sa $2
+666	Nasa ilalim lang ng demand ang invalidation
+667	Walang target
+668	Ang target ay ang kabilang zone
+669	Babala sa panganib · pumapalya ang zones
+670	Kuwento lang ang "dinedepensahan ng whales ang level na ito" hangga't hindi pinapatunayan ng presyo. Bawat zone trade ay kailangan ng exit kung mabasag ang zone.
+671	4.3 · Ranges
+672	May ranges sa mababa at mataas na time frame. Humihina ang level na paulit-ulit na tine-test.
+673	Ang tuntunin ng kurso
+674	Kung tine-test ang support o resistance nang <b>higit sa 3 beses</b>, humihina na ito: tumataas ang tsansang <b>bumasag pataas o pababa</b> ang presyo at bumuo ng bagong range. Kung <b>kulang sa 3 test</b>, itinuturing pa ring malakas ang level.
+675	<b>Bullish na senaryo:</b> nananatili ang support, kinakain ang resistance hanggang mabasag ng presyo.
+676	<b>Paulit-ulit na test</b> sa dalawang gilid ng range.
+677	<b>Bearish na senaryo:</b> paulit-ulit na tine-test ang support, saka bumibigay.
+678	Sitwasyon
+679	Plano
+680	Ika-1 o ika-2 test
+681	Malamang manatili ang level
+682	I-trade ang bounce, stop sa labas ng zone
+683	Ika-3 test
+684	Nauubos na ang orders
+685	Mas maliit na laki, mas mabilis na kita
+686	Ika-4 test pataas
+687	Mataas ang panganib ng break
+688	Itigil ang pagsalungat; ihanda ang break at re-test
+689	Tip
+690	Palagi tayong nagte-trade sa pagitan ng mga range.
+691	Sa halimbawa sa itaas, ang trading range ay $2 hanggang $10.
+692	4.4 · Confluence
+693	Sa kurso, tinatawag na confluence ang trading na nangyayari sa pagitan ng mga lugar ng range, kung saan nagkukumpol ang levels at aktibidad.
+694	<b>Horizontal levels</b> sa ETH 12H: paulit-ulit na tumutugon ang presyo sa parehong lugar.
+695	Magsimula sa 12H
+696	Iguhit lang ang levels na halata mula sa malayo.
+697	Bumaba sa 4H
+698	Idagdag ang zones na nasa loob ng 12H na istruktura.
+699	Tapusin sa 1H
+700	Pinuhin ang entry area. Burahin ang anumang nagdadagdag ng ingay.
+701	<b>Helper indicator:</b> puwedeng gamitin ng mga baguhan ang community auto-support/resistance script (tinatawag ng kurso na <b>Auto-Support jamc</b>) bilang gabay.
+702	Pro upgrade · ang confluence ay magkakahiwalay na dahilan
+703	Ang horizontal level, trend line at kondisyon ng RSI ay tatlong dahilan. Ang tatlong momentum oscillator na nagkakasundo ay iisang dahilan na inulit nang tatlong beses.
+704	4.5 · Ang flip
+705	Matapos ang tunay na break-out, nagiging bagong support ang lumang resistance. Sa breakdown, nagiging bagong resistance ang lumang support.
+706	nagiging support ang resistance
+707	tanggi
+708	re-test
+709	break-out
+710	<b>Bullish na S/R flip.</b> Tinanggihan, tinanggihan, nabasag, ni-re-test, nagpatuloy.
+711	<b>Bullish</b> na flip at break-out.
+712	<b>Bearish</b> na flip: nawala ang support, saka ibinenta sa re-test.
+713	Dalawang paraan ng pagpasok, walang ikatlo
+714	Alinman sa <b>maghintay na bumili sa support</b>, o <b>maghintay at bilhin ang break-out sa re-test</b>. Wala sa listahan ang paghabol sa break-out candle.
+715	Pro upgrade · ano ang itinuturing na break
+716	Isang candle <b>close</b> lampas sa zone sa trading time frame mo, mas mabuti kung may volume na mas mataas sa average. Ang wick na tumagos sa linya ay kadalasang liquidity grab.
+717	4.6 · Inefficient candles
+718	Ang napakalaking pula o berdeng candle ay dumadaan sa mga presyo nang masyadong mabilis para sa normal na two-way trade. Tinatawag ito ng kurso na inefficient candles.
+719	FAIR VALUE GAP
+720	binalikan ang gap
+721	<b>Tatlong-candle na tanaw:</b> ang gap ay ang espasyo sa pagitan ng wick ng candle bago ang malaki at wick ng candle pagkatapos nito.
+722	<b>Fair value gaps</b> na binilugan sa ETH 12H chart, binalikan kalaunan.
+723	Ang ideya ng kurso
+724	Madalas bumalik ang presyo para <b>punan</b> ang mga inefficient na lugar na ito, kaya kapaki-pakinabang na target at posibleng reaction zone ang mga ito.
+725	Sinasabi ng orihinal na notes na <b>palagi</b> napupunan ang gap. Marami ang napupunan, pero ang ilan ay inaabot ng buwan at ang ilan ay hindi kailanman. Ituring ang FVG bilang <b>malamang na magnet</b>, hindi garantiyang nagbibigay-katwiran sa paghawak ng talong trade.
+726	Supply &amp; Demand: checkpoint
+727	Gumuguhit ako ng zones bilang bands mula sa HTF pababa.
+728	Binibilang ko kung ilang beses na-test ang isang level.
+729	Bumibili ako sa support o re-test, hindi sa pagsirit.
+730	Alam ko kung saan mali ang ideya ng zone ko.
+731	Ano ang demand zone?
+732	Ano ang ipinahihiwatig ng ika-apat na test ng support?
+733	Ano ang nangyayari sa resistance matapos ang tunay na break-out?
+734	Ano ang dalawang pinapayagang entry sa paligid ng break?
+735	Laging napupunan ba ang fair value gap?
+736	Module 05 · Trend Lines &amp; Levels
+737	Module singko
+738	Trend Lines &amp;<br>Level-to-Level
+739	Kaibigan mo ang trend, hanggang matapos ito. Ganito ito iguhit, at ganito mag-trade mula sa isang level patungo sa susunod.
+740	Pagguhit ng valid na trend lines
+741	Level-to-level trading
+742	Ang quarter method gamit ang Fibonacci tool
+743	Gawing trade plan ang iyong mapa
+744	"Kaibigan mo ang trend, hanggang matapos ito."
+745	5.1 · Trend lines
+746	Mag-zoom out hanggang halata ang direksyon. Saka pagdugtungin ang mga nirespeto na ng presyo.
+747	dampi 1
+748	dampi 2
+749	dampi 3
+750	basag

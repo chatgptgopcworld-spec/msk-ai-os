@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio404 · Dev Admin — Hunarmand Punjab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{
+  --green:#079560; --green-d:#06774d; --green-l:#e6f4ea; --ink:#1a1e1d; --body:#3c4852;
+  --amber:#ffc107; --red:#dc3545; --blue:#0d6efd; --slate:#64748b; --line:#e8edf1;
+  --bg:#f5f8fa; --card:#fff; --radius:14px; --shadow:0 2px 10px rgba(16,40,34,.06);
+  --shadow-lg:0 12px 34px rgba(16,40,34,.12);
+}
+*{box-sizing:border-box} html,body{margin:0;height:100%}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--body);background:var(--bg);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5{font-family:Jost,sans-serif;color:var(--ink);margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.hidden{display:none!important}
+.mono{font-variant-numeric:tabular-nums}
+
+/* ---------- Login ---------- */
+#login{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(1200px 600px at 20% -10%,#0b7f55 0%,#065c3d 45%,#043a27 100%);z-index:50}
+#login .card{background:#fff;border-radius:20px;padding:40px 36px;width:380px;box-shadow:var(--shadow-lg);text-align:center}
+#login .logo{width:58px;height:58px;border-radius:16px;background:var(--green);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;color:#fff;font-size:26px}
+#login h1{font-size:22px;font-weight:700} #login p{margin:6px 0 22px;font-size:13px;color:var(--slate)}
+.field{text-align:left;margin-bottom:14px}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:14px;background:#fff;transition:.15s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+.btn{border:none;border-radius:999px;padding:12px 22px;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:8px;transition:.15s}
+.btn-primary{background:var(--green);color:#fff} .btn-primary:hover{background:var(--green-d)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink)} .btn-ghost:hover{background:#f3f6f8}
+.btn-danger{background:#fff;border:1px solid var(--red);color:var(--red)} .btn-danger:hover{background:var(--red);color:#fff}
+.btn-sm{padding:7px 12px;font-size:12.5px}
+.btn-block{width:100%;justify-content:center}
+#login .hint{margin-top:16px;font-size:11.5px;color:var(--slate)}
+.err{color:var(--red);font-size:12.5px;min-height:16px;margin:2px 0 8px}
+
+/* ---------- Shell ---------- */
+#app{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
+.side{background:linear-gradient(180deg,#0a8056,#065c3d);color:#dff3ea;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:18px 14px}
+.side .brand{display:flex;align-items:center;gap:10px;padding:8px 8px 18px}
+.side .brand .mark{width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff}
+.side .brand b{font-family:Jost;font-size:17px;color:#fff;font-weight:700;line-height:1.1}
+.side .brand span{display:block;font-size:10.5px;color:#a9d9c6;font-weight:500;letter-spacing:.3px}
+.nav{display:flex;flex-direction:column;gap:3px;margin-top:6px}
+.nav a{display:flex;align-items:center;gap:12px;padding:11px 13px;border-radius:10px;color:#cdeadd;font-size:14px;font-weight:500;transition:.15s}
+.nav a i{width:18px;text-align:center;font-size:15px}
+.nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+.nav a.active{background:#fff;color:var(--green-d);font-weight:600}
+.side .foot{margin-top:auto;padding:10px 8px;font-size:11px;color:#a9d9c6}
+.side .foot .pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);padding:4px 9px;border-radius:999px;color:#eafff6;margin-bottom:8px}
+
+.main{min-width:0}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(245,248,250,.86);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;padding:16px 28px;border-bottom:1px solid var(--line)}
+.topbar h2{font-size:21px;font-weight:600}
+.topbar .sub{font-size:12.5px;color:var(--slate);margin-top:2px}
+.topbar .who{display:flex;align-items:center;gap:10px}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-family:Jost}
+.content{padding:24px 28px 60px}
+
+/* ---------- Cards / grid ---------- */
+.grid{display:grid;gap:18px}
+.kpis{grid-template-columns:repeat(5,1fr)}
+@media(max-width:1200px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.kpi{padding:18px 18px}
+.kpi .ico{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:12px}
+.kpi .val{font-family:Jost;font-size:27px;font-weight:700;color:var(--ink);line-height:1}
+.kpi .lbl{font-size:12.5px;color:var(--slate);margin-top:5px}
+.kpi .delta{font-size:11.5px;margin-top:7px;font-weight:600}
+.i-green{background:var(--green-l);color:var(--green)} .i-amber{background:#fff7e0;color:#b8860b}
+.i-blue{background:#e7f0ff;color:var(--blue)} .i-red{background:#fdeaec;color:var(--red)} .i-slate{background:#eef2f6;color:var(--slate)}
+
+.panel{padding:20px} .panel h3{font-size:16px;font-weight:600;margin-bottom:2px}
+.panel .ph{display:flex;align-items:center;justify-content:between;gap:12px;margin-bottom:14px}
+.row-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.muted{color:var(--slate);font-size:12.5px}
+
+/* ---------- Table ---------- */
+.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.search{flex:1;min-width:200px;position:relative}
+.search i{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--slate);font-size:13px}
+.search input{width:100%;padding:11px 12px 11px 34px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:13.5px;background:#fff}
+.search input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+select.filter{padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:13px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+thead th{text-align:left;padding:12px 14px;color:var(--slate);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid var(--line);background:#fafcfd}
+tbody td{padding:13px 14px;border-bottom:1px solid #f1f5f8;vertical-align:middle}
+tbody tr:hover{background:#fafdfb}
+tbody tr:last-child td{border-bottom:none}
+.cellname{font-weight:600;color:var(--ink)} .cellsub{font-size:11.5px;color:var(--slate)}
+.badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:600}
+.b-green{background:var(--green-l);color:var(--green-d)} .b-amber{background:#fff4d6;color:#9a7400}
+.b-red{background:#fdeaec;color:#b02a37} .b-slate{background:#eef2f6;color:var(--slate)} .b-blue{background:#e7f0ff;color:#0b5ed7}
+.rowacts{display:flex;gap:6px;justify-content:flex-end}
+.iconbtn{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--slate);display:inline-flex;align-items:center;justify-content:center;font-size:12.5px}
+.iconbtn:hover{border-color:var(--green);color:var(--green)}
+.iconbtn.del:hover{border-color:var(--red);color:var(--red)}
+.empty{text-align:center;padding:50px 20px;color:var(--slate)}
+.empty i{font-size:34px;color:#cfd9e0;margin-bottom:10px;display:block}
+
+/* course cards */
+.courses{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1100px){.courses{grid-template-columns:repeat(2,1fr)}}
+.coursecard{padding:16px}
+.coursecard .top{display:flex;align-items:flex-start;justify-content:space-between}
+.coursecard .thumb{width:46px;height:46px;border-radius:12px;background:var(--green-l);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:19px}
+.coursecard h4{font-size:15px;margin:12px 0 4px}
+.coursecard .meta{display:flex;gap:14px;font-size:12px;color:var(--slate);margin:8px 0 12px}
+.coursecard .meta b{color:var(--ink)}
+
+/* ---------- Modal / drawer ---------- */
+.overlay{position:fixed;inset:0;background:rgba(16,30,25,.45);backdrop-filter:blur(2px);display:flex;align-items:center;justify-content:center;z-index:60;padding:20px}
+.modal{background:#fff;border-radius:18px;width:560px;max-width:100%;max-height:90vh;overflow:auto;box-shadow:var(--shadow-lg)}
+.modal .mh{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff}
+.modal .mh h3{font-size:17px} .modal .mb{padding:20px 22px} .modal .mf{padding:16px 22px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:10px;position:sticky;bottom:0;background:#fff}
+.x{width:32px;height:32px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--slate)}
+.form2{display:grid;grid-template-columns:1fr 1fr;gap:14px} .form2 .full{grid-column:1/-1}
+.drawer{position:fixed;top:0;right:0;height:100vh;width:460px;max-width:100%;background:#fff;box-shadow:-10px 0 40px rgba(0,0,0,.14);z-index:60;overflow:auto;transform:translateX(0)}
+.drawer .mh{position:sticky;top:0}
+.kv{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed #eef2f5;font-size:13.5px}
+.kv .k{color:var(--slate)} .kv .v{font-weight:600;color:var(--ink);text-align:right}
+.section-title{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--slate);font-weight:600;margin:18px 0 6px}
+
+/* toast */
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:13.5px;box-shadow:var(--shadow-lg);opacity:0;transition:.25s;z-index:80;display:flex;align-items:center;gap:9px}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toast.ok i{color:#5ee0a4} #toast.warn i{color:var(--amber)} #toast.bad i{color:#ff7b86}
+
+/* charts */
+.chartwrap{display:flex;align-items:flex-end;gap:12px;height:170px;padding:8px 4px 0}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end}
+.bar .fill{width:100%;max-width:38px;border-radius:7px 7px 3px 3px;background:linear-gradient(180deg,#0ca36a,#079560);transition:height .5s}
+.bar small{font-size:10.5px;color:var(--slate);text-align:center;line-height:1.2}
+.donut{width:150px;height:150px}
+.legend{display:flex;flex-direction:column;gap:9px;font-size:13px}
+.legend span{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:middle}
+.flex{display:flex} .between{justify-content:space-between} .center{align-items:center} .gap{gap:16px} .wrap{flex-wrap:wrap}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:18px} @media(max-width:1050px){.two{grid-template-columns:1fr}}
+.toplink{font-size:12.5px;color:var(--green);font-weight:600}
+.settingrow{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)}
+.settingrow:last-child{border-bottom:none}
+.settingrow .d{font-size:12.5px;color:var(--slate);margin-top:3px;max-width:520px}
+
+/* ---------- workspace switch ---------- */
+.wsswitch{display:flex;gap:4px;background:rgba(255,255,255,.1);padding:4px;border-radius:11px;margin:0 2px 14px}
+.wsbtn{flex:1;border:none;background:transparent;color:#cdeadd;font-size:11px;font-weight:600;padding:8px 6px;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:5px;transition:.15s}
+.wsbtn:hover{color:#fff} .wsbtn.on{background:#fff;color:var(--green-d)}
+.wschoose{display:flex;flex-direction:column;gap:10px}
+/* repeater rows */
+.rep-row{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.rep-row input,.rep-row select{flex:1;padding:9px 11px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:13px;min-width:0;background:#fff}
+.rep-row select{flex:0 0 118px}
+.rep-row input:focus,.rep-row select:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+/* homepage sections */
+.seccard{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;background:#fcfdfe}
+.sechead{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.sechead .drag{width:24px;height:24px;border-radius:7px;background:var(--green-l);color:var(--green-d);display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;font-family:Jost}
+.seccard textarea{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:13px;resize:vertical}
+.seccard textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+.iconbtn:disabled{opacity:.4;cursor:default}
+/* toggle switch */
+.switch{position:relative;display:inline-block;width:40px;height:22px;flex:0 0 auto}
+.switch input{display:none}
+.switch span{position:absolute;inset:0;background:#cbd5e1;border-radius:999px;transition:.2s;cursor:pointer}
+.switch span:before{content:"";position:absolute;width:16px;height:16px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+.switch input:checked+span{background:var(--green)} .switch input:checked+span:before{transform:translateX(18px)}
+/* footer column blocks */
+.colblock{border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px;background:#fcfdfe}
+.colLinks{margin-bottom:6px}
+.k4{grid-template-columns:repeat(4,1fr)} @media(max-width:1200px){.k4{grid-template-columns:repeat(2,1fr)}}
+/* ---------- premium selects (all dropdowns) ---------- */
+select,select.filter,.field select,.rep-row select{-webkit-appearance:none;-moz-appearance:none;appearance:none;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231a1e1d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/12px 8px;
+  border:1px solid #dfe5ea;border-radius:10px;padding:11px 42px 11px 14px;font:inherit;font-size:13.5px;color:var(--ink);cursor:pointer;min-height:42px;transition:border-color .15s,box-shadow .15s}
+select:hover{border-color:#c5d0d8}
+select:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+/* ---------- custom dropdown component ---------- */
+.cs{position:relative;display:inline-block;min-width:150px;vertical-align:middle}
+.field .cs{display:block;width:100%}
+.rep-row .cs{flex:0 0 130px;min-width:0}
+.cs-native{position:absolute!important;opacity:0!important;pointer-events:none!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;border:0!important}
+.cs-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid #dfe5ea;border-radius:10px;padding:0 14px;min-height:42px;font:inherit;font-size:13.5px;color:var(--ink);text-align:left;transition:border-color .15s,box-shadow .15s}
+.cs-btn:hover{border-color:#c5d0d8}
+.cs-btn:focus-visible{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+.cs-btn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cs-btn i{font-size:11px;color:var(--ink);transition:transform .2s;flex:0 0 auto}
+.cs.open .cs-btn{border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+.cs.open .cs-btn i{transform:rotate(180deg)}
+.cs-menu{position:fixed;z-index:100;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 44px rgba(16,40,34,.16),0 2px 6px rgba(16,40,34,.06);padding:6px;max-height:280px;overflow:auto;animation:csin .14s ease-out}
+@keyframes csin{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.cs-opt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:8px;font-size:13.5px;color:var(--ink);cursor:pointer;white-space:nowrap}
+.cs-opt:hover,.cs-opt.hi{background:#f2f7f5}
+.cs-opt.sel{color:var(--green-d);font-weight:600;background:var(--green-l)}
+.cs-opt .fa-check{font-size:11px}
+/* ---------- live preview ---------- */
+.pv{display:flex;flex-direction:column;gap:10px}
+.pvbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pvdev{display:flex;gap:4px;background:#eef2f6;padding:4px;border-radius:11px}
+.pvbtn{border:none;background:transparent;padding:8px 12px;border-radius:8px;font-size:12.5px;font-weight:600;color:var(--slate);display:flex;align-items:center;gap:6px;transition:.15s}
+.pvbtn:hover{color:var(--ink)} .pvbtn.on{background:#fff;color:var(--green-d);box-shadow:var(--shadow)}
+.pvw{width:80px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:13px}
+.pvstage{background:repeating-conic-gradient(#eef2f5 0% 25%,#f7f9fb 0% 50%) 50%/22px 22px;border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;justify-content:center;overflow:hidden;min-height:220px}
+.pvframe{position:relative;overflow:hidden;border-radius:12px;box-shadow:0 14px 40px rgba(16,40,34,.2);background:#fff;transition:width .25s,height .25s;outline:6px solid #1a1e1d;outline-offset:0}
+.pvframe.desk{outline:1px solid var(--line);border-radius:10px}
+.pviframe{border:0;position:absolute;top:0;left:0;transform-origin:0 0;background:#fff}
+.pvinfo{text-align:center;font-size:12px}
+.edsplit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.edsplit .pvside{position:sticky;top:88px}
+@media(max-width:1100px){.edsplit{grid-template-columns:1fr}.edsplit .pvside{position:static}}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+  <div class="card">
+    <div class="logo"><i class="fa-solid fa-shield-halved"></i></div>
+    <h1>Dev Admin</h1>
+    <p>Hunarmand Punjab · Studio404 control panel</p>
+    <form id="loginForm">
+      <div class="field"><label>Email</label><input id="lemail" type="text" value="admin@studio404.dev" autocomplete="off"></div>
+      <div class="field"><label>Password</label><input id="lpass" type="password" value="" placeholder="••••••••"></div>
+      <div class="err" id="lerr"></div>
+      <label style="display:block;text-align:left;font-size:12px;font-weight:600;color:var(--ink);margin-bottom:8px">Choose portal</label>
+      <div class="wschoose">
+        <button class="btn btn-primary btn-block" type="submit"><i class="fa-solid fa-users"></i> Student Database</button>
+        <button class="btn btn-ghost btn-block" type="button" onclick="signIn('website')"><i class="fa-solid fa-globe"></i> Website Content</button>
+      </div>
+    </form>
+    <div class="hint">Demo admin · password <b>admin123</b> · pick a portal · data stays in your browser</div>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="app" class="hidden">
+  <aside class="side">
+    <div class="brand"><div class="mark"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div><b>Hunarmand</b><span id="wsLabel">DEV ADMIN · STUDIO404</span></div></div>
+    <div class="wsswitch" id="wsSwitch"></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="foot">
+      <div class="pill"><i class="fa-solid fa-database"></i> Local DB</div>
+      <div>Display-only demo backend.<br>No live/production data.</div>
+    </div>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div><h2 id="ptitle">Dashboard</h2><div class="sub" id="psub">Overview of the platform</div></div>
+      <div class="who">
+        <button class="btn btn-ghost btn-sm" onclick="openPortal()"><i class="fa-solid fa-arrow-up-right-from-square"></i> View site</button>
+        <div class="avatar">A</div>
+        <button class="btn btn-ghost btn-sm" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i></button>
+      </div>
+    </div>
+    <div class="content" id="view"></div>
+  </div>
+</div>
+
+<div id="modalHost"></div>
+<div id="toast"><i class="fa-solid fa-circle-check"></i><span></span></div>
+
+<script>
+/* ============ DB ============ */
+const KEY='s4w_admin_db';
+const COURSE_SEED=["Amazon Virtual Assistant","Full Stack Digital Marketing & AI","Shopify & Daraz Business","Full Stack Graphic Designing & AI","UI/UX Designing for Web & App","WordPress Website Development","React & Node.js Full Stack Development","MERN Stack Web Development","PHP Laravel Web Development","Artificial Intelligence (AI)","National Cyber Security"];
+const CITIES=["Lahore","Faisalabad","Multan","Rawalpindi","Gujranwala","Sialkot","Sargodha","Bahawalpur"];
+const FNAMES=["Ahmed","Bilal","Hamza","Usman","Fatima","Ayesha","Zainab","Hassan","Ali","Sana","Maryam","Owais","Noor","Hira","Saad","Iqra"];
+const LNAMES=["Khan","Malik","Butt","Raza","Siddiqui","Chaudhry","Sheikh","Qureshi","Javed","Nawaz"];
+const rand=(a)=>a[Math.floor(Math.random()*a.length)];
+const pad=(n,l)=>String(n).padStart(l,'0');
+function uid(p){return p+'-'+Math.random().toString(36).slice(2,8)}
+function nowISO(){return new Date().toISOString()}
+
+function seed(){
+  const courses=COURSE_SEED.map((t,i)=>({id:'c'+(i+1),title:t,instructor:'Hunarmand Punjab',rating:4.9,price:0,processingFee:3250,status:'active',enrolled:40+Math.floor(Math.random()*260)}));
+  const candidates=[], challans=[], complaints=[];
+  const feeStates=['Paid','Paid','Paid','Pending','Pending'];
+  const admStates=['Accepted','Accepted','Accepted','Pending'];
+  for(let i=1;i<=14;i++){
+    const fn=rand(FNAMES), ln=rand(LNAMES);
+    const picks=[rand(COURSE_SEED)]; if(Math.random()>.5){let s=rand(COURSE_SEED);if(s!==picks[0])picks.push(s);}
+    const score=60+Math.floor(Math.random()*39);
+    const fee=rand(feeStates);
+    const cid='cand'+pad(i,3);
+    const roll='HM-B4-S2-2026-'+pad(140000+Math.floor(Math.random()*9999),6);
+    const psid='2672003'+pad(Math.floor(Math.random()*99999999),8);
+    candidates.push({id:cid,rollNumber:roll,fullName:fn+' '+ln,fatherName:rand(FNAMES)+' '+ln,
+      email:(fn+'.'+ln+i).toLowerCase()+'@example.com',mobile:'03'+pad(Math.floor(Math.random()*999999999),9).slice(0,2)+'-'+pad(Math.floor(Math.random()*9999999),7),
+      cnic:'3520'+Math.floor(Math.random()*9)+'-'+pad(Math.floor(Math.random()*9999999),7)+'-'+Math.floor(Math.random()*9),
+      dob:(1996+Math.floor(Math.random()*8))+'-0'+(1+Math.floor(Math.random()*8))+'-1'+Math.floor(Math.random()*9),
+      gender:Math.random()>.4?'Male':'Female',qualification:rand(['Matric','Intermediate','Bachelor','Master']),
+      city:rand(CITIES),address:'House '+(1+Math.floor(Math.random()*400))+', '+rand(CITIES),
+      courses:picks,testScore:score,testPassed:score>=50,admissionStatus:rand(admStates),
+      feeStatus:fee,psid:psid,createdAt:nowISO()});
+    challans.push({id:'ch'+pad(i,3),candidateId:cid,psid:psid,amount:3250,status:fee,createdAt:nowISO(),dueDate:'2026-11-16'});
+  }
+  const cats=['Courses Related','Challan Related','LMS Related','Scholarship Form Related','Candidate Portal Related'];
+  for(let i=1;i<=6;i++){const c=rand(candidates);
+    complaints.push({id:'HPCP-'+pad(i,4),candidateId:c.id,candidate:c.fullName,dept:rand(['Support','Technical','Other']),category:rand(cats),
+      subject:rand(['Course change request','Challan not updated','LMS access issue','Name correction','Payment confirmation']),
+      message:'Sample complaint message for demo purposes. No real data.',status:rand(['Pending','Pending','Resolved']),createdAt:nowISO(),replies:[]});
+  }
+  return {settings:{siteName:'Hunarmand Punjab',processingFee:3250,lastDate:'2026-11-16',uan:'03-111-133-053',currency:'PKR',brand:'#079560'},
+    courses,candidates,challans,complaints,activeCandidate:candidates[0].id,site:seedSite()};
+}
+function seedSite(){const t=nowISO();return {
+  header:{logoText:'Hunarmand Punjab',tagline:'Skills for the youth of Punjab',
+    nav:[{label:'Home',href:'/'},{label:'Courses',href:'/courses'},{label:'Laptop Rewards',href:'/laptop-rewards'},{label:'Solar Rewards',href:'/solar-rewards'},{label:'Scholarship Card',href:'/scholarship-card'},{label:'About Us',href:'/about'},{label:'Help Desk',href:'/help-desk'}],
+    ctas:[{label:'Candidate Portal',href:'/login',style:'ghost'},{label:'Apply Now',href:'/apply',style:'primary'}]},
+  hero:{badge:'Admissions Open 2026',title:'Free IT Skills Training for the Youth of Punjab',
+    subtitle:'Learn in-demand tech skills, earn a certificate, and get rewarded with laptops and solar systems.',ctaLabel:'Apply Now',ctaHref:'/apply'},
+  homepage:[
+    {id:'h1',key:'stats',title:'Impact Stats',body:'50,000+ Trained | 11 Courses | 100% Free | 36 Districts',enabled:true},
+    {id:'h2',key:'courses',title:'Featured Courses',body:'Pick from 11 market-ready programmes taught by industry experts.',enabled:true},
+    {id:'h3',key:'rewards',title:'Rewards',body:'Score above 85% to win a laptop or a solar system.',enabled:true},
+    {id:'h4',key:'steps',title:'How to Apply',body:'Register | Take the test | Get admission | Start learning',enabled:true},
+    {id:'h5',key:'faq',title:'FAQ',body:'Is it free? Yes, only a refundable processing fee applies.',enabled:true}],
+  footer:{about:'Hunarmand Punjab is a skills programme providing free IT training to the youth of Punjab.',
+    columns:[{title:'Quick Links',links:[{label:'Home',href:'/'},{label:'Courses',href:'/courses'},{label:'About Us',href:'/about'}]},
+      {title:'Programs',links:[{label:'Laptop Rewards',href:'/laptop-rewards'},{label:'Solar Rewards',href:'/solar-rewards'},{label:'Scholarship Card',href:'/scholarship-card'}]}],
+    contact:{address:'Lahore, Punjab',phone:'03-111-133-053',email:'info@example.com'},
+    socials:[{icon:'fa-facebook-f',href:'#'},{icon:'fa-instagram',href:'#'},{icon:'fa-youtube',href:'#'},{icon:'fa-linkedin-in',href:'#'}],
+    copyright:'© 2026 Hunarmand Punjab. All rights reserved.'},
+  pages:[['Home','/','Published'],['Courses','/courses','Published'],['Laptop Rewards','/laptop-rewards','Published'],['Solar Rewards','/solar-rewards','Published'],['Scholarship Card','/scholarship-card','Published'],['About Us','/about','Published'],['Help Desk','/help-desk','Draft']]
+    .map(([title,slug,status],i)=>({id:'p'+(i+1),title,slug,status,metaTitle:title+' | Hunarmand Punjab',metaDesc:'',body:title+' page content.',updatedAt:t}))
+};}
+let DB=load();
+/* Lite copy: applications submitted on the website (s4w_lite_apps) become Pending candidates here.
+   Roll numbers are a separate series from application numbers and are allotted ONLY on enrollment
+   (Admission = Accepted AND Fee = Paid), in order, as HMR-YYYY-NNNNN. A roll number is never reused. */
+function isEnrolled(c){return c.admissionStatus==='Accepted'&&c.feeStatus==='Paid';}
+function importLiteApps(){let list=[];try{list=JSON.parse(localStorage.getItem('s4w_lite_apps'))||[];}catch(e){}
+  list.forEach(a=>{if(!a.appNo||DB.candidates.some(c=>c.appNo===a.appNo))return;const cid=uid('cand');const psid='2672003'+pad(Math.floor(Math.random()*99999999),8);
+    DB.candidates.push({id:cid,appNo:a.appNo,rollNumber:'',fullName:a.fullName||'',fatherName:a.fatherName||'',email:a.email||'',mobile:a.mobile||'',cnic:a.cnic||'',
+      dob:a.dob||'',gender:a.gender||'',qualification:a.qualification||'',city:a.city||'',address:a.address||'',courses:a.course?[a.course]:[],
+      testScore:0,testPassed:false,admissionStatus:'Pending',feeStatus:'Pending',psid:psid,registrationSource:'Online',createdAt:a.createdAt||nowISO()});
+    DB.challans.push({id:uid('ch'),candidateId:cid,psid:psid,amount:DB.settings.processingFee,status:'Pending',createdAt:nowISO(),dueDate:DB.settings.lastDate});});}
+function allotRolls(){
+  if(!DB.rollSystem){DB.rollSystem={prefix:'HMR-'+new Date().getFullYear()+'-',seq:0};DB.candidates.forEach(c=>c.rollNumber='');}
+  DB.candidates.slice().sort((a,b)=>String(a.createdAt).localeCompare(String(b.createdAt))).forEach(c=>{
+    if(isEnrolled(c)&&!c.rollNumber){DB.rollSystem.seq++;c.rollNumber=DB.rollSystem.prefix+String(DB.rollSystem.seq).padStart(5,'0');}});}
+function load(){try{const r=localStorage.getItem(KEY);if(r){const p=JSON.parse(r);if(!p.site)p.site=seedSite();return p;}}catch(e){} const s=seed();localStorage.setItem(KEY,JSON.stringify(s));return s;}
+function save(){allotRolls();localStorage.setItem(KEY,JSON.stringify(DB));}
+function money(n){return (DB.settings.currency||'PKR')+' '+Number(n||0).toLocaleString();}
+
+/* ============ helpers ============ */
+const $=(s,r=document)=>r.querySelector(s); const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function toast(msg,kind='ok'){const t=$('#toast');t.className='show '+kind;t.querySelector('span').textContent=msg;
+  t.querySelector('i').className='fa-solid '+(kind==='bad'?'fa-circle-exclamation':kind==='warn'?'fa-triangle-exclamation':'fa-circle-check');
+  clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.className='',2200);}
+function badgeFee(s){return s==='Paid'?'<span class="badge b-green"><i class="fa-solid fa-check"></i> Paid</span>':'<span class="badge b-amber"><i class="fa-solid fa-clock"></i> Pending</span>'}
+function badgeAdm(s){return s==='Accepted'?'<span class="badge b-green">Accepted</span>':'<span class="badge b-slate">Pending</span>'}
+function badgeStat(s){return s==='Resolved'?'<span class="badge b-green">Resolved</span>':'<span class="badge b-amber">Pending</span>'}
+function initials(n){return (n||'?').split(' ').map(x=>x[0]).slice(0,2).join('').toUpperCase()}
+
+/* ============ auth ============ */
+const WORKSPACES={
+  students:{label:'Student Database',short:'Students',icon:'fa-users',
+    nav:[['dashboard','fa-gauge-high','Dashboard'],['candidates','fa-users','Candidates'],['courses','fa-book-open','Courses'],['fees','fa-file-invoice-dollar','Fees & Challans'],['complaints','fa-headset','Complaints'],['settings','fa-gear','Settings']]},
+  website:{label:'Website Content',short:'Website',icon:'fa-globe',
+    nav:[['site','fa-table-columns','Overview'],['preview','fa-display','Live Preview'],['header','fa-heading','Header & Nav'],['homepage','fa-house','Homepage'],['pages','fa-file-lines','Pages'],['footer','fa-grip-lines','Footer']]}
+};
+let WORKSPACE=sessionStorage.getItem('s4w_ws')||'students';
+$('#loginForm').addEventListener('submit',e=>{e.preventDefault();signIn('students');});
+function signIn(ws){if($('#lpass').value==='admin123'){sessionStorage.setItem('s4w_admin_auth','1');showApp(ws);}
+  else $('#lerr').textContent='Wrong password. Use admin123 for this demo.';}
+function showApp(ws){WORKSPACE=WORKSPACES[ws]?ws:'students';sessionStorage.setItem('s4w_ws',WORKSPACE);
+  $('#login').classList.add('hidden');$('#app').classList.remove('hidden');buildNav();route(WORKSPACES[WORKSPACE].nav[0][0]);}
+function buildNav(){const w=WORKSPACES[WORKSPACE];$('#wsLabel').textContent=w.label.toUpperCase();
+  $('#wsSwitch').innerHTML=Object.entries(WORKSPACES).map(([k,v])=>`<button class="wsbtn ${k===WORKSPACE?'on':''}" onclick="showApp('${k}')"><i class="fa-solid ${v.icon}"></i> ${v.short}</button>`).join('');
+  $('#nav').innerHTML=w.nav.map(([r,ic,lb])=>`<a data-route="${r}"><i class="fa-solid ${ic}"></i> ${esc(lb)}</a>`).join('');}
+function logout(){sessionStorage.removeItem('s4w_admin_auth');location.reload();}
+function openPortal(){window.open(WORKSPACE==='website'?'/':'/admission-result?demo=1','_blank');}
+
+/* ============ router ============ */
+const META={dashboard:['Dashboard','Overview of the platform'],candidates:['Candidates','Manage applicants & records'],
+  courses:['Courses','Catalogue & enrolments'],fees:['Fees & Challans','Payments & processing fees'],
+  complaints:['Complaints','Support tickets & queries'],settings:['Settings','Site config & data management'],
+  site:['Website Overview','All website content at a glance'],preview:['Live Preview','See changes on desktop, tablet & mobile'],
+  header:['Header & Navigation','Logo, menu & top buttons'],homepage:['Homepage','Hero & landing sections'],
+  pages:['Pages','All website pages'],footer:['Footer','Columns, contact & social links']};
+const RENDER={dashboard:renderDashboard,candidates:renderCandidates,courses:renderCourses,fees:renderFees,complaints:renderComplaints,settings:renderSettings,
+  site:renderSiteOverview,preview:renderPreview,header:renderHeader,homepage:renderHomepage,pages:renderPages,footer:renderFooter};
+function route(r){$$('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===r));
+  const m=META[r]||['',''];$('#ptitle').textContent=m[0];$('#psub').textContent=m[1];
+  __collect=null;(RENDER[r]||function(){})();window.scrollTo(0,0);}
+$('#nav').addEventListener('click',e=>{const a=e.target.closest('a');if(a){route(a.dataset.route);}});
+
+/* ============ DASHBOARD ============ */
+function renderDashboard(){
+  const c=DB.candidates, ch=DB.challans;
+  const paid=ch.filter(x=>x.status==='Paid'), pend=ch.filter(x=>x.status==='Pending');
+  const collected=paid.reduce((s,x)=>s+x.amount,0), pendingAmt=pend.reduce((s,x)=>s+x.amount,0);
+  const openC=DB.complaints.filter(x=>x.status==='Pending').length;
+  // enrol per course (top 6)
+  const counts={}; c.forEach(x=>x.courses.forEach(t=>counts[t]=(counts[t]||0)+1));
+  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,6); const mx=Math.max(1,...top.map(t=>t[1]));
+  const kpi=(ico,cls,val,lbl,delta)=>`<div class="card kpi"><div class="ico ${cls}"><i class="fa-solid ${ico}"></i></div>
+    <div class="val mono">${val}</div><div class="lbl">${lbl}</div>${delta?`<div class="delta" style="color:var(--green)">${delta}</div>`:''}</div>`;
+  const recent=c.slice(-5).reverse();
+  $('#view').innerHTML=`
+  <div class="grid kpis" style="margin-bottom:18px">
+    ${kpi('fa-users','i-green',c.length,'Total Candidates','<i class=\"fa-solid fa-arrow-up\"></i> live demo')}
+    ${kpi('fa-circle-check','i-blue',paid.length,'Fees Paid')}
+    ${kpi('fa-clock','i-amber',pend.length,'Fees Pending')}
+    ${kpi('fa-book-open','i-slate',DB.courses.length,'Courses')}
+    ${kpi('fa-headset','i-red',openC,'Open Complaints')}
+  </div>
+  <div class="two">
+    <div class="card panel">
+      <div class="row-head"><div><h3>Enrolments by course</h3><div class="muted">Top programmes</div></div></div>
+      <div class="chartwrap">${top.map(([t,n])=>`<div class="bar"><div class="fill" style="height:${Math.round(n/mx*100)}%" title="${esc(t)}: ${n}"></div><small>${esc(t.split(' ').slice(0,2).join(' '))}<br><b>${n}</b></small></div>`).join('')}</div>
+    </div>
+    <div class="card panel">
+      <div class="row-head"><div><h3>Fee collection</h3><div class="muted">Processing fees</div></div></div>
+      <div class="flex center gap" style="justify-content:center;margin:6px 0 10px">${donut(collected,pendingAmt)}</div>
+      <div class="legend" style="align-items:center">
+        <div><span style="background:#079560"></span>Collected · <b>${money(collected)}</b></div>
+        <div><span style="background:#ffc107"></span>Pending · <b>${money(pendingAmt)}</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="card panel" style="margin-top:18px">
+    <div class="row-head"><div><h3>Recent candidates</h3></div><a class="toplink" onclick="route('candidates')">View all →</a></div>
+    <table><thead><tr><th>Candidate</th><th>Roll No</th><th>Course(s)</th><th>Test</th><th>Fee</th><th>Admission</th></tr></thead>
+    <tbody>${recent.map(x=>`<tr>
+      <td><div class="cellname">${esc(x.fullName)}</div><div class="cellsub">${esc(x.city)}</div></td>
+      <td class="mono">${esc(x.rollNumber||'Not enrolled')}</td><td>${x.courses.map(esc).join(', ')}</td>
+      <td><b>${x.testScore}%</b></td><td>${badgeFee(x.feeStatus)}</td><td>${badgeAdm(x.admissionStatus)}</td></tr>`).join('')}</tbody></table>
+  </div>`;
+  requestAnimationFrame(()=>$$('.bar .fill').forEach(f=>f.style.height=f.style.height));
+}
+function donut(a,b){const tot=a+b||1;const frac=a/tot;const r=52,c=2*Math.PI*r;const off=c*(1-frac);
+  return `<svg class="donut" viewBox="0 0 150 150"><circle cx="75" cy="75" r="${r}" fill="none" stroke="#fff4d6" stroke-width="18"/>
+   <circle cx="75" cy="75" r="${r}" fill="none" stroke="#079560" stroke-width="18" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${off}" transform="rotate(-90 75 75)"/>
+   <text x="75" y="70" text-anchor="middle" font-family="Jost" font-size="22" font-weight="700" fill="#1a1e1d">${Math.round(frac*100)}%</text>
+   <text x="75" y="90" text-anchor="middle" font-size="10" fill="#64748b">collected</text></svg>`;}
+
+/* ============ CANDIDATES ============ */
+let candQuery='',candFilter='';
+function renderCandidates(){
+  $('#view').innerHTML=`<div class="card panel">
+    <div class="toolbar">
+      <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="cq" placeholder="Search name, roll no, email…" value="${esc(candQuery)}"></div>
+      <select class="filter" id="cf"><option value="">All fee status</option><option>Paid</option><option>Pending</option></select>
+      <button class="btn btn-primary btn-sm" onclick="candEdit()"><i class="fa-solid fa-plus"></i> Add candidate</button>
+    </div>
+    <div id="candTable"></div></div>`;
+  $('#cq').addEventListener('input',e=>{candQuery=e.target.value;drawCand();});
+  $('#cf').value=candFilter;$('#cf').addEventListener('change',e=>{candFilter=e.target.value;drawCand();});
+  drawCand();
+}
+function candList(){let a=DB.candidates;const q=candQuery.toLowerCase().trim();
+  if(q)a=a.filter(x=>(x.fullName+' '+x.rollNumber+' '+x.email).toLowerCase().includes(q));
+  if(candFilter)a=a.filter(x=>x.feeStatus===candFilter);return a;}
+function drawCand(){const a=candList();
+  $('#candTable').innerHTML=a.length?`<table><thead><tr><th>Candidate</th><th>Roll No</th><th>Course(s)</th><th>Test</th><th>Fee</th><th>Admission</th><th></th></tr></thead>
+  <tbody>${a.map(x=>`<tr>
+    <td><div class="flex center" style="gap:10px"><div class="avatar" style="width:34px;height:34px;font-size:13px">${initials(x.fullName)}</div>
+      <div><div class="cellname">${esc(x.fullName)}</div><div class="cellsub">${esc(x.email)}</div></div></div></td>
+    <td class="mono">${esc(x.rollNumber||'Not enrolled')}</td><td>${x.courses.map(esc).join(', ')}</td>
+    <td><b>${x.testScore}%</b></td><td>${badgeFee(x.feeStatus)}</td><td>${badgeAdm(x.admissionStatus)}</td>
+    <td><div class="rowacts">
+      <button class="iconbtn" title="View" onclick="candView('${x.id}')"><i class="fa-solid fa-eye"></i></button>
+      <button class="iconbtn" title="Edit" onclick="candEdit('${x.id}')"><i class="fa-solid fa-pen"></i></button>
+      <button class="iconbtn del" title="Delete" onclick="candDel('${x.id}')"><i class="fa-solid fa-trash"></i></button>
+    </div></td></tr>`).join('')}</tbody></table>`
+  :`<div class="empty"><i class="fa-solid fa-user-slash"></i>No candidates match.</div>`;
+}
+function candView(id){const x=DB.candidates.find(c=>c.id===id);if(!x)return;
+  const ch=DB.challans.find(c=>c.candidateId===id);
+  modal(`<div class="drawer"><div class="mh"><h3>${esc(x.fullName)}</h3><button class="x" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button></div>
+   <div class="mb" style="padding:20px 22px">
+    <div class="flex center gap" style="margin-bottom:6px"><div class="avatar" style="width:52px;height:52px;font-size:19px">${initials(x.fullName)}</div>
+      <div><div style="font-family:Jost;font-weight:700;font-size:18px;color:var(--ink)">${esc(x.fullName)}</div>
+      <div class="muted mono">${esc(x.rollNumber||'Not enrolled')}</div></div></div>
+    <div class="flex gap" style="margin:12px 0 4px">${badgeFee(x.feeStatus)} ${badgeAdm(x.admissionStatus)} <span class="badge b-blue">${x.testScore}% test</span></div>
+    <div class="section-title">Personal</div>
+    ${kv('CNIC / B-Form',x.cnic)}${kv('Father Name',x.fatherName)}${kv('Mobile',x.mobile)}${kv('Email',x.email)}
+    ${kv('Date of Birth',x.dob)}${kv('Gender',x.gender)}${kv('Qualification',x.qualification)}${kv('City',x.city)}${kv('Address',x.address)}
+    <div class="section-title">Academic</div>
+    ${kv('Enrolled Courses',x.courses.join(', '))}${kv('Test Score',x.testScore+'% ('+(x.testPassed?'Pass':'Fail')+')')}${kv('Admission',x.admissionStatus)}
+    <div class="section-title">Fee</div>
+    ${kv('PSID',x.psid)}${kv('Challan',ch?ch.id:'—')}${kv('Amount',money(ch?ch.amount:DB.settings.processingFee))}${kv('Status',x.feeStatus)}
+   </div>
+   <div class="mf"><button class="btn btn-ghost" onclick="closeModal()">Close</button>
+     <button class="btn btn-primary" onclick="closeModal();candEdit('${x.id}')"><i class="fa-solid fa-pen"></i> Edit</button></div>
+  </div>`,'drawer');
+}
+function kv(k,v){return `<div class="kv"><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span></div>`}
+function candEdit(id){const x=id?DB.candidates.find(c=>c.id===id):null;const e=x||{courses:[],feeStatus:'Pending',admissionStatus:'Pending',testScore:70};
+  const opt=(v,cur)=>`<option ${v===cur?'selected':''}>${v}</option>`;
+  modal(`<div class="modal"><div class="mh"><h3>${x?'Edit candidate':'Add candidate'}</h3><button class="x" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="mb"><form id="cform" class="form2">
+    <div class="field"><label>Full name</label><input name="fullName" value="${esc(e.fullName||'')}" required></div>
+    <div class="field"><label>Father name</label><input name="fatherName" value="${esc(e.fatherName||'')}"></div>
+    <div class="field"><label>Roll number</label><input name="rollNumber" value="${esc(e.rollNumber||'')}" placeholder="Allotted on enrollment (Accepted + Fee Paid)" disabled title="Roll numbers are allotted automatically when a candidate is enrolled"></div>
+    <div class="field"><label>Email</label><input name="email" value="${esc(e.email||'')}"></div>
+    <div class="field"><label>Mobile</label><input name="mobile" value="${esc(e.mobile||'')}"></div>
+    <div class="field"><label>CNIC / B-Form</label><input name="cnic" value="${esc(e.cnic||'')}"></div>
+    <div class="field"><label>Date of birth</label><input name="dob" value="${esc(e.dob||'')}" placeholder="YYYY-MM-DD"></div>
+    <div class="field"><label>Gender</label><select name="gender">${opt('Male',e.gender)}${opt('Female',e.gender)}</select></div>
+    <div class="field"><label>Qualification</label><select name="qualification">${['Matric','Intermediate','Bachelor','Master'].map(v=>opt(v,e.qualification)).join('')}</select></div>
+    <div class="field"><label>City</label><input name="city" value="${esc(e.city||'')}"></div>
+    <div class="field full"><label>Address</label><input name="address" value="${esc(e.address||'')}"></div>
+    <div class="field full"><label>Courses (comma separated)</label><input name="courses" value="${esc((e.courses||[]).join(', '))}"></div>
+    <div class="field"><label>Test score (%)</label><input name="testScore" type="number" min="0" max="100" value="${e.testScore||0}"></div>
+    <div class="field"><label>Fee status</label><select name="feeStatus">${opt('Pending',e.feeStatus)}${opt('Paid',e.feeStatus)}</select></div>
+    <div class="field"><label>Admission</label><select name="admissionStatus">${opt('Pending',e.admissionStatus)}${opt('Accepted',e.admissionStatus)}</select></div>
+  </form></div>
+  <div class="mf"><button class="btn btn-ghost" onclick="closeModal()">Cancel</button>
+    <button class="btn btn-primary" onclick="candSave('${x?x.id:''}')"><i class="fa-solid fa-check"></i> Save</button></div></div>`);
+}
+function candSave(id){const f=$('#cform');const d={};new FormData(f).forEach((v,k)=>d[k]=v);
+  if(!d.fullName.trim()){toast('Name is required','bad');return;}
+  d.courses=d.courses.split(',').map(s=>s.trim()).filter(Boolean);d.testScore=Number(d.testScore)||0;d.testPassed=d.testScore>=50;
+  if(id){const x=DB.candidates.find(c=>c.id===id);Object.assign(x,d);
+    const ch=DB.challans.find(c=>c.candidateId===id);if(ch)ch.status=d.feeStatus;}
+  else{const cid=uid('cand');d.id=cid;d.psid='2672003'+pad(Math.floor(Math.random()*99999999),8);d.createdAt=nowISO();
+    DB.candidates.push(d);DB.challans.push({id:uid('ch'),candidateId:cid,psid:d.psid,amount:DB.settings.processingFee,status:d.feeStatus,createdAt:nowISO(),dueDate:DB.settings.lastDate});}
+  save();closeModal();drawCand();toast(id?'Candidate updated':'Candidate added');}
+function candDel(id){const x=DB.candidates.find(c=>c.id===id);
+  confirmBox('Delete candidate?','This removes '+esc(x.fullName)+' and their challan from the local DB.',()=>{
+    DB.candidates=DB.candidates.filter(c=>c.id!==id);DB.challans=DB.challans.filter(c=>c.candidateId!==id);
+    if(DB.activeCandidate===id)DB.activeCandidate=(DB.candidates[0]||{}).id;save();drawCand();toast('Candidate deleted','warn');});}
+
+/* ============ COURSES ============ */
+function renderCourses(){
+  $('#view').innerHTML=`<div class="row-head"><div></div><button class="btn btn-primary btn-sm" onclick="courseEdit()"><i class="fa-solid fa-plus"></i> Add course</button></div>
+  <div class="grid courses">${DB.courses.map(c=>`<div class="card coursecard">
+    <div class="top"><div class="thumb"><i class="fa-solid fa-laptop-code"></i></div>
+      <div class="rowacts"><button class="iconbtn" onclick="courseEdit('${c.id}')"><i class="fa-solid fa-pen"></i></button>
+        <button class="iconbtn del" onclick="courseDel('${c.id}')"><i class="fa-solid fa-trash"></i></button></div></div>
+    <h4>${esc(c.title)}</h4><div class="muted">By ${esc(c.instructor)}</div>
+    <div class="meta"><span><i class="fa-solid fa-star" style="color:#f5b301"></i> <b>${c.rating}</b></span>
+      <span><i class="fa-solid fa-users"></i> <b>${c.enrolled}</b> enrolled</span></div>
+    <div class="flex between center"><span class="badge ${c.status==='active'?'b-green':'b-slate'}">${c.status}</span>
+      <b style="font-family:Jost;color:var(--green)">${c.price?money(c.price):'Free'}</b></div>
+  </div>`).join('')}</div>`;
+}
+function courseEdit(id){const c=id?DB.courses.find(x=>x.id===id):{title:'',instructor:'Hunarmand Punjab',rating:4.9,price:0,status:'active',enrolled:0};
+  modal(`<div class="modal" style="width:460px"><div class="mh"><h3>${id?'Edit course':'Add course'}</h3><button class="x" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="mb"><form id="coform">
+    <div class="field"><label>Title</label><input name="title" value="${esc(c.title)}" required></div>
+    <div class="field"><label>Instructor</label><input name="instructor" value="${esc(c.instructor)}"></div>
+    <div class="form2"><div class="field"><label>Rating</label><input name="rating" type="number" step="0.1" min="0" max="5" value="${c.rating}"></div>
+    <div class="field"><label>Enrolled</label><input name="enrolled" type="number" value="${c.enrolled}"></div>
+    <div class="field"><label>Price (0 = Free)</label><input name="price" type="number" value="${c.price}"></div>
+    <div class="field"><label>Status</label><select name="status"><option ${c.status==='active'?'selected':''}>active</option><option ${c.status==='draft'?'selected':''}>draft</option></select></div></div>
+  </form></div><div class="mf"><button class="btn btn-ghost" onclick="closeModal()">Cancel</button>
+    <button class="btn btn-primary" onclick="courseSave('${id||''}')"><i class="fa-solid fa-check"></i> Save</button></div></div>`);
+}
+function courseSave(id){const d={};new FormData($('#coform')).forEach((v,k)=>d[k]=v);
+  if(!d.title.trim()){toast('Title required','bad');return;}
+  d.rating=Number(d.rating);d.enrolled=Number(d.enrolled)||0;d.price=Number(d.price)||0;
+  if(id)Object.assign(DB.courses.find(x=>x.id===id),d);else{d.id=uid('c');d.processingFee=DB.settings.processingFee;DB.courses.push(d);}
+  save();renderCourses();toast(id?'Course updated':'Course added');}
+function courseDel(id){const c=DB.courses.find(x=>x.id===id);confirmBox('Delete course?','Remove "'+esc(c.title)+'" from the catalogue.',()=>{DB.courses=DB.courses.filter(x=>x.id!==id);save();renderCourses();toast('Course deleted','warn');});}
+
+/* ============ FEES ============ */
+function renderFees(){const ch=DB.challans;const paid=ch.filter(x=>x.status==='Paid'),pend=ch.filter(x=>x.status==='Pending');
+  const name=id=>(DB.candidates.find(c=>c.id===id)||{}).fullName||'—';
+  const roll=id=>(DB.candidates.find(c=>c.id===id)||{}).rollNumber||'';
+  $('#view').innerHTML=`
+  <div class="grid kpis" style="grid-template-columns:repeat(3,1fr);margin-bottom:18px">
+    <div class="card kpi"><div class="ico i-green"><i class="fa-solid fa-sack-dollar"></i></div><div class="val mono">${money(paid.reduce((s,x)=>s+x.amount,0))}</div><div class="lbl">Collected (${paid.length})</div></div>
+    <div class="card kpi"><div class="ico i-amber"><i class="fa-solid fa-hourglass-half"></i></div><div class="val mono">${money(pend.reduce((s,x)=>s+x.amount,0))}</div><div class="lbl">Pending (${pend.length})</div></div>
+    <div class="card kpi"><div class="ico i-blue"><i class="fa-solid fa-file-invoice"></i></div><div class="val mono">${ch.length}</div><div class="lbl">Total challans</div></div>
+  </div>
+  <div class="card panel"><div class="row-head"><div><h3>Challans</h3><div class="muted">Processing fee ${money(DB.settings.processingFee)}</div></div></div>
+   <table><thead><tr><th>Challan ID</th><th>Candidate</th><th>PSID</th><th>Amount</th><th>Status</th><th>Due</th><th></th></tr></thead>
+   <tbody>${ch.map(c=>`<tr><td class="mono">${esc(c.id)}</td>
+     <td><div class="cellname">${esc(name(c.candidateId))}</div><div class="cellsub mono">${esc(roll(c.candidateId))}</div></td>
+     <td class="mono">${esc(c.psid)}</td><td><b>${money(c.amount)}</b></td><td>${badgeFee(c.status)}</td><td class="mono">${esc(c.dueDate)}</td>
+     <td><div class="rowacts"><button class="btn ${c.status==='Paid'?'btn-ghost':'btn-primary'} btn-sm" onclick="toggleFee('${c.id}')">${c.status==='Paid'?'Mark pending':'Mark paid'}</button></div></td></tr>`).join('')}</tbody></table></div>`;
+}
+function toggleFee(id){const c=DB.challans.find(x=>x.id===id);c.status=c.status==='Paid'?'Pending':'Paid';
+  const cand=DB.candidates.find(x=>x.id===c.candidateId);if(cand)cand.feeStatus=c.status;save();renderFees();toast('Fee marked '+c.status);}
+
+/* ============ COMPLAINTS ============ */
+function renderComplaints(){const a=DB.complaints;
+  $('#view').innerHTML=`<div class="card panel"><div class="row-head"><div><h3>Support tickets</h3><div class="muted">${a.filter(x=>x.status==='Pending').length} open</div></div></div>
+  <table><thead><tr><th>Ticket</th><th>Candidate</th><th>Department</th><th>Subject</th><th>Status</th><th>Date</th><th></th></tr></thead>
+  <tbody>${a.map(c=>`<tr><td class="mono">${esc(c.id)}</td><td>${esc(c.candidate)}</td>
+    <td>${esc(c.dept)}<div class="cellsub">${esc(c.category)}</div></td><td>${esc(c.subject)}</td>
+    <td>${badgeStat(c.status)}</td><td class="cellsub">${new Date(c.createdAt).toLocaleDateString()}</td>
+    <td><div class="rowacts"><button class="iconbtn" onclick="cmpView('${c.id}')"><i class="fa-solid fa-eye"></i></button>
+      <button class="btn ${c.status==='Resolved'?'btn-ghost':'btn-primary'} btn-sm" onclick="cmpToggle('${c.id}')">${c.status==='Resolved'?'Reopen':'Resolve'}</button></div></td></tr>`).join('')}</tbody></table></div>`;
+}
+function cmpView(id){const c=DB.complaints.find(x=>x.id===id);
+  modal(`<div class="modal" style="width:500px"><div class="mh"><h3>${esc(c.id)}</h3><button class="x" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="mb"><div class="flex gap" style="margin-bottom:12px">${badgeStat(c.status)}<span class="badge b-blue">${esc(c.dept)}</span><span class="badge b-slate">${esc(c.category)}</span></div>
+   <h4 style="margin-bottom:8px">${esc(c.subject)}</h4><div class="muted" style="margin-bottom:6px">By ${esc(c.candidate)} · ${new Date(c.createdAt).toLocaleString()}</div>
+   <div style="background:#f6f9fb;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13.5px">${esc(c.message)}</div>
+   <div class="field full" style="margin-top:14px"><label>Official reply</label><textarea id="cmpReply" rows="3" placeholder="Write a response…"></textarea></div>
+  </div><div class="mf"><button class="btn btn-ghost" onclick="closeModal()">Close</button>
+   <button class="btn btn-primary" onclick="cmpReplySave('${c.id}')"><i class="fa-solid fa-paper-plane"></i> Reply & resolve</button></div></div>`);
+}
+function cmpReplySave(id){const c=DB.complaints.find(x=>x.id===id);const t=$('#cmpReply').value.trim();
+  if(t)c.replies.push({by:'Admin',text:t,at:nowISO()});c.status='Resolved';save();closeModal();renderComplaints();toast('Ticket resolved');}
+function cmpToggle(id){const c=DB.complaints.find(x=>x.id===id);c.status=c.status==='Resolved'?'Pending':'Resolved';save();renderComplaints();toast('Ticket '+c.status);}
+
+/* ============ SETTINGS ============ */
+function renderSettings(){const s=DB.settings;
+  $('#view').innerHTML=`<div class="two">
+   <div class="card panel"><h3>Site configuration</h3><div class="muted" style="margin-bottom:8px">Drives the portal & challans</div>
+    <form id="sform">
+     <div class="field"><label>Site name</label><input name="siteName" value="${esc(s.siteName)}"></div>
+     <div class="form2">
+      <div class="field"><label>Processing fee</label><input name="processingFee" type="number" value="${s.processingFee}"></div>
+      <div class="field"><label>Currency</label><input name="currency" value="${esc(s.currency)}"></div>
+      <div class="field"><label>Last date to pay</label><input name="lastDate" value="${esc(s.lastDate)}"></div>
+      <div class="field"><label>UAN</label><input name="uan" value="${esc(s.uan)}"></div>
+     </div>
+     <button type="button" class="btn btn-primary" onclick="saveSettings()"><i class="fa-solid fa-check"></i> Save settings</button>
+    </form>
+   </div>
+   <div class="card panel"><h3>Data management</h3><div class="muted" style="margin-bottom:10px">The whole database lives in your browser (localStorage).</div>
+    <div class="settingrow"><div><b>Active demo candidate</b><div class="d">Which candidate the demo portal shows when logged in.</div></div>
+      <select class="filter" id="activeSel" onchange="setActive(this.value)">${DB.candidates.map(c=>`<option value="${c.id}" ${c.id===DB.activeCandidate?'selected':''}>${esc(c.fullName)}</option>`).join('')}</select></div>
+    <div class="settingrow"><div><b>Export database</b><div class="d">Download the full DB as JSON.</div></div><button class="btn btn-ghost btn-sm" onclick="exportDB()"><i class="fa-solid fa-download"></i> Export</button></div>
+    <div class="settingrow"><div><b>Import database</b><div class="d">Load a DB JSON file.</div></div><label class="btn btn-ghost btn-sm"><i class="fa-solid fa-upload"></i> Import<input type="file" accept="application/json" style="display:none" onchange="importDB(this)"></label></div>
+    <div class="settingrow"><div><b>Reset to seed</b><div class="d">Wipe & regenerate demo data.</div></div><button class="btn btn-danger btn-sm" onclick="resetDB()"><i class="fa-solid fa-rotate-left"></i> Reset</button></div>
+    <div class="settingrow"><div><b>Open demo portal</b><div class="d">See candidate view with current data.</div></div><button class="btn btn-ghost btn-sm" onclick="openPortal()"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</button></div>
+   </div></div>
+   <div class="card panel" style="margin-top:18px"><h3>About this panel</h3>
+    <p class="muted" style="line-height:1.7;max-width:760px">This is a <b>display-only development admin</b> for the Studio404 local copy of Hunarmand Punjab. It runs fully in the browser with a local database — no production/live data is touched and the live backend stays off. Candidate edits here flow into the demo portal (<code>?demo=1</code>). Built as a Studio404 reference.</p></div>`;
+}
+function saveSettings(){const d={};new FormData($('#sform')).forEach((v,k)=>d[k]=v);d.processingFee=Number(d.processingFee)||0;Object.assign(DB.settings,d);save();toast('Settings saved');}
+function setActive(id){DB.activeCandidate=id;save();toast('Active demo candidate set');}
+function exportDB(){const blob=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='studio404-admin-db.json';a.click();toast('Database exported');}
+function importDB(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{DB=JSON.parse(r.result);save();toast('Database imported');route('dashboard');}catch(e){toast('Invalid JSON','bad');}};r.readAsText(f);}
+function resetDB(){confirmBox('Reset database?','This wipes all local changes and regenerates demo data.',()=>{DB=seed();save();toast('Database reset','warn');route('dashboard');});}
+
+/* ============ WEBSITE CONTENT ============ */
+let __collect=null,__lt;
+function liveChanged(){clearTimeout(__lt);__lt=setTimeout(()=>{if(__collect){__collect();save();}refreshPreviews();},250);}
+document.addEventListener('input',e=>{if(e.target.closest('#view [data-live]'))liveChanged();});
+document.addEventListener('change',e=>{if(e.target.closest('#view [data-live]'))liveChanged();});
+function saveNow(msg){if(__collect)__collect();save();refreshPreviews();toast(msg);}
+function rowDel(){return `<button type="button" class="iconbtn del" title="Remove" onclick="this.closest('.rep-row').remove();liveChanged()"><i class="fa-solid fa-xmark"></i></button>`}
+function navRow(n){return `<div class="rep-row"><input data-f="label" value="${esc(n.label)}" placeholder="Label"><input data-f="href" value="${esc(n.href)}" placeholder="/path">${rowDel()}</div>`}
+function ctaRow(c){return `<div class="rep-row"><input data-f="label" value="${esc(c.label)}" placeholder="Button text"><input data-f="href" value="${esc(c.href)}" placeholder="/path"><select data-f="style"><option value="primary" ${c.style==='primary'?'selected':''}>Filled</option><option value="ghost" ${c.style==='ghost'?'selected':''}>Outline</option></select>${rowDel()}</div>`}
+function socRow(s){return `<div class="rep-row"><input data-f="icon" value="${esc(s.icon)}" placeholder="fa-facebook-f"><input data-f="href" value="${esc(s.href)}" placeholder="https://…">${rowDel()}</div>`}
+function addRow(host,html){$('#'+host).insertAdjacentHTML('beforeend',html);liveChanged();}
+function readRows(root){return $$(':scope > .rep-row',root).map(r=>{const o={};$$('[data-f]',r).forEach(i=>o[i.dataset.f]=i.value);return o;});}
+
+/* ---- live preview engine ---- */
+const DEVICES=[['desktop','fa-desktop','Desktop',1440,900],['laptop','fa-laptop','Laptop',1280,800],['tablet','fa-tablet-screen-button','Tablet',768,1024],['mobile','fa-mobile-screen-button','Mobile',390,844]];
+let PV={device:'desktop',w:1440,h:900,landscape:false,page:'/'};
+function previewPanel(compact){return `<div class="pv"><div class="pvbar">
+  <div class="pvdev">${DEVICES.map(([k,ic,lb,w])=>`<button type="button" class="pvbtn ${PV.device===k?'on':''}" onclick="setDevice('${k}')" title="${lb} · ${w}px"><i class="fa-solid ${ic}"></i>${compact?'':' '+lb}</button>`).join('')}</div>
+  <div class="flex center" style="gap:8px">
+   ${compact?'':`<select onchange="PV.page=this.value;refreshPreviews()">${DB.site.pages.map(p=>`<option value="${esc(p.slug)}" ${p.slug===PV.page?'selected':''}>${esc(p.title)}</option>`).join('')}</select>`}
+   <input type="number" class="pvw" min="320" max="2560" value="${PV.w}" onchange="setWidth(this.value)" title="Custom width (px)"><span class="muted">px</span>
+   <button type="button" class="iconbtn" title="Rotate" onclick="rotatePv()"><i class="fa-solid fa-rotate"></i></button>
+   <button type="button" class="iconbtn" title="Open in new tab" onclick="openPreviewTab()"><i class="fa-solid fa-up-right-from-square"></i></button>
+  </div></div>
+ <div class="pvstage"><div class="pvframe"><iframe class="pviframe" title="Live preview"></iframe></div></div>
+ <div class="pvinfo muted"></div></div>`;}
+function setDevice(k){const d=DEVICES.find(x=>x[0]===k);PV.device=k;PV.landscape=false;PV.w=d[3];PV.h=d[4];mountPreviews();}
+function setWidth(v){PV.w=Math.max(320,Math.min(2560,Number(v)||1280));PV.device='custom';mountPreviews();}
+function rotatePv(){[PV.w,PV.h]=[PV.h,PV.w];PV.landscape=!PV.landscape;mountPreviews();}
+function mountPreviews(){$$('.pvhost').forEach(h=>h.innerHTML=previewPanel(h.dataset.compact==='1'));requestAnimationFrame(refreshPreviews);}
+function refreshPreviews(){const hosts=$$('.pvhost');if(!hosts.length)return;const html=buildSiteHTML(PV.page);
+  hosts.forEach(h=>{const stage=$('.pvstage',h),frame=$('.pvframe',h),ifr=$('.pviframe',h);if(!ifr)return;
+    const compact=h.dataset.compact==='1';const vh=compact?Math.min(PV.h,760):PV.h;
+    const sc=Math.min(1,(stage.clientWidth-30)/PV.w);
+    ifr.style.width=PV.w+'px';ifr.style.height=vh+'px';ifr.style.transform=`scale(${sc})`;
+    frame.style.width=Math.round(PV.w*sc)+'px';frame.style.height=Math.round(vh*sc)+'px';
+    frame.classList.toggle('desk',PV.w>=1024);
+    if(ifr.__html!==html){ifr.__html=html;ifr.srcdoc=html;}
+    $('.pvinfo',h).textContent=`${PV.w} × ${vh}px · ${Math.round(sc*100)}% zoom · ${PV.device}${PV.landscape?' (landscape)':''}`;});}
+window.addEventListener('resize',refreshPreviews);
+function openPreviewTab(){window.open(URL.createObjectURL(new Blob([buildSiteHTML(PV.page)],{type:'text/html'})),'_blank');}
+function pvSide(){return `<div class="pvside card panel"><div class="row-head"><div><h3>Live preview</h3><div class="muted">Updates as you type</div></div><a class="toplink" onclick="route('preview')">Full screen →</a></div><div class="pvhost" data-compact="1"></div></div>`}
+
+/* ---- site renderer (what the preview shows) ---- */
+function siteBlock(x,i){const t=esc(x.title),parts=(x.body||'').split('|').map(s=>s.trim()).filter(Boolean);let inner='';
+  if(x.key==='stats')inner=`<div class="grid g4">${parts.map(p=>{const m=p.match(/^(\S+)\s*(.*)$/)||[p,p,''];return `<div class="card stat"><b>${esc(m[1])}</b><span>${esc(m[2])}</span></div>`}).join('')}</div>`;
+  else if(x.key==='courses')inner=`<p class="intro">${esc(x.body)}</p><div class="grid g3">${DB.courses.filter(c=>c.status==='active').slice(0,6).map(c=>`<div class="card cc"><div class="ic"><i class="fa-solid fa-laptop-code"></i></div><h3>${esc(c.title)}</h3><p>${c.price?money(c.price):'Free'} · ★ ${c.rating}</p></div>`).join('')}</div>`;
+  else if(x.key==='rewards')inner=`<p class="intro">${esc(x.body)}</p><div class="grid g2"><div class="card cc"><div class="ic"><i class="fa-solid fa-laptop"></i></div><h3>Laptop Reward</h3><p>For top performers.</p></div><div class="card cc"><div class="ic"><i class="fa-solid fa-solar-panel"></i></div><h3>Solar Reward</h3><p>Clean energy for your home.</p></div></div>`;
+  else if(x.key==='steps')inner=`<div class="grid g4">${parts.map((p,j)=>`<div class="card step"><span class="n">${j+1}</span><h3>${esc(p)}</h3></div>`).join('')}</div>`;
+  else if(x.key==='faq')inner=`<div class="faq">${parts.map(p=>{const q=p.indexOf('?');return `<details><summary>${esc(q>-1?p.slice(0,q+1):p)}</summary><p>${esc(q>-1?p.slice(q+1).trim():'')}</p></details>`}).join('')}</div>`;
+  else inner=`<p class="intro">${esc(x.body).replace(/\n/g,'<br>')}</p>`;
+  return `<section class="blk ${i%2===0?'alt':''} ${x.key==='faq'||x.key==='text'?'':'center'}"><div class="wrap"><span class="pill">${t}</span><h2>${t}</h2>${inner}</div></section>`;}
+function buildSiteHTML(slug){const s=DB.site,h=s.header,H=s.hero,f=s.footer,B=DB.settings.brand||'#079560';
+  const page=s.pages.find(p=>p.slug===slug)||s.pages[0]||{title:'Home',slug:'/'};
+  const nav=h.nav.map(n=>`<a href="#" class="${n.href===slug?'on':''}">${esc(n.label)}</a>`).join('');
+  const ctas=h.ctas.map(c=>`<a href="#" class="b ${c.style==='primary'?'bp':'bg'}">${esc(c.label)}</a>`).join('');
+  const main=slug==='/'?`<section class="hero"><div class="wrap"><span class="pill">${esc(H.badge)}</span><h1>${esc(H.title)}</h1><p>${esc(H.subtitle)}</p><a href="#" class="b bp lg">${esc(H.ctaLabel)}</a></div></section>${s.homepage.filter(x=>x.enabled).map(siteBlock).join('')}`
+    :`<section class="phead"><div class="wrap"><span class="pill">${esc(page.title)}</span><h1>${esc(page.title)}</h1></div></section><section class="blk"><div class="wrap"><p class="lead">${esc(page.body||'').replace(/\n/g,'<br>')}</p></div></section>`;
+  const css=`*{box-sizing:border-box}body{margin:0;font-family:Poppins,sans-serif;color:#3c4852;background:#fff}h1,h2,h3,h4{font-family:Jost,sans-serif;color:#1a1e1d;margin:0}a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}.hd{position:sticky;top:0;background:#fff;border-bottom:1px solid #eef1f3;z-index:5}.hdi{display:flex;align-items:center;gap:22px;height:74px}
+.logo{display:flex;align-items:center;gap:10px}.logo b{font-family:Jost;font-size:18px;color:#1a1e1d;display:block;line-height:1.1}.logo small{font-size:11px;color:#64748b}
+.lm{width:40px;height:40px;border-radius:11px;background:B;color:#fff;display:flex;align-items:center;justify-content:center}
+.nv{display:flex;gap:20px;margin-left:auto;font-size:14px;font-weight:500;white-space:nowrap}.logo{white-space:nowrap}.nv a.on,.nv a:hover{color:B}.ct{display:flex;gap:10px}
+.b{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:10px 20px;font-weight:600;font-size:14px;white-space:nowrap}.bp{background:B;color:#fff}.bg{border:1.5px solid B;color:B}.lg{padding:15px 32px;font-size:15px}
+.burger{display:none;margin-left:auto;font-size:22px;cursor:pointer;color:#1a1e1d}.mnav{display:none;flex-direction:column;gap:2px;padding:10px 24px 20px;border-top:1px solid #eef1f3}.mnav a{padding:11px 0;font-weight:500}.mnav .b{margin-top:8px}#mt:checked~.mnav{display:flex}
+.hero{background:radial-gradient(900px 420px at 80% 0%,B22,transparent),linear-gradient(180deg,#f3fbf7,#fff);padding:96px 0 84px;text-align:center}.hero h1{font-size:54px;line-height:1.1;max-width:840px;margin:18px auto}.hero p{font-size:18px;max-width:640px;margin:0 auto 30px;line-height:1.65}
+.pill{display:inline-block;background:B1a;color:B;font-weight:600;font-size:12.5px;padding:6px 14px;border-radius:999px}
+.blk{padding:72px 0}.blk.alt{background:#f6f9f8}.blk h2{font-size:34px;margin:12px 0 12px}.intro{max-width:640px;line-height:1.7;margin:0 0 28px}.center{text-align:center}.center .intro{margin-left:auto;margin-right:auto}
+.grid{display:grid;gap:20px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{border:1px solid #e8edf1;border-radius:14px;padding:22px;background:#fff;text-align:left}.stat{text-align:center}.stat b{display:block;font-family:Jost;font-size:34px;color:B}.stat span{font-size:14px}
+.cc .ic{width:46px;height:46px;border-radius:12px;background:B1a;color:B;display:flex;align-items:center;justify-content:center;margin-bottom:14px}.cc h3{font-size:17px;margin-bottom:6px}.cc p{font-size:13px;margin:0}
+.step{display:flex;gap:14px;align-items:center}.step h3{font-size:16px}.step .n{flex:0 0 40px;height:40px;border-radius:50%;background:B;color:#fff;display:flex;align-items:center;justify-content:center;font-family:Jost;font-weight:700}
+.faq{max-width:760px}details{border:1px solid #e8edf1;border-radius:12px;padding:16px 18px;margin-bottom:10px;background:#fff}summary{font-weight:600;cursor:pointer;color:#1a1e1d}details p{margin:10px 0 0}
+.phead{background:linear-gradient(180deg,#f3fbf7,#fff);padding:72px 0 30px}.phead h1{font-size:44px;margin-top:12px}.lead{font-size:17px;line-height:1.8;max-width:760px}
+.ft{background:#0b2b20;color:#b9d3c8;padding:58px 0 0}.ft h4{color:#fff;font-size:16px;margin-bottom:14px}.ft a{display:block;padding:5px 0;font-size:14px}.ft a:hover{color:#fff}.ft p{font-size:14px;line-height:1.7;margin:0 0 8px}.ft .logo b{color:#fff}
+.fg{display:grid;grid-template-columns:1.6fr repeat(${f.columns.length+1},1fr);gap:30px}.so{display:flex;gap:8px;margin-top:14px}.so a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;padding:0}
+.cp{border-top:1px solid rgba(255,255,255,.1);margin-top:42px;padding:18px 24px;text-align:center;font-size:13px}
+@media(max-width:1200px){.nv,.ct{display:none}.burger{display:block}}@media(max-width:1024px){.g4,.g3{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:1fr 1fr}.hero h1{font-size:40px}}
+@media(max-width:600px){.wrap{padding:0 18px}.hdi{height:64px}.hero{padding:58px 0}.hero h1{font-size:30px}.hero p{font-size:15px}.blk{padding:50px 0}.blk h2{font-size:26px}.g4,.g3,.g2,.fg{grid-template-columns:1fr}.logo small{display:none}.phead h1{font-size:30px}.lg{width:100%}}`.split('B').join(B);
+  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(page.metaTitle||page.title)}</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"><style>${css}</style></head><body>
+<header class="hd"><div class="wrap hdi"><div class="logo"><span class="lm"><i class="fa-solid fa-graduation-cap"></i></span><div><b>${esc(h.logoText)}</b><small>${esc(h.tagline||'')}</small></div></div><nav class="nv">${nav}</nav><div class="ct">${ctas}</div><label class="burger" for="mt"><i class="fa-solid fa-bars"></i></label></div>
+<input type="checkbox" id="mt" hidden><nav class="mnav">${nav}${ctas}</nav></header><main>${main}</main>
+<footer class="ft"><div class="wrap fg"><div><div class="logo"><span class="lm"><i class="fa-solid fa-graduation-cap"></i></span><div><b>${esc(h.logoText)}</b></div></div><p style="margin-top:14px">${esc(f.about)}</p><div class="so">${f.socials.map(x=>`<a href="#"><i class="fa-brands ${esc(x.icon)}"></i></a>`).join('')}</div></div>
+${f.columns.map(c=>`<div><h4>${esc(c.title)}</h4>${c.links.map(l=>`<a href="#">${esc(l.label)}</a>`).join('')}</div>`).join('')}
+<div><h4>Contact</h4><p><i class="fa-solid fa-location-dot"></i> ${esc(f.contact.address)}</p><p><i class="fa-solid fa-phone"></i> ${esc(f.contact.phone)}</p><p><i class="fa-solid fa-envelope"></i> ${esc(f.contact.email)}</p></div></div><div class="cp">${esc(f.copyright)}</div></footer>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('a');if(a)e.preventDefault();});<\/script></body></html>`;}
+
+/* ---- screens ---- */
+function renderSiteOverview(){const s=DB.site,pub=s.pages.filter(p=>p.status==='Published').length,on=s.homepage.filter(x=>x.enabled).length;PV.page='/';
+  const k=(ic,cls,v,l)=>`<div class="card kpi"><div class="ico ${cls}"><i class="fa-solid ${ic}"></i></div><div class="val mono">${v}</div><div class="lbl">${l}</div></div>`;
+  const c=(r,ic,t,d)=>`<div class="card coursecard" style="cursor:pointer" onclick="route('${r}')"><div class="thumb"><i class="fa-solid ${ic}"></i></div><h4>${t}</h4><div class="muted">${d}</div><div class="toplink" style="margin-top:10px">Open →</div></div>`;
+  $('#view').innerHTML=`<div class="grid k4" style="margin-bottom:18px">${k('fa-file-lines','i-green',s.pages.length,pub+' published pages')}${k('fa-bars','i-blue',s.header.nav.length,'Menu links')}${k('fa-layer-group','i-amber',on+'/'+s.homepage.length,'Homepage sections on')}${k('fa-link','i-slate',s.footer.columns.reduce((a,x)=>a+x.links.length,0),'Footer links')}</div>
+   <div class="grid courses" style="margin-bottom:18px">${c('preview','fa-display','Live Preview','Desktop, laptop, tablet & mobile')}${c('header','fa-heading','Header & Navigation','Logo, menu & top buttons')}${c('homepage','fa-house','Homepage','Hero & '+s.homepage.length+' sections')}${c('pages','fa-file-lines','Pages','All '+s.pages.length+' website pages')}${c('footer','fa-grip-lines','Footer','Columns, contact & socials')}</div>
+   <div class="card panel"><div class="row-head"><div><h3>Homepage snapshot</h3><div class="muted">Current content</div></div><a class="toplink" onclick="route('preview')">Full preview →</a></div><div class="pvhost" data-compact="1"></div></div>`;
+  mountPreviews();}
+function renderPreview(){$('#view').innerHTML=`<div class="card panel"><div class="pvhost" data-compact="0"></div></div>`;mountPreviews();}
+function renderHeader(){const h=DB.site.header;PV.page='/';
+  $('#view').innerHTML=`<div class="edsplit"><div data-live>
+   <div class="card panel"><h3>Logo & tagline</h3><div class="muted" style="margin-bottom:12px">Changes show in the preview instantly.</div>
+    <div class="field"><label>Logo text</label><input id="hLogo" value="${esc(h.logoText)}"></div><div class="field"><label>Tagline</label><input id="hTag" value="${esc(h.tagline||'')}"></div></div>
+   <div class="card panel" style="margin-top:16px"><h3>Navigation menu</h3><div class="muted" style="margin-bottom:12px">Label and link for each menu item.</div>
+    <div id="hNav">${h.nav.map(navRow).join('')}</div><button type="button" class="btn btn-ghost btn-sm" onclick="addRow('hNav',navRow({label:'New link',href:'/'}))"><i class="fa-solid fa-plus"></i> Add link</button></div>
+   <div class="card panel" style="margin-top:16px"><h3>Top buttons</h3><div class="muted" style="margin-bottom:12px">Call-to-action buttons on the right of the menu.</div>
+    <div id="hCtas">${h.ctas.map(ctaRow).join('')}</div><button type="button" class="btn btn-ghost btn-sm" onclick="addRow('hCtas',ctaRow({label:'Button',href:'/',style:'primary'}))"><i class="fa-solid fa-plus"></i> Add button</button></div>
+   <div style="margin-top:16px"><button class="btn btn-primary" onclick="saveNow('Header saved')"><i class="fa-solid fa-check"></i> Save header</button></div>
+  </div>${pvSide()}</div>`;
+  __collect=()=>{h.logoText=$('#hLogo').value;h.tagline=$('#hTag').value;h.nav=readRows($('#hNav'));h.ctas=readRows($('#hCtas'));};mountPreviews();}
+function renderHomepage(){const H=DB.site.hero;PV.page='/';const secs=DB.site.homepage;
+  $('#view').innerHTML=`<div class="edsplit"><div data-live>
+   <div class="card panel"><h3>Hero banner</h3><div class="muted" style="margin-bottom:12px">The big top section of the homepage.</div>
+    <div class="field"><label>Badge</label><input id="heBadge" value="${esc(H.badge||'')}"></div><div class="field"><label>Title</label><input id="heTitle" value="${esc(H.title||'')}"></div>
+    <div class="field"><label>Subtitle</label><textarea id="heSub" rows="2">${esc(H.subtitle||'')}</textarea></div>
+    <div class="form2"><div class="field"><label>Button label</label><input id="heCta" value="${esc(H.ctaLabel||'')}"></div><div class="field"><label>Button link</label><input id="heHref" value="${esc(H.ctaHref||'')}"></div></div></div>
+   <div class="card panel" style="margin-top:16px"><div class="row-head"><div><h3>Sections</h3><div class="muted">Switch on/off, reorder and edit. Separate items with |</div></div><button type="button" class="btn btn-ghost btn-sm" onclick="addSec()"><i class="fa-solid fa-plus"></i> Add section</button></div>
+    <div id="secList">${secs.map((s,i)=>secCard(s,i,secs.length)).join('')}</div></div>
+   <div style="margin-top:16px"><button class="btn btn-primary" onclick="saveNow('Homepage saved')"><i class="fa-solid fa-check"></i> Save homepage</button></div>
+  </div>${pvSide()}</div>`;
+  __collect=()=>{Object.assign(H,{badge:$('#heBadge').value,title:$('#heTitle').value,subtitle:$('#heSub').value,ctaLabel:$('#heCta').value,ctaHref:$('#heHref').value});
+    $$('#secList .seccard').forEach(c=>{const s=DB.site.homepage.find(x=>x.id===c.dataset.id);if(!s)return;s.title=$('.secTitle',c).value;s.body=$('.secBody',c).value;s.enabled=$('.secOn',c).checked;});};
+  mountPreviews();}
+function secCard(s,i,n){return `<div class="seccard" data-id="${s.id}"><div class="sechead"><div class="flex center" style="gap:10px;flex:1"><span class="drag">${i+1}</span>
+   <input class="secTitle" value="${esc(s.title)}" style="flex:1;border:1px solid transparent;border-radius:8px;padding:6px 8px;font:inherit;font-weight:600;color:var(--ink);background:transparent" onfocus="this.style.borderColor='var(--line)'" onblur="this.style.borderColor='transparent'"></div>
+   <div class="flex center" style="gap:6px"><button type="button" class="iconbtn" ${i===0?'disabled':''} onclick="moveSec('${s.id}',-1)" title="Move up"><i class="fa-solid fa-arrow-up"></i></button>
+    <button type="button" class="iconbtn" ${i===n-1?'disabled':''} onclick="moveSec('${s.id}',1)" title="Move down"><i class="fa-solid fa-arrow-down"></i></button>
+    <button type="button" class="iconbtn del" onclick="delSec('${s.id}')" title="Delete"><i class="fa-solid fa-trash"></i></button>
+    <label class="switch" title="Show on site"><input type="checkbox" class="secOn" ${s.enabled?'checked':''}><span></span></label></div></div>
+   <textarea class="secBody" rows="2">${esc(s.body||'')}</textarea></div>`}
+function moveSec(id,d){if(__collect)__collect();const a=DB.site.homepage,i=a.findIndex(x=>x.id===id),j=i+d;if(j<0||j>=a.length)return;[a[i],a[j]]=[a[j],a[i]];save();renderHomepage();}
+function delSec(id){if(__collect)__collect();const s=DB.site.homepage.find(x=>x.id===id);confirmBox('Delete section?','Remove "'+esc(s.title)+'" from the homepage.',()=>{DB.site.homepage=DB.site.homepage.filter(x=>x.id!==id);save();renderHomepage();toast('Section deleted','warn');});}
+function addSec(){if(__collect)__collect();DB.site.homepage.push({id:uid('h'),key:'text',title:'New section',body:'Write your content here.',enabled:true});save();renderHomepage();}
+function renderPages(){const ps=DB.site.pages;if(!ps.find(p=>p.slug===PV.page))PV.page=(ps[0]||{}).slug||'/';
+  $('#view').innerHTML=`<div class="edsplit"><div><div class="card panel"><div class="row-head"><div><h3>Website pages</h3><div class="muted">${ps.filter(p=>p.status==='Published').length} published · ${ps.filter(p=>p.status!=='Published').length} draft</div></div>
+    <button class="btn btn-primary btn-sm" onclick="pageEdit()"><i class="fa-solid fa-plus"></i> Add page</button></div>
+   <table><thead><tr><th>Title</th><th>URL</th><th>Status</th><th></th></tr></thead><tbody>${ps.map(p=>`<tr ${p.slug===PV.page?'style="background:#f3fbf7"':''}><td><div class="cellname">${esc(p.title)}</div><div class="cellsub">Updated ${new Date(p.updatedAt).toLocaleDateString()}</div></td><td class="mono">${esc(p.slug)}</td>
+    <td>${p.status==='Published'?'<span class="badge b-green">Published</span>':'<span class="badge b-slate">Draft</span>'}</td>
+    <td><div class="rowacts"><button class="iconbtn" title="Preview" onclick="PV.page='${esc(p.slug)}';renderPages()"><i class="fa-solid fa-eye"></i></button><button class="iconbtn" title="Edit" onclick="pageEdit('${p.id}')"><i class="fa-solid fa-pen"></i></button><button class="iconbtn del" title="Delete" onclick="pageDel('${p.id}')"><i class="fa-solid fa-trash"></i></button></div></td></tr>`).join('')}</tbody></table></div></div>${pvSide()}</div>`;
+  mountPreviews();}
+function pageEdit(id){const p=id?DB.site.pages.find(x=>x.id===id):{title:'',slug:'/new-page',status:'Draft',metaTitle:'',metaDesc:'',body:''};
+  modal(`<div class="modal"><div class="mh"><h3>${id?'Edit page':'Add page'}</h3><button class="x" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="mb"><form id="pgform" class="form2">
+   <div class="field"><label>Title</label><input name="title" value="${esc(p.title)}"></div><div class="field"><label>URL slug</label><input name="slug" value="${esc(p.slug)}"></div>
+   <div class="field"><label>Status</label><select name="status"><option ${p.status==='Published'?'selected':''}>Published</option><option ${p.status!=='Published'?'selected':''}>Draft</option></select></div>
+   <div class="field"><label>SEO title</label><input name="metaTitle" value="${esc(p.metaTitle||'')}"></div>
+   <div class="field full"><label>SEO description</label><textarea name="metaDesc" rows="2">${esc(p.metaDesc||'')}</textarea></div>
+   <div class="field full"><label>Page content</label><textarea name="body" rows="6">${esc(p.body||'')}</textarea>${p.slug==='/'?'<div class="muted" style="margin-top:6px">The Home page layout is edited under Homepage.</div>':''}</div>
+  </form></div><div class="mf"><button class="btn btn-ghost" onclick="closeModal()">Cancel</button><button class="btn btn-primary" onclick="pageSave('${id||''}')"><i class="fa-solid fa-check"></i> Save</button></div></div>`);}
+function pageSave(id){const d={};new FormData($('#pgform')).forEach((v,k)=>d[k]=v);if(!d.title.trim()){toast('Title required','bad');return;}
+  d.updatedAt=nowISO();if(id)Object.assign(DB.site.pages.find(x=>x.id===id),d);else{d.id=uid('p');DB.site.pages.push(d);}
+  PV.page=d.slug;save();closeModal();renderPages();toast(id?'Page updated':'Page added');}
+function pageDel(id){const p=DB.site.pages.find(x=>x.id===id);confirmBox('Delete page?','Remove "'+esc(p.title)+'" from the site.',()=>{DB.site.pages=DB.site.pages.filter(x=>x.id!==id);save();renderPages();toast('Page deleted','warn');});}
+function renderFooter(){const f=DB.site.footer;PV.page='/';
+  $('#view').innerHTML=`<div class="edsplit"><div data-live>
+   <div class="card panel"><h3>About & copyright</h3><div class="field" style="margin-top:12px"><label>About text</label><textarea id="fAbout" rows="3">${esc(f.about||'')}</textarea></div><div class="field"><label>Copyright line</label><input id="fCopy" value="${esc(f.copyright||'')}"></div></div>
+   <div class="card panel" style="margin-top:16px"><h3>Link columns</h3><div class="muted" style="margin-bottom:12px">Grouped link lists.</div>
+    <div id="fCols">${f.columns.map(colBlock).join('')}</div><button type="button" class="btn btn-ghost btn-sm" onclick="$('#fCols').insertAdjacentHTML('beforeend',colBlock({title:'New column',links:[]}));liveChanged()"><i class="fa-solid fa-plus"></i> Add column</button></div>
+   <div class="card panel" style="margin-top:16px"><h3>Contact</h3><div class="field" style="margin-top:12px"><label>Address</label><input id="fAddr" value="${esc(f.contact.address||'')}"></div>
+    <div class="form2"><div class="field"><label>Phone</label><input id="fPhone" value="${esc(f.contact.phone||'')}"></div><div class="field"><label>Email</label><input id="fEmail" value="${esc(f.contact.email||'')}"></div></div>
+    <h3 style="margin-top:6px">Social links</h3><div class="muted" style="margin-bottom:12px">Brand icon name + URL.</div>
+    <div id="fSoc">${f.socials.map(socRow).join('')}</div><button type="button" class="btn btn-ghost btn-sm" onclick="addRow('fSoc',socRow({icon:'fa-x-twitter',href:'#'}))"><i class="fa-solid fa-plus"></i> Add social</button></div>
+   <div style="margin-top:16px"><button class="btn btn-primary" onclick="saveNow('Footer saved')"><i class="fa-solid fa-check"></i> Save footer</button></div>
+  </div>${pvSide()}</div>`;
+  __collect=()=>{f.about=$('#fAbout').value;f.copyright=$('#fCopy').value;f.contact={address:$('#fAddr').value,phone:$('#fPhone').value,email:$('#fEmail').value};
+    f.socials=readRows($('#fSoc'));f.columns=$$('#fCols .colblock').map(b=>({title:$('.colTitle',b).value,links:readRows($('.colLinks',b))}));};
+  mountPreviews();}
+function colBlock(c){return `<div class="colblock"><div class="flex center" style="gap:8px;margin-bottom:8px"><input class="colTitle" value="${esc(c.title)}" placeholder="Column title" style="flex:1;padding:9px 11px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:13px;font-weight:600">
+   <button type="button" class="iconbtn del" title="Delete column" onclick="this.closest('.colblock').remove();liveChanged()"><i class="fa-solid fa-trash"></i></button></div>
+   <div class="colLinks">${(c.links||[]).map(navRow).join('')}</div>
+   <button type="button" class="btn btn-ghost btn-sm" onclick="this.previousElementSibling.insertAdjacentHTML('beforeend',navRow({label:'New link',href:'/'}));liveChanged()"><i class="fa-solid fa-plus"></i> Add link</button></div>`}
+
+/* ============ modal infra ============ */
+function modal(html,kind){const h=$('#modalHost');h.innerHTML=`<div class="overlay" onclick="if(event.target===this)closeModal()">${html}</div>`;}
+function closeModal(){$('#modalHost').innerHTML='';}
+function confirmBox(title,msg,onYes){modal(`<div class="modal" style="width:400px"><div class="mh"><h3>${title}</h3><button class="x" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="mb"><p style="margin:0;font-size:14px;line-height:1.6">${msg}</p></div>
+  <div class="mf"><button class="btn btn-ghost" onclick="closeModal()">Cancel</button><button class="btn btn-danger" id="cbox"><i class="fa-solid fa-check"></i> Confirm</button></div></div>`);
+  $('#cbox').onclick=()=>{closeModal();onYes();};}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+/* ============ custom dropdowns (replace native select menus) ============ */
+let CS=null;
+function enhanceSelect(sel){if(sel.__cs)return;sel.__cs=true;
+  const w=document.createElement('div');w.className='cs';sel.parentNode.insertBefore(w,sel);w.appendChild(sel);sel.classList.add('cs-native');sel.tabIndex=-1;
+  const b=document.createElement('button');b.type='button';b.className='cs-btn';w.appendChild(b);
+  const label=()=>{const o=sel.options[sel.selectedIndex];b.innerHTML=`<span>${esc(o?o.text:'')}</span><i class="fa-solid fa-chevron-down"></i>`;};
+  label();sel.addEventListener('change',label);
+  b.addEventListener('click',e=>{e.stopPropagation();openCs(sel,w);});
+  b.addEventListener('keydown',e=>{if(!CS&&(e.key==='ArrowDown'||e.key==='Enter'||e.key===' ')){e.preventDefault();openCs(sel,w);}});}
+function closeCs(){if(!CS)return;CS.m.remove();CS.w.classList.remove('open');document.removeEventListener('keydown',CS.k,true);CS=null;}
+function openCs(sel,w){if(CS&&CS.sel===sel){closeCs();return;}closeCs();
+  const r=w.getBoundingClientRect(),m=document.createElement('div');m.className='cs-menu';
+  m.innerHTML=[...sel.options].map((o,i)=>`<div class="cs-opt ${i===sel.selectedIndex?'sel':''}" data-i="${i}"><span>${esc(o.text)}</span>${i===sel.selectedIndex?'<i class="fa-solid fa-check"></i>':''}</div>`).join('');
+  document.body.appendChild(m);m.style.minWidth=r.width+'px';
+  const mh=Math.min(280,m.scrollHeight),mw=m.offsetWidth;
+  m.style.left=Math.max(8,Math.min(r.left,innerWidth-mw-8))+'px';
+  m.style.top=((innerHeight-r.bottom<mh+12&&r.top>mh+12)?r.top-mh-6:r.bottom+6)+'px';
+  w.classList.add('open');let hi=sel.selectedIndex;
+  const pick=i=>{sel.selectedIndex=i;sel.dispatchEvent(new Event('change',{bubbles:true}));closeCs();$('.cs-btn',w).focus();};
+  const setHi=i=>{hi=Math.max(0,Math.min(sel.options.length-1,i));[...m.children].forEach((o,j)=>o.classList.toggle('hi',j===hi));m.children[hi]&&m.children[hi].scrollIntoView({block:'nearest'});};
+  m.addEventListener('mousedown',e=>e.preventDefault());
+  m.addEventListener('click',e=>{const o=e.target.closest('.cs-opt');if(o)pick(+o.dataset.i);});
+  const k=e=>{if(e.key==='Escape'){e.stopPropagation();e.preventDefault();closeCs();}else if(e.key==='ArrowDown'){e.preventDefault();setHi(hi+1);}else if(e.key==='ArrowUp'){e.preventDefault();setHi(hi-1);}else if(e.key==='Enter'){e.preventDefault();pick(hi);}else if(e.key==='Tab')closeCs();};
+  document.addEventListener('keydown',k,true);CS={sel,w,m,k};}
+document.addEventListener('click',e=>{if(CS&&!e.target.closest('.cs-menu')&&!e.target.closest('.cs'))closeCs();});
+window.addEventListener('resize',closeCs);
+document.addEventListener('scroll',e=>{if(CS&&!(e.target.closest&&e.target.closest('.cs-menu')))closeCs();},true);
+new MutationObserver(()=>{if(CS&&!document.body.contains(CS.w))closeCs();$$('select:not(.cs-native)').forEach(enhanceSelect);}).observe(document.body,{childList:true,subtree:true});
+$$('select:not(.cs-native)').forEach(enhanceSelect);
+importLiteApps();save();
+addEventListener('storage',e=>{if(e.key==='s4w_lite_apps'){importLiteApps();save();}});
+if(sessionStorage.getItem('s4w_admin_auth')==='1') showApp(WORKSPACE);
+</script>
+</body>
+</html>

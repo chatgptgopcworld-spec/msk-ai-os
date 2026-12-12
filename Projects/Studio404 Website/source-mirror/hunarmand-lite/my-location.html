@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><title>My location</title>
+<style>body{font-family:system-ui,sans-serif;max-width:560px;margin:60px auto;padding:0 20px}button{font-size:18px;padding:12px 22px;background:#079560;color:#fff;border:0;border-radius:8px;cursor:pointer}#out{margin-top:24px;font-size:20px;font-weight:600}</style></head>
+<body><h2>Office location</h2><p>Button dabayein, browser location ki permission maange ga: Allow karein.</p>
+<button id="b">Get my location</button><div id="out"></div>
+<script>
+document.getElementById('b').onclick=function(){var o=document.getElementById('out');o.textContent='Location le raha hai...';
+navigator.geolocation.getCurrentPosition(function(p){var t=p.coords.latitude.toFixed(6)+', '+p.coords.longitude.toFixed(6);o.innerHTML=t+'<br><small>Accuracy: ~'+Math.round(p.coords.accuracy)+' m. Yeh numbers copy karke Claude ko bhej dein.</small>';},
+function(e){o.textContent='Error: '+e.message;},{enableHighAccuracy:true,timeout:20000});};
+</script></body></html>

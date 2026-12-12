@@ -3,4 +3,5 @@ build/book-*.html
 build/mockup.html
 # generated, large: rebuild with the build scripts (see CLAUDE.md)
 deliverables/*.pdf
+deliverables/**/*.pdf
 seller-kit/*.zip

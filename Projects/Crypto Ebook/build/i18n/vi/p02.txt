@@ -1,0 +1,250 @@
+251	Đuổi theo nến xanh
+252	Mua ở hỗ trợ hoặc khi kiểm tra lại, đừng bao giờ mua lúc giá vọt
+253	Gỡ gạc
+254	Gấp đôi khối lượng sau khi thua
+255	Giới hạn lỗ trong ngày, rồi đóng nền tảng
+256	Quá tự tin
+257	Bỏ quy trình sau chuỗi thắng
+258	Rủi ro mỗi lệnh như nhau, thắng hay thua
+259	Nghi ngờ
+260	Đổi chiến lược mỗi tuần
+261	Đánh giá hệ thống sau hơn 30 lệnh đã ghi
+262	Sự tự tin thật sự đến từ đâu
+263	Tự tin không phải cảm giác bạn tự thuyết phục mình. Đó là bằng chứng: lệnh giấy, nhật ký và tỷ lệ thắng bạn đã đo trên chính các điểm vào của mình.
+264	Viết ra quy tắc của bạn
+265	Bạn giao dịch gì, khi nào, rủi ro bao nhiêu và khi nào dừng.
+266	Tuân thủ trong 30 lệnh
+267	Không sửa giữa chừng mẫu thử.
+268	Xem lại các con số
+269	Giữ những gì dữ liệu ủng hộ. Mỗi lần chỉ thay một điều.
+270	Lời thề của nhà giao dịch
+271	Tôi sẽ không đuổi giá. Tôi sẽ không bình quân giá cho lệnh đã chạm điểm vô hiệu. Tôi sẽ dừng khi ngày của tôi kết thúc. <b>Tôi bảo vệ vốn trước tiên.</b>
+272	Ghi nhớ
+273	Tâm lý: điểm kiểm tra
+274	Trước khi tiếp tục, đánh dấu mọi dòng
+275	Tôi kể tên được năm giai đoạn của cái bẫy câu chuyện.
+276	Tôi có giới hạn lỗ hằng ngày bằng văn bản.
+277	Tôi có quy tắc cho việc cần làm sau khi thua.
+278	Tôi biết cảm xúc nào khiến tôi tốn kém nhất.
+279	Tự kiểm tra
+280	Kể tên ba quy tắc với truyền thông.
+281	Rủi ro cao nhất ở giai đoạn cảm xúc nào?
+282	Phản ứng với FOMO sau một cây nến lớn là gì?
+283	Sự tự tin thật sự đến từ đâu?
+284	Câu hỏi nhật ký
+285	Mô tả quyết định tiền bạc gần nhất bạn đưa ra vì hào hứng hoặc sợ hãi. Quy tắc nào đã có thể ngăn nó?
+286	Ghi chú của tôi
+287	Mô-đun 02 · Dữ liệu quyết định tất cả
+288	Mô-đun hai · DDE
+289	Dữ liệu quyết định<br>tất cả
+290	Crypto vận động theo chu kỳ. Hãy biết mùa trước khi chọn hạt giống.
+291	Chu kỳ thị trường tăng và giảm
+292	Halving Bitcoin và nhịp khoảng bốn năm
+293	Tích lũy, mở rộng và suy giảm
+294	Quy tắc rủi ro cốt lõi: rút vốn gốc, giao dịch giấy, đặt mục tiêu ngày
+295	"Đọc chu kỳ trước, rồi mới đọc cây nến."
+296	2.1 · Động cơ
+297	Trong lịch sử, thị trường crypto vận động theo chu kỳ khoảng bốn năm, neo vào một sự kiện định sẵn: halving.
+298	Chu kỳ thị trường tăng
+299	Giai đoạn giá coin tăng xa và nhanh.
+300	Chu kỳ thị trường giảm
+301	Giai đoạn giá coin giảm và ở mức thấp kéo dài.
+302	Khoảng mỗi bốn năm (mỗi 210.000 khối), phần thưởng trả cho <b>thợ đào Bitcoin</b> để bảo vệ mạng lưới bị <b>cắt 50%</b>. Nguồn cung mới chậm lại trong khi nhu cầu tự do thay đổi. Trong lịch sử, các thị trường tăng lớn đã theo sau.
+303	Khởi nguyên 2009
+304	Th11 2012
+305	Th7 2016
+306	Th5 2020
+307	Th4 2024
+308	PHẦN THƯỞNG KHỐI, BTC MỖI KHỐI
+309	<b>Mỗi lần halving cắt một nửa lượng Bitcoin mới phát hành.</b> Ngày năm 2028 là ước tính; ngày chính xác phụ thuộc thời gian tạo khối.
+310	Halving
+311	Ngày
+312	Phần thưởng sau đó
+313	Nguồn cung đã phát hành (xấp xỉ)
+314	Lần 1
+315	28 tháng 11, 2012
+316	25 BTC
+317	Lần 2
+318	9 tháng 7, 2016
+319	12,5 BTC
+320	Lần 3
+321	11 tháng 5, 2020
+322	6,25 BTC
+323	Lần 4
+324	19-20 tháng 4, 2024
+325	3,125 BTC
+326	Lần 5
+327	khoảng 2028
+328	1,5625 BTC
+329	20,3 triệu (dự kiến)
+330	Kiểm chứng
+331	Nguồn cung tối đa của Bitcoin là <b>21 triệu</b> coin. Số liệu nguồn cung là giá trị làm tròn theo lịch giao thức.
+332	2.2 · Giải phẫu một chu kỳ
+333	TÍCH LŨY
+334	đi ngang, trước halving
+335	THỊ TRƯỜNG TĂNG
+336	khoảng 1 - 1,5 năm
+337	THỊ TRƯỜNG GIẢM
+338	khoảng 1 - 2 năm
+339	THIẾT LẬP LẠI
+340	HALVING
+341	đỉnh chu kỳ
+342	Thời gian ->
+343	SƠ ĐỒ, KHÔNG PHẢI DỰ BÁO
+344	<b>Thị trường tăng:</b> thường khoảng 1 đến 1,5 năm. <b>Thị trường giảm:</b> thường 1 đến 2 năm. Trước mỗi lần halving thị trường hay đi ngang: đó là <b>giai đoạn tích lũy</b>.
+345	Giai đoạn
+346	Diễn biến
+347	Việc của bạn
+348	Tích lũy
+349	Đi ngang, ít quan tâm, chán nản lan rộng
+350	Xây danh mục dài hạn từng phần
+351	Thị trường tăng
+352	Đỉnh cao hơn, người tham gia tăng
+353	Đi theo xu hướng, chốt dần khi giá mạnh
+354	Thị trường giảm
+355	Đỉnh thấp hơn, nhịp hồi thất bại
+356	Giữ tiền mặt, giao dịch nhỏ hoặc không giao dịch
+357	Thiết lập lại
+358	Lực bán cạn kiệt, hình thành vùng giá
+359	Nghiên cứu, đánh dấu mức giá, chuẩn bị
+360	Đọc nến
+361	Mỗi cây nến đại diện cho khung thời gian bạn chọn. Trên biểu đồ tuần, một nến là một tuần giá mở, cao, thấp và đóng; trên biểu đồ tháng là một tháng. Cùng một lịch sử trông bình lặng ở thiết lập này và hỗn loạn ở thiết lập khác, vì vậy khung thời gian là một phần của phân tích.
+362	Nâng cấp chuyên nghiệp · chu kỳ không phải đồng hồ hẹn giờ
+363	Bốn lần halving đã hoàn tất là mẫu rất nhỏ. ETF giao ngay, tổ chức và điều kiện vĩ mô có thể kéo dài, rút ngắn hoặc phá vỡ nhịp. Hãy dùng chu kỳ để đặt <b>mức độ quyết liệt</b>, và dùng cấu trúc giá để xác nhận.
+364	2.3 · Trên biểu đồ
+365	Bàn nghiên cứu
+366	<b>Giai đoạn tích lũy của Bitcoin trước halving:</b> đi ngang trong khi khối lượng và động lượng phục hồi.
+367	<b>Thị trường tăng của Bitcoin sau halving</b> (khung tuần, Bitstamp): vùng giá bị phá và tiếp theo là chuỗi nhịp mở rộng.
+368	Điều gì thay đổi ở điểm chuyển giao
+369	Giá ngừng quay về giữa vùng giá cũ.
+370	Nhịp điều chỉnh giữ được trên kháng cự cũ.
+371	Khối lượng tăng khi đi lên và giảm khi điều chỉnh.
+372	Động lượng khung lớn vẫn dương.
+373	2.4 · Thị trường giảm
+374	<b>Thị trường giảm của Bitcoin</b> (khung tuần, Bitstamp): đỉnh thấp dần dưới một trần, các nhịp hồi thất bại, rồi một nền phẳng kéo dài.
+375	Lịch sử sụt giảm
+376	2013 đến 2015
+377	khoảng $1.150 xuống $170
+378	2017 đến 2018
+379	khoảng $19.700 xuống $3.200
+380	2021 đến 2022
+381	khoảng $69.000 xuống $15.500
+382	2025 đến nay
+383	khoảng $126.200 xuống $55.100
+384	<b>Mức giảm từ đỉnh đến đáy của Bitcoin.</b> Giá sàn xấp xỉ. Cột cuối kéo đến đáy ngày 21/11/2026 và có thể chưa phải đáy cuối cùng.
+385	Ảnh chụp chu kỳ · đầu tháng 12/2026
+386	Sau halving tháng 4/2024, Bitcoin lập kỷ lục gần <b>$126.200 vào ngày 6/10/2025</b>, khoảng 18 tháng sau. Đến ngày 30/11/2026 giá đóng cửa gần <b>$59.500</b>. Điều này khớp với nhịp của khóa học, nhưng không ai xác nhận được đáy chu kỳ trừ khi nhìn lại. Hãy kiểm tra dữ liệu trực tiếp trước khi hành động.
+387	Cảnh báo rủi ro · altcoin giảm sâu hơn
+388	Nếu Bitcoin có thể mất ba phần tư giá trị, nhiều altcoin mất 90% hoặc hơn, và một số không bao giờ hồi phục.
+389	2.5 · Lợi nhuận của một chu kỳ
+390	Nghiên cứu kinh điển: mua quanh lần halving đầu tiên.
+391	Một người đầu tư <b>$1.000</b> vào Bitcoin quanh halving ngày 28/11/2012, với giá khoảng <b>$12</b> mỗi coin. Một năm sau giá khoảng <b>$1.150</b>.
+392	$1.150 ÷ $12 ≈ 96× · $1.000 → khoảng $96.000
+393	ROI = (cuối − đầu) ÷ đầu × 100 ≈ 9.500%
+394	Ghi chú gốc viết là "ROI 105%". Phép chia cho ra <b>bội số khoảng 96 lần</b>, tức ROI xấp xỉ 9.500% trước phí và thuế. Nó cũng giả định một lần thoát gần như hoàn hảo mà rất ít người làm được.
+395	Lợi nhuận giảm dần
+396	Chu kỳ 2012
+397	Chu kỳ 2016
+398	Chu kỳ 2020
+399	Chu kỳ 2024
+400	GIÁ NGÀY HALVING ĐẾN ĐỈNH CHU KỲ, BỘI SỐ
+401	<b>Xấp xỉ:</b> $12 lên $1.130 · $650 lên $19.700 · $8.750 lên $69.000 · khoảng $64.000 lên $126.200.
+402	Nhận xét của khóa học
+403	Lợi nhuận mỗi chu kỳ của Bitcoin đang thu hẹp khi mỗi halving cắt phần thưởng và thị trường lớn dần. Nhiều nhà giao dịch vì thế tìm đến <b>altcoin</b> để có bội số lớn hơn.
+404	Cảnh báo rủi ro · bội số lớn, hố sâu lớn
+405	Lợi nhuận tiềm năng lớn hơn của altcoin đi kèm sụt giảm lớn hơn, thanh khoản mỏng hơn và khả năng mất trắng có thật.
+406	2.6 · Quản trị rủi ro
+407	Khi khoản đầu tư tăng gấp đôi, hãy rút số vốn ban đầu. Phần còn lại trên thị trường là lợi nhuận.
+408	Đầu tư $1.000
+409	tiền của chính bạn
+410	Giá trị đạt $2.000
+411	đạt 2×
+412	Rút $1.000
+413	về ngân hàng
+414	$1.000 ở lại
+415	tiền lời
+416	Vì sao cách này hiệu quả
+417	Vốn gốc của bạn giờ đã an toàn trong ngân hàng. Vị thế còn lại và lợi nhuận của nó không còn đe dọa tiền tiết kiệm, nên bạn có thể vượt qua biến động với cái đầu tỉnh táo.
+418	Quy tắc hai: đừng bắt đầu bằng hợp đồng tương lai
+419	Nhiều người lao vào giao dịch futures ngay ngày họ biết đến crypto. <b>Đừng.</b> Hãy học thị trường trước, rồi giao dịch giấy trên môi trường thử nghiệm của Binance hoặc Bybit. Ghi lại mọi lệnh, giao ngay hay futures, và nghiên cứu tỷ lệ thắng của bạn.
+420	Sẵn sàng dùng tiền thật khi
+421	Tiêu chuẩn tối thiểu (phiên bản cao cấp)
+422	Cỡ mẫu
+423	Ít nhất 30 lệnh giấy đã ghi theo một hệ thống viết sẵn
+424	Kỳ vọng
+425	Dương sau khi trừ phí ước tính
+426	Kỷ luật
+427	Không phá cắt lỗ trong 20 lệnh gần nhất
+428	Sụt giảm
+429	Mức sụt giảm giấy lớn nhất là mức bạn chấp nhận được với tiền thật
+430	Cảnh báo rủi ro · đòn bẩy
+431	Futures thêm rủi ro thanh lý và chi phí funding. Với đòn bẩy 10×, một biến động ngược chiều dưới 10% có thể xóa sạch ký quỹ của vị thế. Mô-đun 11 có bảng đầy đủ.
+432	Kế hoạch rút vốn của tôi
+433	2.7 · Sổ quy tắc hằng ngày
+434	Không có mục tiêu, bạn sẽ cứ vào lệnh cho đến khi thị trường lấy lại cả ngày của bạn.
+435	Kế hoạch mẫu
+436	Hạng mục
+437	Thiết lập
+438	Danh mục
+439	Mục tiêu ngày
+440	$10 đến $15
+441	Thị trường
+442	Giao ngay hoặc futures
+443	Nhìn vào thực tế
+444	$10 đến $15 mỗi ngày là 1% đến 1,5% mỗi ngày. Nếu lãi kép, con số đó sẽ phi thường. Hãy coi nó là <b>mức trần báo bạn dừng lại</b>, không bao giờ là thu nhập bạn đương nhiên có.
+445	Đạt mục tiêu
+446	dừng và thoát
+447	Muốn thêm một lệnh?
+448	chỉ dùng lợi nhuận
+449	Lãi $20?
+450	mạo hiểm $10 trong đó
+451	Trường hợp xấu nhất
+452	ngày vẫn có lãi
+453	Không dùng vốn ban đầu sau khi đạt mục tiêu
+454	Nếu bạn lãi $20, chỉ dùng $10 cho lệnh tiếp theo. Dù thất bại hoàn toàn, bạn vẫn kết thúc ngày có lãi.
+455	Nâng cấp chuyên nghiệp · thêm quy tắc đối xứng
+456	Mục tiêu lợi nhuận mà không có giới hạn lỗ chỉ là nửa cuốn sổ quy tắc. Đặt <b>giới hạn lỗ hằng ngày</b> (ví dụ 2% tài khoản, hoặc hai lệnh thua). Chạm đến là ngày kết thúc.
+457	Đặt quy tắc, rồi giữ đúng
+458	Quy mô danh mục giao dịch của tôi: ______
+459	Mục tiêu ngày của tôi: ______ và tôi dừng khi đạt được
+460	Giới hạn lỗ ngày của tôi: ______
+461	Số lệnh tối đa mỗi ngày của tôi: ______
+462	Dữ liệu quyết định tất cả: điểm kiểm tra
+463	Tôi xác định được thị trường hiện tại ở giai đoạn nào của chu kỳ và nêu hai lý do.
+464	Tôi biết bốn ngày halving và phần thưởng.
+465	Tôi có kế hoạch rút vốn ban đầu.
+466	Tôi sẽ giao dịch giấy trước khi chơi futures.
+467	Điều gì xảy ra khi halving?
+468	Các giai đoạn tăng và giảm thường kéo dài bao lâu?
+469	Giai đoạn trước halving thường được gọi là gì?
+470	Khoản đầu tư $500 của bạn tăng gấp đôi. Bạn làm gì?
+471	Bạn đạt mục tiêu ngày với $30 lãi và muốn thêm một lệnh. Bạn được dùng gì?
+472	Mô-đun 03 · Cấu trúc thị trường
+473	Mô-đun ba · Phân tích kỹ thuật, phần 1
+474	Cấu trúc<br>thị trường
+475	Cấu trúc là ngữ pháp của giá. Nắm được nó, mọi biểu đồ sẽ đọc như một câu văn.
+476	Khung thời gian lớn và nhỏ
+477	Cấu trúc tăng: đỉnh cao hơn, đáy cao hơn
+478	Cấu trúc giảm: đỉnh thấp hơn, đáy thấp hơn
+479	RSI, QQE MOD và phân kỳ
+480	"Khung lớn trước. Luôn luôn."
+481	3.1 · Nền tảng
+482	Có hai cấu trúc thị trường: tăng, khi giá đi lên, và giảm, khi giá đi xuống.
+483	Đừng nhầm lẫn hai điều
+484	<b>Chu kỳ thị trường</b> tăng và giảm (Mô-đun 2) và <b>cấu trúc thị trường</b> tăng hay giảm có chung ý tưởng, nhưng cấu trúc tồn tại trên mọi khung thời gian, kể cả bên trong chu kỳ ngược chiều.
+485	Đặt BTC trên TradingView ở 12H thì mỗi nến là 12 giờ. Chọn 1H thì mỗi nến là một giờ.
+486	Nhóm
+487	Khung thời gian
+488	Dùng cho
+489	<b>HTF</b> · khung thời gian lớn
+490	12H, 1D, 1W
+491	Hướng đi, mức giá chính, đường xu hướng
+492	<b>LTF</b> · khung thời gian nhỏ
+493	15m, 30m, 1H, 4H
+494	Tinh chỉnh điểm vào, cấu trúc ngắn hạn
+495	<b>Thực thi</b> (Mô-đun 11)
+496	1m
+497	Chỉ scalping, khi được HTF cho phép
+498	Thứ tự không bao giờ đổi
+499	Luôn xem khung lớn trước, khung nhỏ sau.
+500	Tín hiệu khung lớn có trọng lượng hơn khung nhỏ.

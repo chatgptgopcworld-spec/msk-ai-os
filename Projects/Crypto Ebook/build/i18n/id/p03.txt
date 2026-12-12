@@ -1,0 +1,239 @@
+502	tren dan bias
+504	level dan trend line
+506	zona
+508	entry
+509	Peningkatan pro · aturan konflik
+510	Jika HTF dan LTF tidak sepakat, Anda sedang trading pullback, bukan tren. Kecilkan ukuran dan target, atau tunggu sampai time frame kecil berbalik ke arah time frame besar.
+511	3.2 · Struktur bullish
+512	Dalam struktur pasar bullish, baik Bitcoin maupun altcoin, di time frame besar atau kecil, harga terus mencetak <b class="up">higher high (HH)</b> dan <b class="up">higher low (HL)</b>.
+515	ILUSTRASI
+516	<b>Tangga naik.</b> Setiap pullback berhenti di atas yang sebelumnya, setiap rally melampaui high sebelumnya.
+517	<b>HH dan HL</b> digambar tangan di grafik 15 menit.
+518	<b>Contoh nyata</b> struktur bullish di grafik harian.
+519	Cara memakainya
+520	Beli di dekat higher low. Struktur tetap valid selama higher low terakhir bertahan berdasarkan <b>close</b> candle.
+521	3.3 · Struktur bearish
+522	Dalam struktur pasar bearish, di time frame dan koin apa pun, harga terus mencetak <b class="dn">lower high (LH)</b> dan <b class="dn">lower low (LL)</b>.
+525	<b>Tangga turun.</b> Setiap rally dijual lebih cepat.
+526	<b>LH dan LL</b> digambar di grafik harian.
+527	<b>Contoh nyata:</b> puncak distribusi bergulir menjadi downtrend.
+528	Peningkatan pro · break of structure
+529	Downtrend mulai diragukan saat harga close di atas lower high terakhir, dan perubahannya jauh lebih kuat jika pullback berikutnya membentuk higher low. Satu wick bukan pembalikan.
+530	3.4 · Momentum
+531	RSI mengukur kecepatan dan besarnya perubahan harga terbaru pada skala 0 sampai 100. Ingat dua zona.
+532	Zona oversold (OSZ) · di bawah 30
+533	Tekanan jual sudah besar. Pantulan makin mungkin terjadi.
+534	Zona overbought (OBZ) · di atas 70
+535	Tekanan beli sudah besar. Aksi ambil untung makin mungkin terjadi.
+537	oversold
+538	overbought
+539	<b>RSI dihitung dari candle di atas</b> (14 periode). Nilai di bawah 30 dan di atas 70 menandai kondisi yang meregang.
+540	Tips HTF
+541	Nilai di time frame besar lebih bermakna daripada time frame kecil. Ini berlaku untuk RSI dan semua analisis lain.
+542	<b>Tampilan gabungan:</b> harga, RSI dekat garis bawah, dan QQE berubah hijau di grafik harian.
+543	3.5 · Aturan RSI SK
+544	<b>Zona oversold:</b> RSI menyentuh garis 30.
+545	RSI bergerak di antara dua zonanya.
+546	Aturan kursus
+547	Koin di zona oversold diperlakukan sebagai <b>zona beli</b>, Bitcoin maupun altcoin.
+548	Perhatikan terutama pita antara <b>RSI 30 dan RSI 20</b>.
+549	<b>Beli bertahap. Jangan pernah beli di satu harga.</b>
+550	Mulai menjual di <b>zona overbought</b>.
+551	Bagian
+552	Level RSI
+553	Dari rencana $100
+554	Kumulatif
+555	lebih rendah lagi
+556	Peringatan risiko · oversold bisa tetap oversold
+557	Dalam downtrend kuat RSI bisa bertahan di bawah 30 sementara harga terus anjlok. "Oversold" adalah kondisi, bukan jaminan.
+558	Peningkatan pro · tiga izin sebelum bagian pertama
+559	Harga berada di zona demand HTF yang sudah ditandai.
+560	Tren HTF tidak sedang terjun bebas, atau rencananya trade kecil melawan tren.
+561	Harga invalidasi sudah ditulis, dan ukuran diatur agar jika tersentuh hanya merugi kecil sesuai rencana.
+563	QQE MOD adalah histogram yang dipakai kursus untuk melihat apakah tekanan beli atau jual sedang menguat.
+564	Bar hijau
+565	Momentum berpihak ke pembeli. Dalam bahasa kursus: tekanan beli.
+566	Bar merah
+567	Momentum berpihak ke penjual. Dalam bahasa kursus: tekanan jual.
+568	Cek fakta · apa yang diukur QQE MOD
+569	QQE MOD dihitung dari <b>RSI yang dihaluskan</b> dengan pita bergaya volatilitas. Ini indikator <b>momentum</b> dan tidak membaca volume transaksi. Pakai untuk momentum, dan pakai <b>bar volume</b> di bawah harga untuk mengonfirmasi partisipasi nyata.
+570	<b>QQE MOD</b> di panel paling bawah: kelompok hijau muncul saat momentum berbalik naik dari RSI yang lemah.
+571	Perilaku QQE
+572	Bar volume
+573	Bacaan
+574	Hijau membesar
+575	Naik
+576	Pergerakan didukung
+577	Hijau memudar
+578	Turun
+579	Kenaikan kehilangan tenaga; pertimbangkan ambil profit
+580	Merah membesar
+581	Penjual menguasai
+582	Merah memudar
+583	Penjualan melemah; amati pembentukan dasar
+584	3.7 · Divergensi
+585	Divergensi adalah peringatan dini bahwa mesin di balik pergerakan sedang berubah.
+586	DIVERGENSI BEARISH
+587	HARGA
+589	Higher high
+590	Lower high
+591	DIVERGENSI BULLISH
+592	Lower low
+593	Higher low
+594	Jenis
+595	Harga
+596	Peringatan akan
+597	<b class="dn">Bearish</b>
+598	Higher high (struktur bullish berlanjut)
+599	Lower high (turun)
+600	Pergerakan turun
+601	<b class="up">Bullish</b>
+602	Lower low (harga masih turun)
+603	Higher low (naik)
+604	Pergerakan naik
+605	Sketsa <b>divergensi bearish</b>: harga naik sementara momentum turun.
+606	Sketsa <b>divergensi bullish</b>: harga turun sementara momentum naik.
+607	Peningkatan pro · tunggu pemicunya
+608	Divergensi bisa berulang beberapa kali sebelum harga berbalik. Bertindak hanya setelah struktur mengonfirmasi: tembusnya lower high terakhir untuk long, atau higher low terakhir untuk short.
+609	Struktur Pasar: checkpoint
+610	Saya menandai HH/HL atau LH/LL di 1D sebelum yang lain.
+611	Saya bisa membaca OSZ dan OBZ tanpa ragu.
+612	Saya tidak pernah beli dalam satu order.
+613	Saya bisa mengenali kedua jenis divergensi.
+614	Time frame mana yang termasuk HTF di kursus ini?
+615	Definisikan struktur pasar bullish.
+616	Di mana zona oversold dan overbought dimulai?
+617	Harga membuat higher high, RSI membuat lower high. Apa ini?
+618	Apa yang diukur QQE MOD?
+619	Modul 04 · Supply &amp; Demand
+620	Modul empat (VVIP) · Analisis teknikal, bagian 2
+621	Supply &amp;<br>Demand
+622	Harga bergerak karena salah satu pihak kehabisan tenaga. Temukan di mana itu terjadi, dan Anda tahu di mana harus menunggu.
+623	Support dan resistance sebagai zona demand dan supply
+624	Cara whale dan market maker memutar range
+625	Range, uji berulang, dan konfluensi
+626	Flip S/R, retest, dan fair value gap
+627	"Kita trading di antara range."
+628	4.1 · Hukum dasar
+629	Saat permintaan pada koin naik sementara pasokan menyusut, harganya naik.
+630	Zona demand = support
+631	Tempat koin <b>memantul</b>. Pembeli berulang kali masuk di sini.
+632	Zona supply = resistance
+633	Tempat koin <b>ditolak</b>. Penjual berulang kali masuk di sini.
+634	ZONA DEMAND · SUPPORT
+635	ZONA SUPPLY · RESISTANCE
+636	<b>Pita bawah</b> adalah demand (harga memantul). <b>Pita atas</b> adalah supply (harga ditolak).
+637	<b>Range di antara dua garis</b>, digambar tangan di grafik ETH 4H.
+638	Peningkatan pro · gambar zona, bukan garis tipis
+639	Tandai setiap level sebagai pita yang mencakup wick dan close di titik balik. Harga jarang berbalik di satu angka persis.
+640	4.2 · Para pemain
+641	Pemain besar butuh likuiditas. Range memberikannya berulang kali.
+642	Akumulasi
+643	beli di demand
+644	Pump
+645	harga cetak high baru
+646	Distribusi
+647	ambil profit dekat supply
+648	Turun
+649	kembali ke demand
+650	Ulangi
+651	siklus lagi
+652	Contoh kasus
+653	Misalkan harga bisa diperdagangkan di <b>$2, $4, $6, $8, atau $10</b>. Para maker memilih membeli di <b>$2</b>, zona demand. Uang mereka mendorong harga ke high baru. Saat mendekati <b>$10</b> mereka mulai ambil profit, dan harga turun lagi. Siklus berulang.
+654	BELI
+655	$2 · demand
+656	tahan
+657	JUAL
+658	$10 · supply
+659	TANGGA HARGA
+660	Trading bersama mereka, bukan untuk mereka
+661	Kebiasaan ritel terlambat
+662	Kebiasaan berbasis zona
+663	Membeli candle hijau besar dekat $10
+664	Menunggu harga kembali dekat $2
+665	Menjual panik di $2
+666	Menaruh invalidasi tepat di bawah demand
+667	Tanpa target
+668	Targetnya zona seberang
+669	Peringatan risiko · zona bisa gagal
+670	"Whale menjaga level ini" hanyalah cerita sampai harga membuktikannya. Setiap trade zona butuh jalan keluar jika zona jebol.
+671	4.3 · Range
+672	Range ada di time frame kecil dan besar. Level yang diuji berulang kali mulai melemah.
+673	Aturan praktis kursus
+674	Jika support atau resistance diuji <b>lebih dari 3 kali</b>, ia mulai lemah: peluang harga <b>tembus ke atas atau ke bawah</b> dan membangun range baru makin besar. Dengan <b>kurang dari 3 uji</b>, level masih dianggap kuat.
+675	<b>Skenario bullish:</b> support bertahan, resistance terus dikikis sampai harga tembus.
+676	<b>Uji berulang</b> pada kedua tepi di dalam range.
+677	<b>Skenario bearish:</b> support diuji berkali-kali, lalu jebol.
+678	Situasi
+679	Rencana
+680	Uji ke-1 atau ke-2
+681	Level kemungkinan bertahan
+682	Trading pantulan, stop di luar zona
+683	Uji ke-3
+684	Order mulai habis
+685	Ukuran lebih kecil, profit lebih cepat
+686	Uji ke-4 dan seterusnya
+687	Risiko tembus tinggi
+688	Berhenti melawan; siapkan breakout dan retest
+689	Tips
+690	Kita selalu trading di antara range.
+691	Dalam contoh di atas, range trading-nya $2 sampai $10.
+692	4.4 · Konfluensi
+693	Di kursus ini, trading yang terjadi di antara area range, tempat level dan aktivitas berkumpul, disebut konfluensi.
+694	<b>Level horizontal</b> di ETH 12H: harga terus bereaksi di area yang sama.
+695	Mulai di 12H
+696	Gambar hanya level yang jelas terlihat dari jauh.
+697	Turun ke 4H
+698	Tambahkan zona yang berada di dalam struktur 12H.
+699	Selesaikan di 1H
+700	Sempurnakan area entry. Hapus apa pun yang hanya menambah kebisingan.
+701	<b>Indikator bantu:</b> pemula bisa memakai skrip komunitas auto-support/resistance (kursus menyebut <b>Auto-Support jamc</b>) sebagai panduan.
+702	Peningkatan pro · konfluensi berarti alasan yang independen
+703	Level horizontal ditambah trend line ditambah kondisi RSI adalah tiga alasan. Tiga osilator momentum yang sepakat hanyalah satu alasan diulang tiga kali.
+704	4.5 · Flip
+705	Setelah breakout yang sah, resistance lama menjadi support baru. Saat breakdown, support lama menjadi resistance baru.
+706	resistance menjadi support
+707	ditolak
+708	retest
+709	breakout
+710	<b>Flip S/R bullish.</b> Ditolak, ditolak, tembus, retest, berlanjut.
+711	Flip dan breakout <b>bullish</b>.
+712	Flip <b>bearish</b>: support hilang, lalu dijual saat retest.
+713	Dua cara masuk, tidak ada yang ketiga
+714	Entah <b>menunggu beli di support</b>, atau <b>menunggu dan membeli breakout saat retest</b>. Mengejar candle breakout tidak ada dalam daftar.
+715	Peningkatan pro · apa yang dihitung sebagai tembus
+716	<b>Close</b> candle di luar zona pada time frame trading Anda, idealnya dengan volume di atas rata-rata. Wick yang menembus garis sering kali hanya perburuan likuiditas.
+717	4.6 · Candle tidak efisien
+718	Candle merah atau hijau yang sangat besar melewati harga terlalu cepat untuk transaksi dua arah yang normal. Kursus menyebutnya candle tidak efisien.
+719	FAIR VALUE GAP
+720	gap dikunjungi lagi
+721	<b>Tampilan tiga candle:</b> gap adalah ruang antara wick candle sebelum candle besar dan wick candle sesudahnya.
+722	<b>Fair value gap</b> dilingkari di grafik ETH 12H, kemudian dikunjungi lagi.
+723	Gagasan kursus
+724	Harga cenderung kembali dan <b>mengisi</b> area tidak efisien ini, sehingga berguna sebagai target dan zona reaksi potensial.
+725	Catatan asli menyebut gap <b>selalu</b> terisi. Banyak gap memang terisi, tetapi ada yang butuh berbulan-bulan dan ada yang tidak pernah. Anggap FVG sebagai <b>magnet yang mungkin</b>, bukan jaminan yang membenarkan menahan trade rugi.
+726	Supply &amp; Demand: checkpoint
+727	Saya menggambar zona sebagai pita mulai dari HTF.
+728	Saya menghitung berapa kali sebuah level diuji.
+729	Saya beli di support atau retest, bukan di lonjakan.
+730	Saya tahu di mana ide zona saya salah.
+731	Apa itu zona demand?
+732	Apa arti uji keempat pada support?
+733	Apa yang terjadi pada resistance setelah breakout yang sah?
+734	Apa dua entry yang diizinkan di sekitar breakout?
+735	Apakah fair value gap selalu terisi?
+736	Modul 05 · Trend Line &amp; Level
+737	Modul lima
+738	Trend Line &amp;<br>Level-ke-Level
+739	Tren adalah teman Anda, sampai ia berakhir. Inilah cara menggambarnya, dan cara trading dari satu level ke level berikutnya.
+740	Menggambar trend line yang valid
+741	Trading level-ke-level
+742	Metode kuartal dengan alat Fibonacci
+743	Mengubah peta Anda menjadi rencana trading
+744	"Tren adalah teman Anda, sampai ia berakhir."
+745	5.1 · Trend line
+746	Perkecil tampilan sampai arahnya jelas. Lalu hubungkan titik-titik yang sudah dihormati harga.
+747	sentuhan 1
+748	sentuhan 2
+749	sentuhan 3
+750	tembus
